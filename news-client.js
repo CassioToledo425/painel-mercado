@@ -35,7 +35,8 @@
 
     return new Response(
       JSON.stringify({
-        status: items.length ? 'ok' : 'error',
+        // Preserva "stale" do coletor para a tela marcar manchetes antigas.
+        status: items.length ? (payload?.status === 'stale' ? 'stale' : 'ok') : 'error',
         items,
         source: payload?.source || 'InfoMoney local',
         updatedAt: payload?.updatedAt || null,

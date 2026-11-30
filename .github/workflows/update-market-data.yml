@@ -11,9 +11,17 @@ on:
       - 'scripts/update-news.mjs'
       - '.github/workflows/update-market-data.yml'
   workflow_dispatch:
+    inputs:
+      atualizar_b3:
+        description: 'Forçar consulta à BRAPI agora (gasta 7 requisições da cota). Desligado: só cobre uma janela 08h/12h/16h ainda pendente.'
+        type: boolean
+        default: false
   schedule:
     # Horários em America/Sao_Paulo; minutos deslocados do início da hora
     # para reduzir atrasos/descartes em períodos de maior carga do GitHub Actions.
+    # A BRAPI NÃO segue estes horários diretamente: o coletor consulta a BRAPI no máximo
+    # uma vez por janela (08h, 12h, 16h em dias úteis). Se a execução da janela atrasar
+    # ou for descartada pelo GitHub, a próxima execução cobre a janela pendente.
     - cron: '7 8 * * 1-5'
       timezone: 'America/Sao_Paulo'
     - cron: '8 12,16 * * 1-5'
@@ -26,6 +34,8 @@ on:
 permissions:
   contents: write
 
+# Uma execução por vez. O GitHub mantém só uma execução pendente por grupo e descarta as
+# anteriores; por isso a decisão sobre a B3 fica no coletor (janela pendente), não no cron.
 concurrency:
   group: market-data-update
   cancel-in-progress: false
@@ -46,10 +56,13 @@ jobs:
           node-version: '22'
 
       - name: Atualizar dados de mercado
+        id: market
         env:
           BRAPI_TOKEN: ${{ secrets.BRAPI_TOKEN }}
-          UPDATE_BRAPI: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[refresh-b3]') || github.event.schedule == '7 8 * * 1-5' || github.event.schedule == '8 12,16 * * 1-5' }}
-          UPDATE_FX: ${{ github.event_name != 'schedule' || github.event.schedule == '7 8 * * 1-5' || github.event.schedule == '7,22,37,52 10-17 * * 1-5' || github.event.schedule == '7 18 * * 1-5' }}
+          # force: execução manual com "atualizar_b3" ou push com [refresh-b3]
+          # off:   demais pushes (nunca consulta a BRAPI)
+          # auto:  agendamentos e execução manual padrão (no máximo 1 consulta por janela)
+          B3_MODE: ${{ (github.event_name == 'workflow_dispatch' && inputs.atualizar_b3) && 'force' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh-b3]')) && 'force' || github.event_name == 'push' && 'off' || 'auto' }}
         run: node scripts/update-market-data.mjs
 
       - name: Atualizar notícias do InfoMoney
@@ -72,7 +85,7 @@ jobs:
       - name: Validar integridade e atualização dos dados
         shell: bash
         env:
-          EXPECT_FRESH_BRAPI: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[refresh-b3]') || github.event.schedule == '7 8 * * 1-5' || github.event.schedule == '8 12,16 * * 1-5' }}
+          B3_RAN: ${{ steps.market.outputs.b3_ran }}
         run: |
           node --input-type=module <<'NODE'
           import { readFile } from 'node:fs/promises';
@@ -80,6 +93,8 @@ jobs:
           const load = async (name) => JSON.parse(await readFile(`data/${name}`, 'utf8'));
           const fail = (message) => { throw new Error(message); };
           const finite = (value) => Number.isFinite(Number(value));
+          const ageMin = (iso) => (Date.now() - Date.parse(iso)) / 60000;
+          const fresh = (iso, maxMin) => { const a = ageMin(iso); return Number.isFinite(a) && a >= -1 && a <= maxMin; };
 
           const [fx, brapi, global, news] = await Promise.all([
             load('fx.json'),
@@ -88,16 +103,17 @@ jobs:
             load('news.json'),
           ]);
 
+          // O câmbio é consultado em toda execução: precisa estar ok e recente.
           if (fx.status !== 'ok') fail(`fx.json com status ${fx.status}`);
           if (!finite(fx?.USDBRL?.bid) || !finite(fx?.EURBRL?.bid)) fail('fx.json sem USD/BRL ou EUR/BRL válido');
-          const fxAge = Date.now() - Date.parse(fx.updatedAt);
-          if (!Number.isFinite(fxAge) || fxAge < 0 || fxAge > 45 * 60 * 1000) fail(`fx.json desatualizado: ${fx.updatedAt}`);
+          if (!fresh(fx.updatedAt, 45)) fail(`fx.json desatualizado: ${fx.updatedAt}`);
 
           if (!['ok', 'fallback', 'stale'].includes(brapi.status)) fail(`brapi.json com status ${brapi.status}`);
           if (!Array.isArray(brapi.stocks) || brapi.stocks.length < 6 || !finite(brapi?.ibovespa?.price)) fail('brapi.json incompleto');
-          if (process.env.EXPECT_FRESH_BRAPI === 'true') {
-            const brapiAge = Date.now() - Date.parse(brapi.updatedAt);
-            if (!Number.isFinite(brapiAge) || brapiAge < 0 || brapiAge > 45 * 60 * 1000) fail(`brapi.json desatualizado: ${brapi.updatedAt}`);
+          // Só exige B3 recente quando esta execução realmente atualizou a B3.
+          if (process.env.B3_RAN === 'true') {
+            if (!['ok', 'fallback'].includes(brapi.status)) fail(`B3 não atualizada nesta execução (status ${brapi.status})`);
+            if (!fresh(brapi.updatedAt, 45)) fail(`brapi.json desatualizado: ${brapi.updatedAt}`);
           }
 
           if (!['ok', 'stale'].includes(global.status)) fail(`global.json com status ${global.status}`);
@@ -106,5 +122,5 @@ jobs:
           if (!['ok', 'stale'].includes(news.status)) fail(`news.json com status ${news.status}`);
           if (!Array.isArray(news.items) || news.items.length === 0) fail('news.json sem notícias');
 
-          console.log(`[VALIDAÇÃO] FX USD/BRL=${fx.USDBRL.bid} EUR/BRL=${fx.EURBRL.bid} | B3=${brapi.status} | Global=${global.status} | InfoMoney=${news.status}`);
+          console.log(`[VALIDAÇÃO] FX USD/BRL=${fx.USDBRL.bid} EUR/BRL=${fx.EURBRL.bid} | B3=${brapi.status} (atualizada nesta execução: ${process.env.B3_RAN === 'true' ? 'sim' : 'não'}) | Global=${global.status} | InfoMoney=${news.status}`);
           NODE

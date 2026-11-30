@@ -24,7 +24,8 @@ html = html.replace(/NYSE \/ NASDAQ(?: · AUTO)*<\/span>/g, 'NYSE / NASDAQ · AU
 
 html = html.replace(
   /Fontes: InfoMoney · AwesomeAPI · BCB · BRAPI \(08h, 12h, 16h\) · IBGE · FGV(?: · Yahoo Finance)*/g,
-  'Fontes: InfoMoney · AwesomeAPI · BCB · BRAPI (08h, 12h, 16h) · IBGE · FGV · Yahoo Finance'
+  // O câmbio não vem mais da AwesomeAPI (agora Yahoo via GitHub Actions); o rodapé atual não a cita.
+  'Fontes: InfoMoney · BCB · BRAPI (08h, 12h, 16h) · IBGE · FGV · Yahoo Finance'
 );
 
 await writeFile(file, html, 'utf8');

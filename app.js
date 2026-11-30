@@ -2,8 +2,80 @@
 
 const REFRESH_SECONDS = 300;
 const CACHE_PREFIX = 'painel_mercado_v3_';
+// Indicadores do BCB/IBGE mudam no máximo uma vez por dia (a maioria é mensal):
+// a TV só volta a consultá-los depois deste intervalo.
+const MACRO_TTL_MS = 60 * 60 * 1000;
+// Câmbio considerado atrasado se tiver mais que isso durante o horário comercial.
+const FX_MAX_AGE_MIN = 45;
+// Tolerância após o início de cada janela da B3 (08h, 12h, 16h) antes de sinalizar atraso.
+const B3_GRACE_MIN = 60;
+const B3_SLOTS = [8, 12, 16];
+const TIMEZONE = 'America/Sao_Paulo';
 let secondsLeft = REFRESH_SECONDS;
 let syncing = false;
+
+// ---------- Data/hora dos dados (horário de Brasília) ----------
+
+function spParts(date) {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-US', {
+      timeZone: TIMEZONE, year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23',
+    }).formatToParts(date).map((p) => [p.type, p.value])
+  );
+  return {
+    year: Number(parts.year), month: Number(parts.month), day: Number(parts.day),
+    hour: Number(parts.hour), minute: Number(parts.minute), weekday: parts.weekday,
+  };
+}
+
+function isWeekdaySP(date = new Date()) {
+  const w = spParts(date).weekday;
+  return w !== 'Sat' && w !== 'Sun';
+}
+
+function minutesOfDaySP(date = new Date()) {
+  const p = spParts(date);
+  return p.hour * 60 + p.minute;
+}
+
+function sameDaySP(a, b) {
+  const pa = spParts(a);
+  const pb = spParts(b);
+  return pa.year === pb.year && pa.month === pb.month && pa.day === pb.day;
+}
+
+// "14:22" se for de hoje; "27/11 20:21" se for de outro dia.
+function fmtWhen(iso) {
+  const ms = Date.parse(iso);
+  if (!Number.isFinite(ms)) return '';
+  const d = new Date(ms);
+  const p = spParts(d);
+  const hhmm = `${String(p.hour).padStart(2, '0')}:${String(p.minute).padStart(2, '0')}`;
+  if (sameDaySP(d, new Date())) return hhmm;
+  return `${String(p.day).padStart(2, '0')}/${String(p.month).padStart(2, '0')} ${hhmm}`;
+}
+
+function ageMinutes(iso) {
+  const ms = Date.parse(iso);
+  return Number.isFinite(ms) ? (Date.now() - ms) / 60000 : Infinity;
+}
+
+// Horário em que o câmbio deveria estar sendo atualizado (dias úteis, 08h–18h30).
+function isFxWindow(now = new Date()) {
+  const m = minutesOfDaySP(now);
+  return isWeekdaySP(now) && m >= 8 * 60 && m <= 18 * 60 + 30;
+}
+
+// A B3 está atrasada se já passou a tolerância da janela mais recente e o dado é anterior a ela.
+function isB3Late(updatedAtIso, now = new Date()) {
+  if (!isWeekdaySP(now)) return false;
+  const m = minutesOfDaySP(now);
+  const slot = [...B3_SLOTS].reverse().find((h) => m >= h * 60 + B3_GRACE_MIN);
+  if (slot === undefined) return false;
+  const minutesSinceSlot = m - slot * 60;
+  return ageMinutes(updatedAtIso) > minutesSinceSlot;
+}
 
 function fmt(value, digits = 2) {
   const n = Number(value);
@@ -70,6 +142,25 @@ function setKpiUnavailable(id, note = 'Fonte indisponível') {
   setKpi(id, '—', null, note);
 }
 
+// Acrescenta a hora do dado ao lado da variação; em âmbar com aviso quando atrasado.
+function setKpiAsOf(id, iso, stale = false) {
+  const pctEl = document.getElementById(`${id}-pct`);
+  const when = fmtWhen(iso);
+  if (!pctEl || !when) return;
+  const span = document.createElement('span');
+  span.className = stale ? 'kpi-asof stale' : 'kpi-asof';
+  span.textContent = stale ? ` · ⚠ dado de ${when}` : ` · ${when}`;
+  pctEl.appendChild(span);
+}
+
+function setPanelAsOf(id, prefix, iso, stale = false) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const when = fmtWhen(iso);
+  el.textContent = when ? (stale ? `⚠ ${prefix} · dado de ${when}` : `${prefix} · ${when}`) : prefix;
+  el.classList.toggle('stale', Boolean(stale));
+}
+
 function setPanelMessage(id, message) {
   const el = document.getElementById(id);
   if (el) {
@@ -114,6 +205,25 @@ async function fetchWithTimeout(url, options = {}, timeoutMs = 12000) {
 async function fetchJson(url, options = {}, timeoutMs = 12000) {
   const response = await fetchWithTimeout(url, options, timeoutMs);
   return response.json();
+}
+
+// Consulta BCB/IBGE no máximo uma vez por MACRO_TTL_MS por TV. Em falha de rede,
+// mantém o comportamento anterior (indicador indisponível), sem mostrar valor velho.
+async function fetchJsonCached(url, ttlMs = MACRO_TTL_MS) {
+  const key = CACHE_PREFIX + 'ttl_' + url;
+  try {
+    const raw = localStorage.getItem(key);
+    if (raw) {
+      const cached = JSON.parse(raw);
+      if (cached && Date.now() - cached.savedAt < ttlMs) return cached.data;
+    }
+  } catch (_) {}
+
+  const data = await fetchJson(url);
+  try {
+    localStorage.setItem(key, JSON.stringify({ savedAt: Date.now(), data }));
+  } catch (_) {}
+  return data;
 }
 
 async function fetchStaticJson(url, cacheKey) {
@@ -191,7 +301,10 @@ async function fetchCambio() {
     if (!d?.USDBRL || !d?.EURBRL) throw new Error('Câmbio incompleto');
     setKpi('usd', `R$ ${fmt(d.USDBRL.bid)}`, Number(d.USDBRL.pctChange));
     setKpi('eur', `R$ ${fmt(d.EURBRL.bid)}`, Number(d.EURBRL.pctChange));
-    return true;
+    const stale = d.status === 'stale' || (isFxWindow() && ageMinutes(d.updatedAt) > FX_MAX_AGE_MIN);
+    setKpiAsOf('usd', d.updatedAt, stale);
+    setKpiAsOf('eur', d.updatedAt, stale);
+    return !stale;
   } catch (error) {
     console.error('Câmbio:', error);
     setKpiUnavailable('usd');
@@ -202,8 +315,8 @@ async function fetchCambio() {
 
 async function fetchSelicAndCDI() {
   const [selic, cdi] = await Promise.allSettled([
-    fetchJson('https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json'),
-    fetchJson('https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json'),
+    fetchJsonCached('https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json'),
+    fetchJsonCached('https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json'),
   ]);
   let ok = true;
 
@@ -226,8 +339,8 @@ async function fetchSelicAndCDI() {
 
 async function fetchInflacao() {
   const [ipca, igpm] = await Promise.allSettled([
-    fetchJson('https://servicodados.ibge.gov.br/api/v3/agregados/1737/periodos/-1/variaveis/2265?localidades=N1[all]'),
-    fetchJson('https://api.bcb.gov.br/dados/serie/bcdata.sgs.28655/dados/ultimos/12?formato=json'),
+    fetchJsonCached('https://servicodados.ibge.gov.br/api/v3/agregados/1737/periodos/-1/variaveis/2265?localidades=N1[all]'),
+    fetchJsonCached('https://api.bcb.gov.br/dados/serie/bcdata.sgs.28655/dados/ultimos/12?formato=json'),
   ]);
   let ok = true;
 
@@ -276,19 +389,24 @@ function renderBRStocks(payload) {
     </div>`;
   }).join('');
 
+  const stale = payload?.status === 'stale' || isB3Late(payload?.updatedAt);
+  setPanelAsOf('br-asof', 'B3', payload?.updatedAt, stale);
+
   const ibov = payload?.ibovespa;
   if (ibov && Number.isFinite(Number(ibov.price))) {
     setKpi('ibov', `${fmt(ibov.price, 0)} pts`, Number(ibov.changePercent));
+    setKpiAsOf('ibov', payload?.updatedAt, stale);
   } else {
     setKpiUnavailable('ibov');
   }
+  return stale;
 }
 
 async function fetchStocksAndIndex() {
   try {
     const { data, fromNetwork } = await fetchStaticJson('./data/brapi.json', 'brapi');
-    renderBRStocks(data);
-    return fromNetwork && data?.status === 'ok';
+    const stale = renderBRStocks(data);
+    return fromNetwork && data?.status === 'ok' && !stale;
   } catch (error) {
     console.error('B3:', error);
     setPanelMessage('br-stocks', 'Cotações B3 temporariamente indisponíveis');
@@ -314,6 +432,8 @@ function renderGlobalStocks(payload) {
       <span class="s-pct ${pctClass(pct)}">${arrow(pct)}${fmtPct(pct)}</span>
     </div>`;
   }).join('');
+
+  setPanelAsOf('global-asof', 'NYSE / NASDAQ', payload?.updatedAt, payload?.status === 'stale');
 }
 
 async function fetchGlobalStocks() {
@@ -337,6 +457,11 @@ async function fetchInfoMoneyNews() {
       : [];
     if (!titles.length) throw new Error('RSS vazio');
     writeCache('news', titles);
+    // Coletor sem conseguir atualizar: manchetes antigas ficam marcadas.
+    if (data?.status === 'stale') {
+      setInfiniteTicker('news-ticker', titles.map((t) => `${t} · último feed válido`));
+      return false;
+    }
     setInfiniteTicker('news-ticker', titles);
     return true;
   } catch (error) {
@@ -354,8 +479,8 @@ async function fetchInfoMoneyNews() {
 async function fetchConstructionIndicators() {
   const items = [];
   const [incc, sinapi] = await Promise.allSettled([
-    fetchJson('https://api.bcb.gov.br/dados/serie/bcdata.sgs.7456/dados/ultimos/12?formato=json'),
-    fetchJson('https://servicodados.ibge.gov.br/api/v3/agregados/2296/periodos/-1/variaveis/all?localidades=N1[all]'),
+    fetchJsonCached('https://api.bcb.gov.br/dados/serie/bcdata.sgs.7456/dados/ultimos/12?formato=json'),
+    fetchJsonCached('https://servicodados.ibge.gov.br/api/v3/agregados/2296/periodos/-1/variaveis/all?localidades=N1[all]'),
   ]);
   let ok = true;
 
@@ -433,7 +558,8 @@ async function fetchAll() {
     const now = new Date().toLocaleTimeString('pt-BR');
     setText(
       'last-update',
-      failures === 0 ? `Atualizado às ${now}` : `Atualização parcial às ${now} · ${failures} fonte(s) com alerta`
+      // Hora da leitura da tela; a hora de cada dado aparece junto do próprio dado.
+      failures === 0 ? `Painel sincronizado às ${now}` : `Sincronizado às ${now} · ${failures} fonte(s) com alerta`
     );
   } finally {
     syncing = false;

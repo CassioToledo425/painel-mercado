@@ -230,3 +230,9 @@ body > * {
   .stock-row { grid-template-columns: 72px 1fr 96px 78px; }
   .s-name, .s-price, .s-pct { font-size: 11.5px; }
 }
+
+/* Hora de cada dado; âmbar quando o dado está atrasado (sem alterar alturas do layout). */
+.kpi-asof { color: #B9C9DD; font-weight: 500; white-space: nowrap; }
+.kpi-asof.stale,
+.panel-title.stale { color: var(--accent-copper); }
+.panel-title:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

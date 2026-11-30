@@ -104,7 +104,7 @@
     .refresh-btn:hover { background:var(--accent-copper); color:#021133; }
     .placeholder { color:var(--text-muted); opacity:.5; }
   </style>
-  <link rel="stylesheet" href="tv.css?v=20260911-ux3" />
+  <link rel="stylesheet" href="tv.css?v=20261130-1" />
 </head>
 <body>
   <div class="header">
@@ -141,7 +141,7 @@
       <div class="panel-block">
         <div class="panel-header">
           <span class="panel-title">Ibovespa — Ações BR</span>
-          <span class="panel-title">B3 (08h / 12h / 16h)</span>
+          <span class="panel-title" id="br-asof">B3 (08h / 12h / 16h)</span>
         </div>
         <div id="br-stocks"><div class="stock-row"><span class="s-ticker placeholder">Carregando...</span></div></div>
       </div>
@@ -149,7 +149,7 @@
       <div class="panel-block">
         <div class="panel-header">
           <span class="panel-title">Mercado Global — Tech</span>
-          <span class="panel-title">NYSE / NASDAQ · AUTO</span>
+          <span class="panel-title" id="global-asof">NYSE / NASDAQ · AUTO</span>
         </div>
         <div id="global-stocks"><div class="stock-row"><span class="s-ticker placeholder">Carregando...</span></div></div>
       </div>
@@ -183,8 +183,8 @@
   </div>
 
 <script src="reload-client.js?v=20260923-1"></script>
-<script src="fx-client.js?v=20260914-1"></script>
-<script src="news-client.js?v=20260911-1"></script>
-<script src="app.js?v=20260911-1"></script>
+<script src="fx-client.js?v=20261130-1"></script>
+<script src="news-client.js?v=20261130-1"></script>
+<script src="app.js?v=20261130-1"></script>
 </body>
 </html>

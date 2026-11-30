@@ -29,6 +29,9 @@
       JSON.stringify({
         USDBRL: payload.USDBRL,
         EURBRL: payload.EURBRL,
+        // Repassados para a tela sinalizar dado antigo em vez de exibi-lo como atual.
+        status: payload.status || null,
+        updatedAt: payload.updatedAt || null,
       }),
       {
         status: 200,
