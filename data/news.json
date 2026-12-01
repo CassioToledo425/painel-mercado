@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-01T00:02:00.697Z",
+  "updatedAt": "2026-12-01T03:46:38.675Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes",
+      "link": "https://www.infomoney.com.br/mercados/primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes/",
+      "pubDate": null
+    },
+    {
       "title": "Bitcoin perde US$ 350 bilhões e tem pior mês desde a crise das criptomoedas de 2022",
       "link": "https://www.infomoney.com.br/mercados/bitcoin-perde-us-350-bilhoes-e-tem-pior-mes-desde-a-crise-das-criptomoedas-de-2022/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "O que explica a alta do dólar em sessão de avanço do Ibovespa?",
       "link": "https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês",
-      "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
       "pubDate": null
     }
   ]
