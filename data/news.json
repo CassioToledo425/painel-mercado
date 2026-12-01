@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-01T21:37:15.139Z",
+  "updatedAt": "2026-12-01T21:52:27.104Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Moedas Globais: dólar sobe e encosta em 161 ienes com aposta em alta de juros nos EUA",
+      "link": "https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-e-encosta-em-161-ienes-com-aposta-em-alta-de-juros-nos-eua/",
+      "pubDate": null
+    },
+    {
+      "title": "Taxas sobem em correção após \"efeito Trabuco\", puxadas por Treasuries e petróleo",
+      "link": "https://www.infomoney.com.br/mercados/taxas-sobem-em-correcao-apos-efeito-trabuco-puxadas-por-treasuries-e-petroleo/",
+      "pubDate": null
+    },
+    {
       "title": "Wall Street inicia dezembro com tom positivo em meio a recuperação das ações de IA",
       "link": "https://www.infomoney.com.br/mercados/wall-street-inicia-dezembro-com-tom-positivo-em-meio-a-recuperacao-das-acoes-de-ia/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Localiza e Movida: ações caem até 12% após alerta sobre risco de depreciação da frota",
       "link": "https://www.infomoney.com.br/mercados/localiza-e-movida-acoes-caem-ate-7-apos-alerta-sobre-risco-de-depreciacao-da-frota/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa perde 2%, com primeiras falas de Trabuco; dólar avança novamente",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-01122026/",
-      "pubDate": null
-    },
-    {
-      "title": "BBAS3: ação do BB fecha com alta de 2,8% em meio a especulações sobre nomes para CEO",
-      "link": "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/",
       "pubDate": null
     }
   ]
