@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-01T21:10:26.758Z",
+  "updatedAt": "2026-12-01T21:22:15.007Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+      "pubDate": null
+    },
+    {
       "title": "Engenheiro deixou emprego e perdeu R$ 3 mil em um dia ao tentar viver de day trade",
       "link": "https://www.infomoney.com.br/mercados/engenheiro-deixou-emprego-perdeu-r-3-mil-em-um-dia-ao-tentar-viver-de-day-trade/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje sobe a R$ 5,58, com exterior e em dia de primeira fala pública de Trabuco",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo sobe quase 5% com demanda e interrupção do abastecimento no Oriente Médio",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-01122026/",
       "pubDate": null
     }
   ]
