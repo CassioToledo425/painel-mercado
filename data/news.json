@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T11:44:57.669Z",
+  "updatedAt": "2026-12-02T11:52:28.645Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem",
+      "link": "https://www.infomoney.com.br/mercados/nvidia-busca-acalmar-investidores-apos-ceo-ser-pressionado-por-caso-de-espionagem/",
+      "pubDate": null
+    },
+    {
       "title": "Minério sobe após Vale sinalizar produção estável e aliviar temores sobre oferta",
       "link": "https://www.infomoney.com.br/mercados/minerio-sobe-apos-vale-sinalizar-producao-estavel-e-aliviar-temores-sobre-oferta/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
-      "pubDate": null
-    },
-    {
-      "title": "CSN Mineração, Vibra, BradSaúde, Eternit, Azzas e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/csn-mineracao-vibra-bradsaude-eternit-azzas-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
