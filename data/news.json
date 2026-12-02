@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T19:22:17.030Z",
+  "updatedAt": "2026-12-02T19:37:16.572Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Congresso instala comissão para analisar medida sobre alíquotas do Imposto Seletivo",
+      "link": "https://www.infomoney.com.br/mercados/congresso-instala-comissao-para-analisar-medida-sobre-aliquotas-do-imposto-seletivo/",
+      "pubDate": null
+    },
+    {
       "title": "Vestuário: Lojas Renner e C&A focam em produtividade em meio a pressão no consumo",
       "link": "https://www.infomoney.com.br/mercados/vestuario-lojas-renner-e-ca-focam-em-produtividade-em-meio-a-pressao-no-consumo/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa desce com resultado do PIB no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
-      "pubDate": null
-    },
-    {
-      "title": "UBS BB corta projeções para Caixa Seguridade e IRB com juros mais altos",
-      "link": "https://www.infomoney.com.br/mercados/ubs-bb-corta-projecoes-para-caixa-seguridade-e-irb-com-juros-mais-altos/",
       "pubDate": null
     }
   ]
