@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T11:07:20.000Z",
+  "updatedAt": "2026-12-02T11:22:14.861Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
+      "pubDate": null
+    },
+    {
+      "title": "CSN Mineração, Vibra, BradSaúde, Eternit, Azzas e mais ações para acompanhar hoje",
+      "link": "https://www.infomoney.com.br/mercados/csn-mineracao-vibra-bradsaude-eternit-azzas-e-mais-acoes-para-acompanhar-hoje/",
+      "pubDate": null
+    },
+    {
       "title": "Ações da China se consolidam; setor de techs é impulsionado por fabricantes de chips",
       "link": "https://www.infomoney.com.br/mercados/acoes-da-china-se-consolidam-setor-de-techs-e-impulsionado-por-fabricantes-de-chips/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Goldman Sachs: companhias do S&P500 têm desempenho extraordinário no 3º tri",
       "link": "https://www.infomoney.com.br/mercados/goldman-sachs-companhias-do-sp500-tem-desempenho-extraordinario-no-3o-tri/",
-      "pubDate": null
-    },
-    {
-      "title": "Bradsaúde (SAUD3) fecha parceria com Einstein para hospital de 300 leitos em SP",
-      "link": "https://www.infomoney.com.br/mercados/bradsaude-saud3-fecha-parceria-com-einstein-para-hospital-de-300-leitos-em-sp/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
       "pubDate": null
     }
   ]
