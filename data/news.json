@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T18:07:18.794Z",
+  "updatedAt": "2026-12-02T18:22:16.836Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa desce com resultado do PIB no radar",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
+      "pubDate": null
+    },
+    {
       "title": "UBS BB corta projeções para Caixa Seguridade e IRB com juros mais altos",
       "link": "https://www.infomoney.com.br/mercados/ubs-bb-corta-projecoes-para-caixa-seguridade-e-irb-com-juros-mais-altos/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Brasil tem \"efeito Trabuco\" no fim de novembro e lidera rotação para risco na região",
       "link": "https://www.infomoney.com.br/mercados/brasil-tem-efeito-trabuco-no-fim-de-novembro-e-lidera-rotacao-para-risco-na-regiao/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras considera queda de ações como temporária e espera retorno dos investidores",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/",
       "pubDate": null
     }
   ]
