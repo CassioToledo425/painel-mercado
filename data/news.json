@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T12:22:16.736Z",
+  "updatedAt": "2026-12-02T12:37:28.735Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Construtoras de baixa renda não convencem só por estarem baratas; veja preferidas",
+      "link": "https://www.infomoney.com.br/mercados/construtoras-de-baixa-renda-nao-convencem-so-por-estarem-baratas-veja-preferidas/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Futuro ensaia recuperação após tombo de 2% da véspera; PIB fica no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-ensaia-recuperacao-apos-tombo-de-2-da-vespera-pib-fica-no-radar/",
       "pubDate": null
@@ -31,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Nvidia busca acalmar investidores após CEO ser pressionado por caso de espionagem",
-      "link": "https://www.infomoney.com.br/mercados/nvidia-busca-acalmar-investidores-apos-ceo-ser-pressionado-por-caso-de-espionagem/",
       "pubDate": null
     }
   ]
