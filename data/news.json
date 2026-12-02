@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T15:52:21.280Z",
+  "updatedAt": "2026-12-02T16:07:22.378Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "WEG (WEGE3) dá sinais de retomada do crescimento, mas margens preocupam",
+      "link": "https://www.infomoney.com.br/mercados/weg-wege3-da-sinais-de-retomada-do-crescimento-mas-margens-preocupam/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai e perde os 174 mil pontos; PIB em queda está em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa tem leve queda em pregão com PIB e Durigan e Trabuco no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-02122026-pregao-pib-e-durigan-e-trabuco-no-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Ação da Berkshire Hathaway tem leve queda um dia após morte de Warren Buffett",
-      "link": "https://www.infomoney.com.br/mercados/acao-da-berkshire-hathaway-tem-leve-queda-um-dia-apos-morte-de-warren-buffett/",
       "pubDate": null
     }
   ]
