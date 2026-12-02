@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T16:52:22.370Z",
+  "updatedAt": "2026-12-02T17:07:14.438Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "Brasil tem efeito Trabuco no fim de novembro e lidera rotação para risco na região",
+      "title": "UBS BB corta projeções para Caixa Seguridade e IRB com juros mais altos",
+      "link": "https://www.infomoney.com.br/mercados/ubs-bb-corta-projecoes-para-caixa-seguridade-e-irb-com-juros-mais-altos/",
+      "pubDate": null
+    },
+    {
+      "title": "Brasil tem \"efeito Trabuco\" no fim de novembro e lidera rotação para risco na região",
       "link": "https://www.infomoney.com.br/mercados/brasil-tem-efeito-trabuco-no-fim-de-novembro-e-lidera-rotacao-para-risco-na-regiao/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "WEG (WEGE3) dá sinais de retomada do crescimento, mas margens preocupam",
       "link": "https://www.infomoney.com.br/mercados/weg-wege3-da-sinais-de-retomada-do-crescimento-mas-margens-preocupam/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai e perde os 174 mil pontos; PIB em queda está em foco",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
       "pubDate": null
     }
   ]
