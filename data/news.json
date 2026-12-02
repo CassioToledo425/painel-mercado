@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T13:37:15.266Z",
+  "updatedAt": "2026-12-02T13:52:14.927Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje vira para leve alta e se aproxima de R$ 5,60",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+      "pubDate": null
+    },
+    {
       "title": "Morgan mantém recomendação de compra para Axia e Copel e eleva Engie para neutra",
       "link": "https://www.infomoney.com.br/mercados/morgan-mantem-recomendacao-de-compra-para-axia-e-copel-e-eleva-engie-para-neutra/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com queda do PIB em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
-      "pubDate": null
-    },
-    {
-      "title": "JPMorgan reduz classificação de ações do Brasil a neutra em portfólio de emergentes",
-      "link": "https://www.infomoney.com.br/mercados/jpmorgan-reduz-classificacao-de-acoes-do-brasil-a-neutra-em-portfolio-de-emergentes/",
       "pubDate": null
     }
   ]
