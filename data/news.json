@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T18:22:16.836Z",
+  "updatedAt": "2026-12-02T18:37:18.791Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Vestuário: Lojas Renner e C&A focam em produtividade em meio a pressão no consumo",
+      "link": "https://www.infomoney.com.br/mercados/vestuario-lojas-renner-e-ca-focam-em-produtividade-em-meio-a-pressao-no-consumo/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa desce com resultado do PIB no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "UBS BB corta projeções para Caixa Seguridade e IRB com juros mais altos",
       "link": "https://www.infomoney.com.br/mercados/ubs-bb-corta-projecoes-para-caixa-seguridade-e-irb-com-juros-mais-altos/",
-      "pubDate": null
-    },
-    {
-      "title": "Brasil tem \"efeito Trabuco\" no fim de novembro e lidera rotação para risco na região",
-      "link": "https://www.infomoney.com.br/mercados/brasil-tem-efeito-trabuco-no-fim-de-novembro-e-lidera-rotacao-para-risco-na-regiao/",
       "pubDate": null
     }
   ]
