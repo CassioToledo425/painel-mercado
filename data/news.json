@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T14:52:18.015Z",
+  "updatedAt": "2026-12-02T15:07:16.198Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ação da Berkshire Hathaway tem leve queda um dia após morte de Warren Buffett",
+      "link": "https://www.infomoney.com.br/mercados/acao-da-berkshire-hathaway-tem-leve-queda-um-dia-apos-morte-de-warren-buffett/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje muda de direção e avança em direção a R$ 5,60",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Arábia Saudita mira frango brasileiro com investigação; o que muda para MBRF e JBS?",
       "link": "https://www.infomoney.com.br/mercados/arabia-saudita-mira-frango-brasileiro-com-investigacao-o-que-muda-para-mbrf-e-jbs/",
-      "pubDate": null
-    },
-    {
-      "title": "Banco Central vende US$ 2 bilhões em leilões de linha",
-      "link": "https://www.infomoney.com.br/mercados/banco-central-vende-us-2-bilhoes-em-leiloes-de-linha/",
       "pubDate": null
     }
   ]
