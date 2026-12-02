@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T20:52:18.684Z",
+  "updatedAt": "2026-12-02T21:07:20.911Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo fecha em alta com ataques a embarcações em Ormuz e novas ameaças do Irã",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-02122026/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas dos DIs fecham em baixa após PIB negativo e início da transição na Fazenda",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-pib-negativo-e-inicio-da-transicao-na-fazenda/",
-      "pubDate": null
-    },
-    {
-      "title": "Vestuário: Lojas Renner e C&A focam em produtividade em meio a pressão no consumo",
-      "link": "https://www.infomoney.com.br/mercados/vestuario-lojas-renner-e-ca-focam-em-produtividade-em-meio-a-pressao-no-consumo/",
       "pubDate": null
     }
   ]
