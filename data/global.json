@@ -1,55 +1,55 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-02T14:37:26.867Z",
-  "lastAttemptAt": "2026-12-02T14:37:26.867Z",
+  "updatedAt": "2026-12-02T14:52:17.763Z",
+  "lastAttemptAt": "2026-12-02T14:52:17.763Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 351.25,
-      "changePercent": 0.017084768928500887,
-      "marketTime": 1796222244,
+      "price": 350.72,
+      "changePercent": -0.13383068993991015,
+      "marketTime": 1796223126,
       "stale": false
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "price": 471.23,
-      "changePercent": -0.8896647457199264,
-      "marketTime": 1796222239,
+      "price": 473.385,
+      "changePercent": -0.436419467463086,
+      "marketTime": 1796223135,
       "stale": false
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 151.06,
-      "changePercent": -3.4266717811021516,
-      "marketTime": 1796222244,
+      "price": 151.743,
+      "changePercent": -2.99002685078634,
+      "marketTime": 1796223136,
       "stale": false
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
-      "price": 295.59,
-      "changePercent": -1.461788482373547,
-      "marketTime": 1796222245,
+      "price": 296.58,
+      "changePercent": -1.1317609800816864,
+      "marketTime": 1796223136,
       "stale": false
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
-      "price": 264.49,
-      "changePercent": 0.765772630295638,
-      "marketTime": 1796222246,
+      "price": 265.95,
+      "changePercent": 1.3220054861322654,
+      "marketTime": 1796223128,
       "stale": false
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": 648.005,
-      "changePercent": 0.005401484636629499,
-      "marketTime": 1796222244,
+      "price": 647.345,
+      "changePercent": -0.09645508279704307,
+      "marketTime": 1796223136,
       "stale": false
     }
   ]
