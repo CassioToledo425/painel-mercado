@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T20:37:13.782Z",
+  "updatedAt": "2026-12-03T20:52:23.255Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje sobe a R$ 5,86, após notícia sobre recuo em discussão de gastos do governo",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "pubDate": null
+    },
+    {
       "title": "Vale projeta EBITDA de até US$ 23 bilhões em 2032 e admite aquisições seletivas",
       "link": "https://www.infomoney.com.br/mercados/vale-projeta-ebitda-de-ate-us-23-bilhoes-em-2032-e-admite-aquisicoes-seletivas/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa recua com novas preocupações com o fiscal; dólar dispara",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Huang nega que Trump tenha realizado 'acordo' para que executivo retornasse como CEO",
-      "link": "https://www.infomoney.com.br/mercados/huang-nega-que-trump-tenha-realizado-acordo-para-que-executivo-retornasse-como-ceo/",
       "pubDate": null
     }
   ]
