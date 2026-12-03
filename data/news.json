@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T11:52:19.753Z",
+  "updatedAt": "2026-12-03T12:07:15.995Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Magazine Luiza sobe 40% e Tenda cai 43% desde as eleições; o que esperar agora?",
+      "link": "https://www.infomoney.com.br/mercados/magazine-luiza-sobe-40-tenda-cai-43-desde-2-de-outubro-que-esperar-das-acoes/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Alliança Saúde aumenta prejuízo ajustado para R$ 87,7 mi no 1º trimestre deste ano",
       "link": "https://www.infomoney.com.br/mercados/allianca-saude-aumenta-prejuizo-ajustado-para-r-877-mi-no-1o-trimestre-deste-ano/",
-      "pubDate": null
-    },
-    {
-      "title": "Magalu, Sanepar, Suzano, CPFL, Engie, Alliança e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/magalu-sanepar-suzano-cpfl-engie-allianca-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
