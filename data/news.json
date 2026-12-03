@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T15:07:22.189Z",
+  "updatedAt": "2026-12-03T15:22:20.652Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 172 mil pontos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+      "pubDate": null
+    },
+    {
       "title": "Totvs (TOTS3): Citi vê pouco espaço para novas altas e corta recomendação para neutra",
       "link": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "PMI de serviços do Brasil sobe a 46,8 pontos em novembro, de 44,5 em outubro",
       "link": "https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/",
-      "pubDate": null
-    },
-    {
-      "title": "Embraer entregou 19 aeronaves em novembro, segundo relatório do Citi",
-      "link": "https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/",
       "pubDate": null
     }
   ]
