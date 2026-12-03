@@ -285,6 +285,17 @@ function formatPeriod(period) {
   return `${months[Number(s.slice(4,6)) - 1]}/${s.slice(0,4)}`;
 }
 
+// "202610" ou "01/10/2026" → "out/26"
+function shortMonth(period) {
+  const months = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const s = String(period ?? '');
+  let m = /^(\d{4})(\d{2})$/.exec(s);
+  if (m) return `${months[Number(m[2]) - 1]}/${m[1].slice(2)}`;
+  m = /^\d{2}\/(\d{2})\/(\d{4})$/.exec(s);
+  if (m) return `${months[Number(m[1]) - 1]}/${m[2].slice(2)}`;
+  return '';
+}
+
 function setInfiniteTicker(elementId, items) {
   const el = document.getElementById(elementId);
   if (!el) return;
@@ -350,6 +361,8 @@ async function fetchInflacao() {
     const latest = latestIbgeSeries(variable);
     if (!latest) throw new Error('IPCA sem valor');
     setKpi('ipca', `${fmt(latest.value)}%`);
+    const ref = shortMonth(latest.period);
+    setText('ipca-ref', ref ? `Acum. 12m · ${ref}` : 'Acumulado 12m');
   } catch (error) {
     console.error('IPCA:', error); ok = false; setKpiUnavailable('ipca');
   }
@@ -359,6 +372,8 @@ async function fetchInflacao() {
     const acc12 = compoundPercent(igpm.value.map((row) => Number(String(row.valor).replace(',', '.'))));
     if (!Number.isFinite(acc12)) throw new Error('IGP-M inválido');
     setKpi('igpm', `${fmt(acc12)}%`);
+    const ref = shortMonth(igpm.value[igpm.value.length - 1]?.data);
+    setText('igpm-ref', ref ? `Acum. 12m · ${ref}` : 'Acumulado 12m');
   } catch (error) {
     console.error('IGP-M:', error); ok = false; setKpiUnavailable('igpm');
   }
@@ -375,8 +390,9 @@ function renderBRStocks(payload) {
   }
 
   const names = {
-    VALE3: 'Vale ON', PETR4: 'Petrobras PN', ITUB4: 'Itaú Unibanco',
-    BBDC4: 'Bradesco PN', WEGE3: 'WEG ON', MGLU3: 'Magazine Luiza',
+    VALE3: 'Vale ON', GGBR4: 'Gerdau PN', PETR4: 'Petrobras PN',
+    ARML3: 'Armac ON', CYRE3: 'Cyrela ON', MRVE3: 'MRV ON',
+    ITUB4: 'Itaú Unibanco', BBDC4: 'Bradesco PN', WEGE3: 'WEG ON', MGLU3: 'Magazine Luiza',
   };
 
   document.getElementById('br-stocks').innerHTML = stocks.map((s) => {
@@ -392,21 +408,142 @@ function renderBRStocks(payload) {
   const stale = payload?.status === 'stale' || isB3Late(payload?.updatedAt);
   setPanelAsOf('br-asof', 'B3', payload?.updatedAt, stale);
 
-  const ibov = payload?.ibovespa;
-  if (ibov && Number.isFinite(Number(ibov.price))) {
-    setKpi('ibov', `${fmt(ibov.price, 0)} pts`, Number(ibov.changePercent));
-    setKpiAsOf('ibov', payload?.updatedAt, stale);
-  } else {
-    setKpiUnavailable('ibov');
-  }
   return stale;
+}
+
+// ---------- Ibovespa a cada 15 min, minigráficos e selo de pregão ----------
+
+let lastIntraday = null;
+
+function renderIbovKpi(brapi, intraday) {
+  const live = intraday?.series?.IBOV;
+  if (live && Number.isFinite(Number(live.price))) {
+    const asOf = Number.isFinite(live.marketTime) ? new Date(live.marketTime * 1000).toISOString() : intraday.updatedAt;
+    const stale = intraday.status === 'stale' || (isB3SessionNow(intraday) && ageMinutes(intraday.updatedAt) > FX_MAX_AGE_MIN);
+    setKpi('ibov', `${fmt(live.price, 0)} pts`, Number(live.changePercent));
+    setKpiAsOf('ibov', asOf, stale);
+    return !stale;
+  }
+  const ibov = brapi?.ibovespa;
+  if (ibov && Number.isFinite(Number(ibov.price))) {
+    const stale = brapi?.status === 'stale' || isB3Late(brapi?.updatedAt);
+    setKpi('ibov', `${fmt(ibov.price, 0)} pts`, Number(ibov.changePercent));
+    setKpiAsOf('ibov', brapi?.updatedAt, stale);
+    return !stale;
+  }
+  setKpiUnavailable('ibov');
+  return false;
+}
+
+function renderSpark(id, data) {
+  const svg = document.getElementById(id);
+  if (!svg) return;
+  const points = Array.isArray(data?.points) ? data.points.filter((p) => Number.isFinite(p?.[0]) && Number.isFinite(p?.[1]) && p[1] > 0) : [];
+  if (points.length < 2) { svg.innerHTML = ''; return; }
+
+  const W = 200, H = 60, PAD = 4;
+  const base = Number(data.previousClose);
+  const values = points.map((p) => p[1]);
+  const lo = Math.min(...values, Number.isFinite(base) ? base : Infinity);
+  const hi = Math.max(...values, Number.isFinite(base) ? base : -Infinity);
+  const span = hi - lo || 1;
+  const t0 = points[0][0];
+  const tSpan = points[points.length - 1][0] - t0 || 1;
+  const x = (t) => (((t - t0) / tSpan) * W).toFixed(1);
+  const y = (v) => (PAD + (1 - (v - lo) / span) * (H - PAD * 2)).toFixed(1);
+
+  const line = points.map(([t, v], i) => `${i ? 'L' : 'M'}${x(t)},${y(v)}`).join(' ');
+  const area = `${line} L${x(points[points.length - 1][0])},${H} L0,${H} Z`;
+  const cls = pctClass(Number(data.changePercent));
+  const baseLine = Number.isFinite(base) ? `<line class="spark-base" x1="0" x2="${W}" y1="${y(base)}" y2="${y(base)}"></line>` : '';
+  svg.innerHTML = `<path class="spark-area ${cls}" d="${area}"></path>${baseLine}<path class="spark-line ${cls}" d="${line}"></path>`;
+}
+
+// Horário de pregão (hh:mm de Brasília) vindo do Yahoo; padrão 10h00–17h00.
+function b3SessionMinutes(intraday) {
+  const sess = intraday?.b3Session;
+  if (sess && Number.isFinite(sess.start) && Number.isFinite(sess.end)) {
+    const open = minutesOfDaySP(new Date(sess.start * 1000));
+    const close = minutesOfDaySP(new Date(sess.end * 1000));
+    if (close > open) return { open, close };
+  }
+  return { open: 10 * 60, close: 17 * 60 };
+}
+
+function isB3SessionNow(intraday, now = new Date()) {
+  if (!isWeekdaySP(now)) return false;
+  const { open, close } = b3SessionMinutes(intraday);
+  const m = minutesOfDaySP(now);
+  return m >= open && m < close;
+}
+
+function renderMarketStatus(intraday = lastIntraday, now = new Date()) {
+  const el = document.getElementById('market-status');
+  if (!el) return;
+  const set = (text, cls) => { el.textContent = text; el.className = `market-status ${cls}`; };
+  if (!isWeekdaySP(now)) return set('B3 fechada · fim de semana', 'closed');
+
+  const { open, close } = b3SessionMinutes(intraday);
+  const m = minutesOfDaySP(now);
+  const hhmm = (mins) => `${String(Math.floor(mins / 60)).padStart(2, '0')}h${String(mins % 60).padStart(2, '0')}`;
+  const lastTrade = Number(intraday?.series?.IBOV?.marketTime);
+  const tradedToday = Number.isFinite(lastTrade) && sameDaySP(new Date(lastTrade * 1000), now);
+
+  if (m < open) return set(`Pré-abertura · abre ${hhmm(open)}`, 'pre');
+  if (m < close) {
+    // Meia hora depois da abertura sem nenhum negócio no dia: feriado ou pregão suspenso.
+    if (!tradedToday && intraday && m >= open + 30) return set('Sem pregão hoje', 'alert');
+    return set('B3 aberta', 'open');
+  }
+  if (intraday && !tradedToday) return set('Sem pregão hoje', 'closed');
+  return set(`B3 fechada · ${hhmm(close)}`, 'closed');
+}
+
+async function fetchIntraday() {
+  try {
+    const { data } = await fetchStaticJson('./data/intraday.json', 'intraday');
+    lastIntraday = data;
+    renderSpark('usd-spark', data?.series?.USDBRL);
+    renderSpark('eur-spark', data?.series?.EURBRL);
+    renderSpark('ibov-spark', data?.series?.IBOV);
+    return data;
+  } catch (error) {
+    console.error('Intraday:', error);
+    return null;
+  } finally {
+    renderMarketStatus();
+  }
+}
+
+// ---------- Expectativas Focus ----------
+
+async function fetchFocus() {
+  try {
+    const { data } = await fetchStaticJson('./data/focus.json', 'focus');
+    const selic = Number(data?.selic?.median);
+    const ipca = Number(data?.ipca?.median);
+    const year = String(data?.year ?? '');
+    const old = data?.status === 'stale' ? ' (ant.)' : '';
+    setText('selic-focus', Number.isFinite(selic) ? `Focus fim ${year}: ${fmt(selic)}%${old}` : 'Banco Central');
+    setText('ipca-focus', Number.isFinite(ipca) ? `Focus ${year}: ${fmt(ipca)}%${old}` : 'IBGE');
+    return data?.status === 'ok';
+  } catch (error) {
+    console.error('Focus:', error);
+    setText('selic-focus', 'Banco Central');
+    setText('ipca-focus', 'IBGE');
+    return false;
+  }
 }
 
 async function fetchStocksAndIndex() {
   try {
-    const { data, fromNetwork } = await fetchStaticJson('./data/brapi.json', 'brapi');
+    const [{ data, fromNetwork }, intraday] = await Promise.all([
+      fetchStaticJson('./data/brapi.json', 'brapi'),
+      fetchIntraday(),
+    ]);
     const stale = renderBRStocks(data);
-    return fromNetwork && data?.status === 'ok' && !stale;
+    const ibovOk = renderIbovKpi(data, intraday);
+    return fromNetwork && data?.status === 'ok' && !stale && ibovOk;
   } catch (error) {
     console.error('B3:', error);
     setPanelMessage('br-stocks', 'Cotações B3 temporariamente indisponíveis');
@@ -422,18 +559,26 @@ function renderGlobalStocks(payload) {
     return;
   }
 
+  const labels = { '^GSPC': 'SPX', '^IXIC': 'NASDAQ', 'DX-Y.NYB': 'DXY', '^TNX': 'US10Y', 'BZ=F': 'BRENT', 'HG=F': 'COBRE' };
+  const formatPrice = (s) => {
+    if (!Number.isFinite(Number(s.price)) || s.price === null) return '—';
+    if (s.unit === 'pct') return `${fmt(s.price)}%`;
+    if (s.unit === 'pts') return Number(s.price) >= 1000 ? `${fmt(s.price, 0)}` : fmt(s.price);
+    return `US$ ${fmt(s.price)}`;
+  };
+
   document.getElementById('global-stocks').innerHTML = stocks.map((s) => {
-    const pct = Number(s.changePercent);
-    const stale = s.stale ? ' · último dado válido' : '';
+    const pct = s.unavailable ? NaN : Number(s.changePercent);
+    const note = s.unavailable ? ' · indisponível' : s.stale ? ' · último dado válido' : '';
     return `<div class="stock-row">
-      <span class="s-ticker">${escapeHtml(s.symbol)}</span>
-      <span class="s-name">${escapeHtml((s.name || s.symbol) + stale)}</span>
-      <span class="s-price">US$ ${fmt(s.price)}</span>
-      <span class="s-pct ${pctClass(pct)}">${arrow(pct)}${fmtPct(pct)}</span>
+      <span class="s-ticker">${escapeHtml(labels[s.symbol] || s.symbol)}</span>
+      <span class="s-name">${escapeHtml((s.name || s.symbol) + note)}</span>
+      <span class="s-price">${escapeHtml(formatPrice(s))}</span>
+      <span class="s-pct ${pctClass(pct)}">${Number.isFinite(pct) ? arrow(pct) + fmtPct(pct) : '—'}</span>
     </div>`;
   }).join('');
 
-  setPanelAsOf('global-asof', 'NYSE / NASDAQ', payload?.updatedAt, payload?.status === 'stale');
+  setPanelAsOf('global-asof', 'Índices e commodities', payload?.updatedAt, payload?.status === 'stale');
 }
 
 async function fetchGlobalStocks() {
@@ -552,6 +697,7 @@ async function fetchAll() {
       fetchGlobalStocks(),
       fetchInfoMoneyNews(),
       fetchConstructionIndicators(),
+      fetchFocus(),
     ]);
 
     const failures = results.filter((r) => r.status !== 'fulfilled' || r.value !== true).length;
@@ -568,5 +714,7 @@ async function fetchAll() {
 
 tick();
 setInterval(tick, 1000);
+// O selo de pregão muda de estado com o relógio, sem esperar a próxima sincronização.
+setInterval(() => renderMarketStatus(), 60 * 1000);
 setInterval(updateCountdown, 1000);
 fetchAll();

@@ -4,8 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terminal Gazeta — Painel de Mercado</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="fonts/fonts.css?v=20261203-1" />
   <style>
     :root {
       --bg-void: #021B54;
@@ -104,7 +103,7 @@
     .refresh-btn:hover { background:var(--accent-copper); color:#021133; }
     .placeholder { color:var(--text-muted); opacity:.5; }
   </style>
-  <link rel="stylesheet" href="tv.css?v=20261130-1" />
+  <link rel="stylesheet" href="tv.css?v=20261203-1" />
 </head>
 <body>
   <div class="header">
@@ -115,7 +114,10 @@
       </div>
       <div class="header-title">Painel de Mercado</div>
     </div>
-    <div class="clock" id="clock">--:--:--</div>
+    <div class="header-right">
+      <span class="market-status" id="market-status" aria-live="polite"></span>
+      <div class="clock" id="clock">--:--:--</div>
+    </div>
   </div>
 
   <div class="center-section">
@@ -124,23 +126,26 @@
         <span class="kpi-box-label">Dólar Comercial</span>
         <span class="kpi-box-value placeholder" id="usd-val">—</span>
         <span class="kpi-box-delta neutral" id="usd-pct">—</span>
+        <svg class="kpi-spark" id="usd-spark" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"></svg>
       </div>
       <div class="kpi-box">
         <span class="kpi-box-label">Euro Comercial</span>
         <span class="kpi-box-value placeholder" id="eur-val">—</span>
         <span class="kpi-box-delta neutral" id="eur-pct">—</span>
+        <svg class="kpi-spark" id="eur-spark" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"></svg>
       </div>
       <div class="kpi-box">
         <span class="kpi-box-label">Ibovespa</span>
         <span class="kpi-box-value placeholder" id="ibov-val">—</span>
         <span class="kpi-box-delta neutral" id="ibov-pct">—</span>
+        <svg class="kpi-spark" id="ibov-spark" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"></svg>
       </div>
     </div>
 
     <div class="stocks-grid-2">
       <div class="panel-block">
         <div class="panel-header">
-          <span class="panel-title">Ibovespa — Ações BR</span>
+          <span class="panel-title">B3 — Construção e Insumos</span>
           <span class="panel-title" id="br-asof">B3 (08h / 12h / 16h)</span>
         </div>
         <div id="br-stocks"><div class="stock-row"><span class="s-ticker placeholder">Carregando...</span></div></div>
@@ -148,8 +153,8 @@
 
       <div class="panel-block">
         <div class="panel-header">
-          <span class="panel-title">Mercado Global — Tech</span>
-          <span class="panel-title" id="global-asof">NYSE / NASDAQ · AUTO</span>
+          <span class="panel-title">Mercado Global — Referências</span>
+          <span class="panel-title" id="global-asof">Índices e commodities</span>
         </div>
         <div id="global-stocks"><div class="stock-row"><span class="s-ticker placeholder">Carregando...</span></div></div>
       </div>
@@ -157,10 +162,10 @@
       <div class="macro-panel">
         <div class="panel-header"><span class="panel-title">Indicadores Econômicos</span><span class="panel-title">Macro</span></div>
         <div class="macro-list">
-          <div class="macro-item"><span class="macro-label">Taxa Selic</span><span class="macro-value placeholder" id="selic-val">—</span><div class="macro-sub"><span>Meta Copom</span><span>Banco Central</span></div></div>
+          <div class="macro-item"><span class="macro-label">Taxa Selic</span><span class="macro-value placeholder" id="selic-val">—</span><div class="macro-sub"><span>Meta Copom</span><span id="selic-focus">Banco Central</span></div></div>
           <div class="macro-item"><span class="macro-label">Taxa CDI</span><span class="macro-value placeholder" id="cdi-val">—</span><div class="macro-sub"><span>Taxa Anualizada</span><span>B3 / Cetip</span></div></div>
-          <div class="macro-item"><span class="macro-label">Inflação (IPCA)</span><span class="macro-value placeholder" id="ipca-val">—</span><div class="macro-sub"><span>Acumulado 12m</span><span>IBGE</span></div></div>
-          <div class="macro-item"><span class="macro-label">IGP-M</span><span class="macro-value placeholder" id="igpm-val">—</span><div class="macro-sub"><span>Acumulado 12m</span><span>FGV / BCB</span></div></div>
+          <div class="macro-item"><span class="macro-label">Inflação (IPCA)</span><span class="macro-value placeholder" id="ipca-val">—</span><div class="macro-sub"><span id="ipca-ref">Acumulado 12m</span><span id="ipca-focus">IBGE</span></div></div>
+          <div class="macro-item"><span class="macro-label">IGP-M</span><span class="macro-value placeholder" id="igpm-val">—</span><div class="macro-sub"><span id="igpm-ref">Acumulado 12m</span><span>FGV / BCB</span></div></div>
         </div>
       </div>
     </div>
@@ -178,13 +183,13 @@
   </div>
 
   <div class="footer">
-    <span>Fontes: InfoMoney · BCB · BRAPI (08h, 12h, 16h) · IBGE · FGV · Yahoo Finance</span>
+    <span>Fontes: InfoMoney · BCB (SGS e Focus) · BRAPI (08h, 12h, 16h) · IBGE · FGV · Yahoo Finance</span>
     <div class="footer-right"><span id="next-update"></span><button class="refresh-btn" onclick="fetchAll()">Atualizar</button></div>
   </div>
 
 <script src="reload-client.js?v=20260923-1"></script>
 <script src="fx-client.js?v=20261130-1"></script>
 <script src="news-client.js?v=20261130-1"></script>
-<script src="app.js?v=20261130-1"></script>
+<script src="app.js?v=20261203-1"></script>
 </body>
 </html>

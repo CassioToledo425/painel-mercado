@@ -37,7 +37,7 @@ permissions:
 # Uma execução por vez. O GitHub mantém só uma execução pendente por grupo e descarta as
 # anteriores; por isso a decisão sobre a B3 fica no coletor (janela pendente), não no cron.
 concurrency:
-  group: market-data-update
+  group: market-data-update-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -62,7 +62,8 @@ jobs:
           # force: execução manual com "atualizar_b3" ou push com [refresh-b3]
           # off:   demais pushes (nunca consulta a BRAPI)
           # auto:  agendamentos e execução manual padrão (no máximo 1 consulta por janela)
-          B3_MODE: ${{ (github.event_name == 'workflow_dispatch' && inputs.atualizar_b3) && 'force' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh-b3]')) && 'force' || github.event_name == 'push' && 'off' || 'auto' }}
+          # Fora do main (ramos de prévia) a BRAPI nunca é consultada.
+          B3_MODE: ${{ github.ref != 'refs/heads/main' && 'off' || (github.event_name == 'workflow_dispatch' && inputs.atualizar_b3) && 'force' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[refresh-b3]')) && 'force' || github.event_name == 'push' && 'off' || 'auto' }}
         run: node scripts/update-market-data.mjs
 
       - name: Atualizar notícias do InfoMoney
@@ -120,6 +121,14 @@ jobs:
           if (!Array.isArray(global.stocks) || global.stocks.length < 6) fail('global.json incompleto');
 
           if (!['ok', 'stale'].includes(news.status)) fail(`news.json com status ${news.status}`);
+
+          // Arquivos complementares (minigráficos, Ibovespa 15 min, Focus): só avisam, não derrubam a execução.
+          for (const name of ['intraday.json', 'focus.json']) {
+            try {
+              const extra = await load(name);
+              if (extra.status !== 'ok') console.warn(`[AVISO] ${name} com status ${extra.status}`);
+            } catch (e) { console.warn(`[AVISO] ${name} ausente ou inválido: ${e.message}`); }
+          }
           if (!Array.isArray(news.items) || news.items.length === 0) fail('news.json sem notícias');
 
           console.log(`[VALIDAÇÃO] FX USD/BRL=${fx.USDBRL.bid} EUR/BRL=${fx.EURBRL.bid} | B3=${brapi.status} (atualizada nesta execução: ${process.env.B3_RAN === 'true' ? 'sim' : 'não'}) | Global=${global.status} | InfoMoney=${news.status}`);

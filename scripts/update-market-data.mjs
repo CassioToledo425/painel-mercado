@@ -18,18 +18,29 @@ const B3_SLOTS = [8, 12, 16];
 // Respostas que indicam token inválido ou cota esgotada: insistir só gastaria mais requisições.
 const BRAPI_FATAL_STATUS = new Set([401, 402, 403, 429]);
 
+// Ações ligadas à construção civil e seus insumos. Trocar um papel por outro não muda o consumo
+// da BRAPI (1 requisição por papel por janela); cada papel a mais custa +3 requisições por dia.
 const B3 = [
   ['VALE3', 'VALE3.SA', 'Vale ON'],
+  ['GGBR4', 'GGBR4.SA', 'Gerdau PN'],
   ['PETR4', 'PETR4.SA', 'Petrobras PN'],
-  ['ITUB4', 'ITUB4.SA', 'Itaú Unibanco'],
-  ['BBDC4', 'BBDC4.SA', 'Bradesco PN'],
-  ['WEGE3', 'WEGE3.SA', 'WEG ON'],
-  ['MGLU3', 'MGLU3.SA', 'Magazine Luiza'],
+  ['ARML3', 'ARML3.SA', 'Armac ON'],
+  ['CYRE3', 'CYRE3.SA', 'Cyrela ON'],
+  ['MRVE3', 'MRVE3.SA', 'MRV ON'],
 ];
+// Referências globais (Yahoo, sem token). unit define a formatação na tela.
 const GLOBAL = [
-  ['AAPL', 'Apple'], ['MSFT', 'Microsoft'], ['NVDA', 'NVIDIA'],
-  ['GOOGL', 'Alphabet'], ['AMZN', 'Amazon'], ['META', 'Meta'],
+  ['^GSPC', 'S&P 500', 'pts'],
+  ['^IXIC', 'Nasdaq', 'pts'],
+  ['DX-Y.NYB', 'Índice Dólar (DXY)', 'pts'],
+  ['^TNX', 'Treasury 10 anos', 'pct'],
+  ['BZ=F', 'Petróleo Brent', 'usd'],
+  ['HG=F', 'Cobre (libra-peso)', 'usd'],
 ];
+// Séries do dia para os minigráficos (máximo de pontos guardados por série).
+const SPARK_MAX_POINTS = 120;
+// Expectativas Focus mudam uma vez por semana: o coletor só consulta de novo após este intervalo.
+const FOCUS_TTL_HOURS = 6;
 
 const nowIso = () => new Date().toISOString();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -107,7 +118,13 @@ export function currentB3Slot(now = new Date()) {
 }
 
 function lastB3Attempt(previous) {
-  const times = [previous?.b3AttemptAt, previous?.lastAttemptAt, previous?.updatedAt]
+  // b3AttemptAt marca só as tentativas da janela (BRAPI). Atualizações feitas por outro motivo
+  // (lista nova de ativos via Yahoo) não contam como janela atendida.
+  if (previous?.b3AttemptAt) {
+    const t = Date.parse(previous.b3AttemptAt);
+    return Number.isFinite(t) ? t : null;
+  }
+  const times = [previous?.lastAttemptAt, previous?.updatedAt]
     .map((v) => Date.parse(v))
     .filter(Number.isFinite);
   return times.length ? Math.max(...times) : null;
@@ -115,23 +132,60 @@ function lastB3Attempt(previous) {
 
 // ---------- Provedores ----------
 
-async function fetchYahoo(symbol, name) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1m&range=1d`;
+// Reduz a série a no máximo maxPoints pontos, preservando o último.
+function downsample(points, maxPoints = SPARK_MAX_POINTS) {
+  if (points.length <= maxPoints) return points;
+  const step = points.length / maxPoints;
+  const out = [];
+  for (let i = 0; i < maxPoints - 1; i += 1) out.push(points[Math.floor(i * step)]);
+  out.push(points[points.length - 1]);
+  return out;
+}
+
+// Consulta o gráfico do dia no Yahoo. Uma única requisição devolve a cotação atual,
+// a série intradiária (para os minigráficos) e o horário de pregão do dia.
+async function fetchYahooChart(symbol, name) {
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=5m&range=1d`;
   const data = await getJson(url, {
     headers: { 'user-agent': 'Mozilla/5.0', accept: 'application/json' },
   });
-  const meta = data?.chart?.result?.[0]?.meta ?? {};
+  const result = data?.chart?.result?.[0] ?? {};
+  const meta = result.meta ?? {};
   const price = num(meta.regularMarketPrice);
   const previousClose = num(meta.chartPreviousClose ?? meta.previousClose);
   if (price === null || previousClose === null || previousClose === 0) throw new Error('cotação inválida');
+
+  const stamps = Array.isArray(result.timestamp) ? result.timestamp : [];
+  const closes = result.indicators?.quote?.[0]?.close ?? [];
+  // O Yahoo devolve 0 ou null em intervalos sem negócio e às vezes repete o último horário:
+  // descarta esses pontos (nunca são cotações reais) e mantém um ponto por horário.
+  const byTime = new Map();
+  stamps.forEach((t, i) => {
+    const v = num(closes[i]);
+    if (Number.isFinite(t) && v !== null && v > 0) byTime.set(t, Number(v.toFixed(4)));
+  });
+  const series = downsample([...byTime.entries()].sort((x, y) => x[0] - y[0]));
+  const regular = meta.currentTradingPeriod?.regular ?? null;
+
   return {
-    symbol,
-    name,
-    price,
-    changePercent: ((price - previousClose) / previousClose) * 100,
-    marketTime: meta.regularMarketTime ?? null,
-    stale: false,
+    quote: {
+      symbol,
+      name,
+      price,
+      changePercent: ((price - previousClose) / previousClose) * 100,
+      marketTime: meta.regularMarketTime ?? null,
+      stale: false,
+    },
+    previousClose,
+    series,
+    session: regular && Number.isFinite(regular.start) && Number.isFinite(regular.end)
+      ? { start: regular.start, end: regular.end }
+      : null,
   };
+}
+
+async function fetchYahoo(symbol, name) {
+  return (await fetchYahooChart(symbol, name)).quote;
 }
 
 async function fetchBrapi(symbol, name) {
@@ -148,14 +202,56 @@ async function fetchBrapi(symbol, name) {
 
 // ---------- Câmbio (Yahoo, sem token: atualiza em toda execução) ----------
 
+// Ibovespa a cada execução pelo Yahoo (sem token), com a série do dia de Dólar, Euro e Ibovespa
+// para os minigráficos e o horário de pregão da B3. Não consome BRAPI.
+async function updateIntraday(fxCharts) {
+  const previous = await readPrevious('intraday.json');
+  let ibov = null;
+  try {
+    ibov = await fetchYahooChart('^BVSP', 'Ibovespa');
+  } catch (error) {
+    console.error(`[INTRADAY] Ibovespa: ${error.message}`);
+  }
+
+  const pack = (chart) => chart && {
+    price: chart.quote.price,
+    changePercent: chart.quote.changePercent,
+    previousClose: chart.previousClose,
+    marketTime: chart.quote.marketTime,
+    points: chart.series,
+  };
+
+  const series = {
+    USDBRL: pack(fxCharts?.usd) ?? previous?.series?.USDBRL ?? null,
+    EURBRL: pack(fxCharts?.eur) ?? previous?.series?.EURBRL ?? null,
+    IBOV: pack(ibov) ?? previous?.series?.IBOV ?? null,
+  };
+  const failed = !fxCharts || !ibov;
+  if (failed && !previous) {
+    if (!series.IBOV && !series.USDBRL) return;
+  }
+
+  await writeJson('intraday.json', {
+    status: failed ? 'stale' : 'ok',
+    updatedAt: failed ? previous?.updatedAt ?? nowIso() : nowIso(),
+    lastAttemptAt: nowIso(),
+    source: 'Yahoo Finance chart (5 min) via GitHub Actions',
+    b3Session: ibov?.session ?? previous?.b3Session ?? null,
+    series,
+  });
+  console.log(`[INTRADAY] ${failed ? 'Parcial (mantido último dado válido onde faltou)' : 'Ibovespa e séries do dia atualizados'}.`);
+}
+
 async function updateFX() {
   const previous = await readPrevious('fx.json');
 
   try {
-    const [usd, eur] = await Promise.all([
-      fetchYahoo('BRL=X', 'USD/BRL'),
-      fetchYahoo('EURBRL=X', 'EUR/BRL'),
+    const [usdChart, eurChart] = await Promise.all([
+      fetchYahooChart('BRL=X', 'USD/BRL'),
+      fetchYahooChart('EURBRL=X', 'EUR/BRL'),
     ]);
+    const usd = usdChart.quote;
+    const eur = eurChart.quote;
 
     await writeJson('fx.json', {
       status: 'ok',
@@ -174,6 +270,7 @@ async function updateFX() {
       },
     });
     console.log('[FX] Dólar e Euro atualizados via Yahoo Finance.');
+    return { usd: usdChart, eur: eurChart };
   } catch (error) {
     console.error(`[FX] ${error.message}`);
     if (previous?.USDBRL && previous?.EURBRL) {
@@ -202,15 +299,22 @@ async function updateFX() {
 function decideB3(previous) {
   if (!previous) return { run: true, useBrapi: B3_MODE !== 'off', reason: 'sem arquivo inicial' };
   if (B3_MODE === 'force') return { run: true, useBrapi: true, reason: 'atualização forçada' };
-  if (B3_MODE === 'off') return { run: false, reason: 'B3_MODE=off' };
-
-  const slot = currentB3Slot();
-  if (!slot) return { run: false, reason: 'fora das janelas da B3 (antes das 08h ou fim de semana)' };
+  const slot = B3_MODE === 'auto' ? currentB3Slot() : null;
   const last = lastB3Attempt(previous);
-  if (last !== null && last >= slot.start.getTime()) {
-    return { run: false, reason: `janela ${slot.label} já atendida` };
+  if (slot && !(last !== null && last >= slot.start.getTime())) {
+    return { run: true, useBrapi: true, reason: `janela ${slot.label} pendente`, slot: slot.label };
   }
-  return { run: true, useBrapi: true, reason: `janela ${slot.label} pendente`, slot: slot.label };
+
+  // Lista de ativos mudou: atualiza já pelo Yahoo, sem gastar BRAPI e sem dar a janela por atendida.
+  const current = (previous.stocks ?? []).map((s) => s.symbol).join(',');
+  const configured = B3.map(([symbol]) => symbol).join(',');
+  if (current !== configured) {
+    return { run: true, useBrapi: false, listChanged: true, reason: 'lista de ativos alterada (Yahoo, sem BRAPI)' };
+  }
+
+  if (B3_MODE === 'off') return { run: false, reason: 'B3_MODE=off' };
+  if (!slot) return { run: false, reason: 'fora das janelas da B3 (antes das 08h ou fim de semana)' };
+  return { run: false, reason: `janela ${slot.label} já atendida` };
 }
 
 async function updateB3() {
@@ -251,7 +355,9 @@ async function updateB3() {
   console.log(`[B3] Requisições BRAPI nesta execução: ${brapiCalls}.`);
 
   if (!decision.useBrapi || errors.length || stocks.length !== B3.length || !ibovespa) {
-    source = decision.useBrapi ? 'Yahoo Finance fallback (BRAPI indisponível)' : 'Yahoo Finance bootstrap';
+    source = decision.useBrapi
+      ? 'Yahoo Finance fallback (BRAPI indisponível)'
+      : decision.listChanged ? 'Yahoo Finance (lista de ativos nova)' : 'Yahoo Finance bootstrap';
     if (errors.length) console.error('[B3] Falhas BRAPI:', errors.join(' | '));
     stocks.length = 0;
     ibovespa = null;
@@ -269,8 +375,9 @@ async function updateB3() {
     await writeJson('brapi.json', {
       status: source === 'BRAPI' ? 'ok' : 'fallback',
       updatedAt: nowIso(),
-      b3AttemptAt: attemptAt,
-      b3Slot: decision.slot ?? null,
+      // Só uma tentativa na BRAPI conta como janela atendida.
+      b3AttemptAt: decision.useBrapi ? attemptAt : previous?.b3AttemptAt ?? null,
+      b3Slot: decision.useBrapi ? decision.slot ?? null : previous?.b3Slot ?? null,
       source,
       schedule: 'uma vez por janela: 08h / 12h / 16h (dias úteis) · America/Sao_Paulo',
       stocks,
@@ -285,7 +392,7 @@ async function updateB3() {
       ...previous,
       status: 'stale',
       lastAttemptAt: attemptAt,
-      b3AttemptAt: attemptAt,
+      b3AttemptAt: decision.useBrapi ? attemptAt : previous?.b3AttemptAt ?? null,
       warning: 'Falha na atualização; mantido o último dado válido.',
     });
   }
@@ -299,12 +406,13 @@ async function updateGlobal() {
   const stocks = [];
   let failures = 0;
 
-  for (const [symbol, name] of GLOBAL) {
-    try { stocks.push(await fetchYahoo(symbol, name)); }
+  for (const [symbol, name, unit] of GLOBAL) {
+    try { stocks.push({ ...(await fetchYahoo(symbol, name)), unit }); }
     catch (e) {
       failures += 1;
       const prev = old.get(symbol);
-      if (prev) stocks.push({ ...prev, stale: true });
+      // Sem dado anterior, a linha aparece como indisponível (nunca com valor inventado).
+      stocks.push(prev ? { ...prev, name, unit, stale: true } : { symbol, name, unit, price: null, changePercent: null, stale: true, unavailable: true });
       console.error(`[GLOBAL] ${symbol}: ${e.message}`);
     }
     await sleep(150);
@@ -324,8 +432,50 @@ async function updateGlobal() {
   });
 }
 
+// ---------- Expectativas Focus (BCB, sem token; semanal) ----------
+
+async function fetchFocus(indicator, year) {
+  const filter = encodeURIComponent(`Indicador eq '${indicator}' and DataReferencia eq '${year}' and baseCalculo eq 0`);
+  const url = `https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$top=1&$filter=${filter}&$orderby=Data%20desc&$format=json&$select=Indicador,Data,DataReferencia,Mediana`;
+  const data = await getJson(url, { headers: { accept: 'application/json' } });
+  const row = data?.value?.[0];
+  const median = num(row?.Mediana);
+  if (median === null) throw new Error(`Focus ${indicator} ${year} sem mediana`);
+  return { median, surveyDate: row.Data, year: String(year) };
+}
+
+async function updateFocus() {
+  const previous = await readPrevious('focus.json');
+  const age = (Date.now() - Date.parse(previous?.updatedAt)) / 3600000;
+  if (previous?.status === 'ok' && Number.isFinite(age) && age < FOCUS_TTL_HOURS) {
+    console.log('[FOCUS] Sem atualização: consultado há menos de 6 horas.');
+    return;
+  }
+
+  // A partir de outubro o ano corrente já está praticamente definido: mostra o ano seguinte.
+  const p = zonedParts(new Date());
+  const year = p.month >= 10 ? p.year + 1 : p.year;
+  try {
+    const [selic, ipca] = await Promise.all([fetchFocus('Selic', year), fetchFocus('IPCA', year)]);
+    await writeJson('focus.json', {
+      status: 'ok',
+      updatedAt: nowIso(),
+      source: 'BCB Boletim Focus (mediana, ExpectativasMercadoAnuais)',
+      year: String(year),
+      selic,
+      ipca,
+    });
+    console.log(`[FOCUS] Selic ${year}: ${selic.median} | IPCA ${year}: ${ipca.median} (pesquisa ${ipca.surveyDate}).`);
+  } catch (error) {
+    console.error(`[FOCUS] ${error.message}`);
+    if (previous) await writeJson('focus.json', { ...previous, status: 'stale', lastAttemptAt: nowIso() });
+  }
+}
+
 if (process.env.MARKET_DATA_NO_RUN !== 'true') {
-  await updateFX();
+  const fxCharts = await updateFX();
+  await updateIntraday(fxCharts);
   await updateB3();
   await updateGlobal();
+  await updateFocus();
 }
