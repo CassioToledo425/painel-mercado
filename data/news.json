@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T21:37:15.451Z",
+  "updatedAt": "2026-12-03T21:52:19.201Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo fecha com queda de US$ 2, enquanto mercado avalia aumento da oferta",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-fecha-com-queda-de-us-2-enquanto-mercado-avalia-aumento-da-oferta/",
+      "pubDate": null
+    },
+    {
       "title": "Wall St fecha sem direção única após senadores pressionarem CEO da Nvidia",
       "link": "https://www.infomoney.com.br/mercados/wall-st-fecha-sem-direcao-unica-apos-senadores-pressionarem-ceo-da-nvidia/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa repete pregão da véspera e perde mais de 1%; dólar sobe a R$ 5,68",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje sobe a R$ 5,86, após notícia sobre recuo em discussão de gastos do governo",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
       "pubDate": null
     }
   ]
