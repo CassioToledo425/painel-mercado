@@ -438,7 +438,7 @@ function renderIbovKpi(brapi, intraday) {
 function renderSpark(id, data) {
   const svg = document.getElementById(id);
   if (!svg) return;
-  const points = Array.isArray(data?.points) ? data.points.filter((p) => Number.isFinite(p?.[0]) && Number.isFinite(p?.[1])) : [];
+  const points = Array.isArray(data?.points) ? data.points.filter((p) => Number.isFinite(p?.[0]) && Number.isFinite(p?.[1]) && p[1] > 0) : [];
   if (points.length < 2) { svg.innerHTML = ''; return; }
 
   const W = 200, H = 60, PAD = 4;

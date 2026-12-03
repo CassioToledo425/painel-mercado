@@ -157,12 +157,14 @@ async function fetchYahooChart(symbol, name) {
 
   const stamps = Array.isArray(result.timestamp) ? result.timestamp : [];
   const closes = result.indicators?.quote?.[0]?.close ?? [];
-  const series = downsample(
-    stamps
-      .map((t, i) => [t, num(closes[i])])
-      .filter(([t, v]) => Number.isFinite(t) && v !== null)
-      .map(([t, v]) => [t, Number(v.toFixed(4))])
-  );
+  // O Yahoo devolve 0 ou null em intervalos sem negócio e às vezes repete o último horário:
+  // descarta esses pontos (nunca são cotações reais) e mantém um ponto por horário.
+  const byTime = new Map();
+  stamps.forEach((t, i) => {
+    const v = num(closes[i]);
+    if (Number.isFinite(t) && v !== null && v > 0) byTime.set(t, Number(v.toFixed(4)));
+  });
+  const series = downsample([...byTime.entries()].sort((x, y) => x[0] - y[0]));
   const regular = meta.currentTradingPeriod?.regular ?? null;
 
   return {
