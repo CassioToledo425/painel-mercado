@@ -236,3 +236,73 @@ body > * {
 .kpi-asof.stale,
 .panel-title.stale { color: var(--accent-copper); }
 .panel-title:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- Melhorias dez/2026 ---------- */
+
+/* Selo de pregão ao lado do relógio. */
+.header-right { display: flex; align-items: center; gap: 18px; }
+.market-status {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #C9D8EA;
+  white-space: nowrap;
+}
+.market-status:empty { display: none; }
+.market-status.open { color: var(--signal-up); border-color: rgba(94, 229, 138, 0.55); }
+.market-status.pre { color: var(--accent-copper); border-color: rgba(255, 200, 87, 0.5); }
+.market-status.closed { color: #C9D8EA; }
+.market-status.alert { color: var(--accent-copper); border-color: rgba(255, 200, 87, 0.5); }
+
+/* Minigráfico do dia dentro dos KPIs (não altera a altura da faixa). */
+.kpi-box { position: relative; overflow: hidden; }
+.kpi-spark {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 30%;
+  height: 58px;
+  transform: translateY(-50%);
+  overflow: visible;
+  pointer-events: none;
+}
+.kpi-spark .spark-base { stroke: rgba(255, 255, 255, 0.28); stroke-width: 1; stroke-dasharray: 3 4; vector-effect: non-scaling-stroke; fill: none; }
+.kpi-spark .spark-line { stroke-width: 2; fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.kpi-spark .spark-line.up { stroke: var(--signal-up); }
+.kpi-spark .spark-line.down { stroke: var(--signal-down); }
+.kpi-spark .spark-line.neutral { stroke: #B9C9DD; }
+.kpi-spark .spark-area.up { fill: rgba(94, 229, 138, 0.10); }
+.kpi-spark .spark-area.down { fill: rgba(255, 122, 122, 0.10); }
+.kpi-spark .spark-area.neutral { fill: rgba(185, 201, 221, 0.08); }
+
+/* Legibilidade à distância: textos secundários maiores. */
+.header-sub { font-size: 12px; }
+.macro-sub { font-size: 10.5px; }
+.footer { font-size: 11.5px; }
+.refresh-btn { font-size: 11px; }
+
+@media (max-height: 800px) {
+  .market-status { font-size: 10.5px; padding: 4px 9px; }
+  .header-right { gap: 14px; }
+  .kpi-spark { height: 46px; right: 12px; }
+  .header-sub { font-size: 10.5px; }
+  .macro-sub { font-size: 9.5px; }
+  .footer { font-size: 10.5px; }
+  .refresh-btn { font-size: 10px; }
+}
+
+/* Proteção contra marca na tela: deslocamento imperceptível de 1–2 px a cada ~2 min. */
+@keyframes pixel-shift {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(1px, 1px); }
+  40% { transform: translate(2px, 0); }
+  60% { transform: translate(1px, -1px); }
+  80% { transform: translate(0, 1px); }
+}
+.header, .center-section, .footer { animation: pixel-shift 600s steps(1, end) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .header, .center-section, .footer { animation: none; }
+}
