@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T21:22:27.542Z",
+  "updatedAt": "2026-12-03T21:37:15.451Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,18 +24,23 @@
       "pubDate": null
     },
     {
+      "title": "Wall St fecha sem direção única após senadores pressionarem CEO da Nvidia",
+      "link": "https://www.infomoney.com.br/mercados/wall-st-fecha-sem-direcao-unica-apos-senadores-pressionarem-ceo-da-nvidia/",
+      "pubDate": null
+    },
+    {
+      "title": "Taxas sobem após notícia de que Lula teria bloqueado discussão sobre gastos públicos",
+      "link": "https://www.infomoney.com.br/mercados/taxas-sobem-apos-noticia-de-que-lula-teria-bloqueado-discussao-sobre-gastos-publicos/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa repete pregão da véspera e perde mais de 1%; dólar sobe a R$ 5,68",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje sobe a R$ 5,86, após notícia sobre recuo em discussão de gastos do governo",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Vale projeta EBITDA de até US$ 23 bilhões em 2032 e admite aquisições seletivas",
-      "link": "https://www.infomoney.com.br/mercados/vale-projeta-ebitda-de-ate-us-23-bilhoes-em-2032-e-admite-aquisicoes-seletivas/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa recua com novas preocupações com o fiscal; dólar dispara",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "pubDate": null
     }
   ]
