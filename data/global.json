@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T13:53:55.422Z",
-  "lastAttemptAt": "2026-12-03T13:53:55.422Z",
+  "updatedAt": "2026-12-03T13:55:50.014Z",
+  "lastAttemptAt": "2026-12-03T13:55:50.014Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -25,36 +25,36 @@
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 104.983,
-      "changePercent": 0.14021900873746193,
-      "marketTime": 1796305432,
+      "price": 105.005,
+      "changePercent": 0.16120416650768526,
+      "marketTime": 1796305540,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^TNX",
       "name": "Treasury 10 anos",
-      "price": 5.026,
-      "changePercent": -0.9850217288231887,
-      "marketTime": 1796305125,
+      "price": 5.024,
+      "changePercent": -1.0244228343827453,
+      "marketTime": 1796305245,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
-      "name": "Petróleo Brent",
-      "price": 90.81,
-      "changePercent": -1.9965465141377017,
-      "marketTime": 1796305384,
+      "name": "Petróleo Brent (US$/barril)",
+      "price": 90.77,
+      "changePercent": -2.0397150874163614,
+      "marketTime": 1796305538,
       "stale": false,
       "unit": "usd"
     },
     {
-      "symbol": "TIO=F",
-      "name": "Minério de ferro",
-      "price": 161.91,
-      "changePercent": 20.99088327604245,
-      "marketTime": 1628647552,
+      "symbol": "HG=F",
+      "name": "Cobre (US$/lb)",
+      "price": 5.643,
+      "changePercent": -0.48496605237633117,
+      "marketTime": 1796305539,
       "stale": false,
       "unit": "usd"
     }
