@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T17:22:20.380Z",
+  "updatedAt": "2026-12-03T17:37:19.455Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Por que o Ibovespa cai mais de 1%, após dados mais fracos de produção?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-03122026/",
+      "pubDate": null
+    },
+    {
       "title": "Em audiência no Senado, CEO da Nvidia admite caso e rebate pontos sobre segurança",
       "link": "https://www.infomoney.com.br/mercados/audiencia-senado-ceo-nvidia-jensen-huang-03122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Vaga de Barroso no STF completa 411 dias e já registra maior vacância da história",
       "link": "https://www.infomoney.com.br/mercados/vaga-de-barroso-no-stf-completa-411-dias-e-ja-registra-maior-vacancia-da-historia/",
-      "pubDate": null
-    },
-    {
-      "title": "BMW Group investirá R$ 1,6 bi no Brasil até 2029",
-      "link": "https://www.infomoney.com.br/mercados/bmw-group-investira-r-16-bi-no-brasil-ate-2029/",
       "pubDate": null
     }
   ]
