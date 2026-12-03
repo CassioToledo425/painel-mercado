@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T14:52:18.496Z",
+  "updatedAt": "2026-12-03T15:07:22.189Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Totvs (TOTS3): Citi vê pouco espaço para novas altas e corta recomendação para neutra",
+      "link": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Embraer entregou 19 aeronaves em novembro, segundo relatório do Citi",
       "link": "https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/",
-      "pubDate": null
-    },
-    {
-      "title": "Raízen passará a concentrar produção de E2G na unidade Univalem, em São Paulo",
-      "link": "https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/",
       "pubDate": null
     }
   ]
