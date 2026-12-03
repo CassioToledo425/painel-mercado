@@ -1,59 +1,66 @@
 {
-  "status": "ok",
-  "updatedAt": "2026-12-03T11:07:17.179Z",
+  "status": "fallback",
+  "updatedAt": "2026-12-03T14:07:14.641Z",
   "b3AttemptAt": "2026-12-03T11:07:15.286Z",
   "b3Slot": "2026-12-03 08h",
-  "source": "BRAPI",
+  "source": "Yahoo Finance (lista de ativos nova)",
   "schedule": "uma vez por janela: 08h / 12h / 16h (dias úteis) · America/Sao_Paulo",
   "stocks": [
     {
       "symbol": "VALE3",
-      "name": "VALE3",
-      "price": 57.25,
-      "changePercent": 0.28,
-      "marketTime": "2026-12-02T21:30:30.000Z"
+      "name": "Vale ON",
+      "price": 57.94,
+      "changePercent": 1.205240174672485,
+      "marketTime": 1796305926,
+      "stale": false
+    },
+    {
+      "symbol": "GGBR4",
+      "name": "Gerdau PN",
+      "price": 25.24,
+      "changePercent": 0.7182761372705496,
+      "marketTime": 1796305914,
+      "stale": false
     },
     {
       "symbol": "PETR4",
-      "name": "PETR4",
-      "price": 41.81,
-      "changePercent": 0.05,
-      "marketTime": "2026-12-02T21:30:30.000Z"
+      "name": "Petrobras PN",
+      "price": 41.41,
+      "changePercent": -0.9567089213107048,
+      "marketTime": 1796305927,
+      "stale": false
     },
     {
-      "symbol": "ITUB4",
-      "name": "ITUB4",
-      "price": 41.34,
-      "changePercent": -2.36,
-      "marketTime": "2026-12-02T21:30:30.000Z"
+      "symbol": "ARML3",
+      "name": "Armac ON",
+      "price": 5.04,
+      "changePercent": -1.3698630136986356,
+      "marketTime": 1796305872,
+      "stale": false
     },
     {
-      "symbol": "BBDC4",
-      "name": "BBDC4",
-      "price": 14.92,
-      "changePercent": -3.24,
-      "marketTime": "2026-12-02T21:30:30.000Z"
+      "symbol": "CYRE3",
+      "name": "Cyrela ON",
+      "price": 21.34,
+      "changePercent": 2.0076481835563964,
+      "marketTime": 1796305924,
+      "stale": false
     },
     {
-      "symbol": "WEGE3",
-      "name": "WEGE3",
-      "price": 48.63,
-      "changePercent": -1.78,
-      "marketTime": "2026-12-02T21:30:30.000Z"
-    },
-    {
-      "symbol": "MGLU3",
-      "name": "MGLU3",
-      "price": 10.7,
-      "changePercent": -11.13,
-      "marketTime": "2026-12-02T21:30:30.000Z"
+      "symbol": "MRVE3",
+      "name": "MRV ON",
+      "price": 5.49,
+      "changePercent": 0.36563071297989874,
+      "marketTime": 1796305926,
+      "stale": false
     }
   ],
   "ibovespa": {
     "symbol": "^BVSP",
-    "name": "IBOVESPA",
-    "price": 172625.31,
-    "changePercent": -1.15,
-    "marketTime": "2026-12-02T21:17:00.000Z"
+    "name": "Ibovespa",
+    "price": 172087.19,
+    "changePercent": -0.3117271737267237,
+    "marketTime": 1796305921,
+    "stale": false
   }
 }
