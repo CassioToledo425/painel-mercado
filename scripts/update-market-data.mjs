@@ -34,8 +34,8 @@ const GLOBAL = [
   ['^IXIC', 'Nasdaq', 'pts'],
   ['DX-Y.NYB', 'Índice Dólar (DXY)', 'pts'],
   ['^TNX', 'Treasury 10 anos', 'pct'],
-  ['BZ=F', 'Petróleo Brent (US$/barril)', 'usd'],
-  ['HG=F', 'Cobre (US$/lb)', 'usd'],
+  ['BZ=F', 'Petróleo Brent', 'usd'],
+  ['HG=F', 'Cobre (libra-peso)', 'usd'],
 ];
 // Séries do dia para os minigráficos (máximo de pontos guardados por série).
 const SPARK_MAX_POINTS = 120;

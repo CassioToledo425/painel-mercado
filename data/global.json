@@ -42,7 +42,7 @@
     },
     {
       "symbol": "BZ=F",
-      "name": "Petróleo Brent (US$/barril)",
+      "name": "Petróleo Brent",
       "price": 90.73,
       "changePercent": -2.082883660695006,
       "marketTime": 1796305938,
@@ -51,7 +51,7 @@
     },
     {
       "symbol": "HG=F",
-      "name": "Cobre (US$/lb)",
+      "name": "Cobre (libra-peso)",
       "price": 5.6385,
       "changePercent": -0.5643241336742797,
       "marketTime": 1796305938,
