@@ -1,56 +1,62 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T13:37:25.886Z",
-  "lastAttemptAt": "2026-12-03T13:37:25.886Z",
+  "updatedAt": "2026-12-03T13:53:55.422Z",
+  "lastAttemptAt": "2026-12-03T13:53:55.422Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
-      "symbol": "AAPL",
-      "name": "Apple",
-      "price": 350.95,
-      "changePercent": -0.06833907571400355,
-      "marketTime": 1796245201,
-      "stale": false
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7401.26,
+      "changePercent": -0.039707193214656544,
+      "marketTime": 1796246985,
+      "stale": false,
+      "unit": "pts"
     },
     {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "price": 476.54,
-      "changePercent": 0.22714844571573656,
-      "marketTime": 1796245201,
-      "stale": false
+      "symbol": "^IXIC",
+      "name": "Nasdaq",
+      "price": 24689.012,
+      "changePercent": -0.44772092569018057,
+      "marketTime": 1796249759,
+      "stale": false,
+      "unit": "pts"
     },
     {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 151.72,
-      "changePercent": -3.004730852832112,
-      "marketTime": 1796245200,
-      "stale": false
+      "symbol": "DX-Y.NYB",
+      "name": "Índice Dólar (DXY)",
+      "price": 104.983,
+      "changePercent": 0.14021900873746193,
+      "marketTime": 1796305432,
+      "stale": false,
+      "unit": "pts"
     },
     {
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "price": 291.63,
-      "changePercent": -2.7818984915409706,
-      "marketTime": 1796245201,
-      "stale": false
+      "symbol": "^TNX",
+      "name": "Treasury 10 anos",
+      "price": 5.026,
+      "changePercent": -0.9850217288231887,
+      "marketTime": 1796305125,
+      "stale": false,
+      "unit": "pct"
     },
     {
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "price": 262.47,
-      "changePercent": -0.0038098140810693785,
-      "marketTime": 1796245200,
-      "stale": false
+      "symbol": "BZ=F",
+      "name": "Petróleo Brent",
+      "price": 90.81,
+      "changePercent": -1.9965465141377017,
+      "marketTime": 1796305384,
+      "stale": false,
+      "unit": "usd"
     },
     {
-      "symbol": "META",
-      "name": "Meta",
-      "price": 646.3,
-      "changePercent": -0.2577279812337103,
-      "marketTime": 1796245201,
-      "stale": false
+      "symbol": "TIO=F",
+      "name": "Minério de ferro",
+      "price": 161.91,
+      "changePercent": 20.99088327604245,
+      "marketTime": 1628647552,
+      "stale": false,
+      "unit": "usd"
     }
   ]
 }

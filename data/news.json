@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T13:37:26.363Z",
+  "updatedAt": "2026-12-03T13:53:56.923Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "CPFL (CPFE3) e Engie (EGIE3) devem gerar pouco valor com leilão de baterias, diz BBA",
+      "link": "https://www.infomoney.com.br/mercados/cpfl-cpfe3-e-engie-egie3-devem-gerar-pouco-valor-com-leilao-de-baterias-diz-bba/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 172 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro cai 1% com exterior negativo e expectativa por medidas econômicas",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-exterior-negativo-e-expectativa-por-medidas-economicas/",
       "pubDate": null
     }
   ]
