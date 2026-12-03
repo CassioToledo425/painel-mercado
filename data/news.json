@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T13:07:15.572Z",
+  "updatedAt": "2026-12-03T13:18:09.209Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Futuro cai 1% com exterior negativo e expectativa por medidas econômicas",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-exterior-negativo-e-expectativa-por-medidas-economicas/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "pubDate": null
     }
   ]
