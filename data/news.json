@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-03T15:37:16.992Z",
+  "updatedAt": "2026-12-03T15:48:58.783Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "BMW Group investirá R$ 1,6 bi no Brasil até 2029",
+      "link": "https://www.infomoney.com.br/mercados/bmw-group-investira-r-16-bi-no-brasil-ate-2029/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 172 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
-      "pubDate": null
-    },
-    {
-      "title": "PMI de serviços do Brasil sobe a 46,8 pontos em novembro, de 44,5 em outubro",
-      "link": "https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/",
       "pubDate": null
     }
   ]
