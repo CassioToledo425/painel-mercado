@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T13:22:31.101Z",
+  "updatedAt": "2026-12-04T13:37:18.104Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje inverte sinal e opera em leve baixa após payroll abaixo do esperado",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+      "pubDate": null
+    },
+    {
+      "title": "RAIZ55: UBS BB eleva recomendação de ações da Raízen para neutra após tombo de 60%",
+      "link": "https://www.infomoney.com.br/mercados/raiz55-raizen-ubs-bb-eleva-recomendacao-neutra-desempenho-acoes/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Usiminas (USIM5) cai 60% desde junho: o que esperar das ações agora?",
       "link": "https://www.infomoney.com.br/mercados/usiminas-usim5-analise-tecnica-acoes-dezembro-2026/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje avança e chega a bater R$ 5,70 à espera do payroll",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro cai com cautela antes de dados de emprego dos EUA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-cautela-antes-de-dados-de-emprego-dos-eua/",
       "pubDate": null
     }
   ]
