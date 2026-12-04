@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T18:52:16.637Z",
+  "updatedAt": "2026-12-04T19:07:28.159Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa passa a oscilar, depois de subir desde a abertura",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+      "pubDate": null
+    },
+    {
+      "title": "BBI: Ajuste da CMED deve voltar a acompanhar a inflação em 2027, atingindo 5,8%",
+      "link": "https://www.infomoney.com.br/mercados/bbi-ajuste-da-cmed-deve-voltar-a-acompanhar-a-inflacao-em-2027-atingindo-58/",
+      "pubDate": null
+    },
+    {
       "title": "Queda das margens de diesel: o que muda para Petrobras, PRIO e distribuidoras?",
       "link": "https://www.infomoney.com.br/mercados/queda-das-margens-de-diesel-o-que-muda-para-petrobras-prio-e-distribuidoras/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
-      "link": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "pubDate": null
     }
   ]
