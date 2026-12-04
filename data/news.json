@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T13:07:14.546Z",
+  "updatedAt": "2026-12-04T13:22:31.101Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+      "pubDate": null
+    },
+    {
       "title": "Usiminas (USIM5) cai 60% desde junho: o que esperar das ações agora?",
       "link": "https://www.infomoney.com.br/mercados/usiminas-usim5-analise-tecnica-acoes-dezembro-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Futuro cai com cautela antes de dados de emprego dos EUA",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-cautela-antes-de-dados-de-emprego-dos-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Bitcoin (BTC) pode cair abaixo de US$ 40 mil? Veja o que mostram os gráficos",
-      "link": "https://www.infomoney.com.br/mercados/bitcoin-btc-pode-cair-abaixo-40-mil-analise-tecnica/",
       "pubDate": null
     }
   ]
