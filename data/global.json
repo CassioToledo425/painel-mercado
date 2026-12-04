@@ -1,33 +1,33 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T19:07:24.162Z",
-  "lastAttemptAt": "2026-12-04T19:07:24.162Z",
+  "updatedAt": "2026-12-04T19:22:15.745Z",
+  "lastAttemptAt": "2026-12-04T19:22:15.745Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7302.64,
-      "changePercent": -1.3953588856572559,
-      "marketTime": 1796411242,
+      "price": 7306.34,
+      "changePercent": -1.345399258437093,
+      "marketTime": 1796412133,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 24199.314,
-      "changePercent": -2.315850065918495,
-      "marketTime": 1796411239,
+      "price": 24227.201,
+      "changePercent": -2.2032800199571936,
+      "marketTime": 1796412133,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 104.888,
-      "changePercent": -0.143756128676012,
-      "marketTime": 1796410640,
+      "price": 104.892,
+      "changePercent": -0.1399480193071198,
+      "marketTime": 1796411532,
       "stale": false,
       "unit": "pts"
     },
@@ -36,25 +36,25 @@
       "name": "Treasury 10 anos",
       "price": 5.014,
       "changePercent": -1.2214283621805462,
-      "marketTime": 1796410324,
+      "marketTime": 1796411224,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 91.7,
-      "changePercent": -1.3341941037228264,
-      "marketTime": 1796410610,
+      "price": 91.78,
+      "changePercent": -1.2481170647729682,
+      "marketTime": 1796411522,
       "stale": false,
       "unit": "usd"
     },
     {
       "symbol": "HG=F",
       "name": "Cobre (libra-peso)",
-      "price": 5.664,
-      "changePercent": -0.5530682117461206,
-      "marketTime": 1796410640,
+      "price": 5.6695,
+      "changePercent": -0.45650074620313935,
+      "marketTime": 1796411507,
       "stale": false,
       "unit": "usd"
     }

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T19:07:28.159Z",
+  "updatedAt": "2026-12-04T19:22:20.064Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bitcoin estende perdas e cai abaixo dos US$ 50 mil com temores sobre criptografia",
+      "link": "https://www.infomoney.com.br/mercados/bitcoin-estende-queda-com-temores-sobre-ia-e-computacao-quantica-abalando-mercados/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa passa a oscilar, depois de subir desde a abertura",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Queda das margens de diesel: o que muda para Petrobras, PRIO e distribuidoras?",
       "link": "https://www.infomoney.com.br/mercados/queda-das-margens-de-diesel-o-que-muda-para-petrobras-prio-e-distribuidoras/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
       "pubDate": null
     }
   ]
