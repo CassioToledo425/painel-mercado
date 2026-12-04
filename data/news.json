@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T11:22:15.277Z",
+  "updatedAt": "2026-12-04T11:37:14.848Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Itaú Unibanco (ITUB4) emite Letras Financeiras Perpétuas no montante de R$ 1,9 bilhão",
+      "link": "https://www.infomoney.com.br/mercados/itau-unibanco-itub4-emite-letras-financeiras-perpetuas-no-montante-de-r-19-bilhao/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+      "pubDate": null
+    },
+    {
       "title": "Oi suspende assembleia de acionistas por determinação judicial",
       "link": "https://www.infomoney.com.br/mercados/oi-suspende-assembleia-de-acionistas-por-determinacao-judicial/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia/",
-      "pubDate": null
-    },
-    {
-      "title": "O alerta sobre a desaceleração da OpenAI que alimentou a venda global de ações de IA",
-      "link": "https://www.infomoney.com.br/mercados/o-alerta-sobre-a-desaceleracao-da-openai-que-alimentou-a-venda-global-de-acoes-de-ia/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "pubDate": null
     }
   ]
