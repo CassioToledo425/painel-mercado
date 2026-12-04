@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T16:22:16.251Z",
+  "updatedAt": "2026-12-04T16:37:15.597Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+      "pubDate": null
+    },
+    {
       "title": "Brava Energia (BRAV3): ações caem forte com queda da produção e do petróleo",
       "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-acoes-caem-forte-com-queda-da-producao-e-do-petroleo/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Isa Energia Brasil investe R$ 84 mi na modernização de linha de transmissão em SP",
       "link": "https://www.infomoney.com.br/mercados/isa-energia-brasil-investe-r-84-mi-na-modernizacao-de-linha-de-transmissao-em-sp/",
-      "pubDate": null
-    },
-    {
-      "title": "Nasdaq recua à medida que Nvidia e OpenAI alimentam novos temores com IA",
-      "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
       "pubDate": null
     }
   ]
