@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T15:07:22.658Z",
+  "updatedAt": "2026-12-04T15:22:35.898Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Leilão de baterias tem retornos de até 15% e pode beneficiar WEG, dizem bancos",
+      "link": "https://www.infomoney.com.br/mercados/leilao-de-baterias-tem-retornos-de-ate-15-e-pode-beneficiar-weg-dizem-bancos/",
+      "pubDate": null
+    },
+    {
       "title": "Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral",
       "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
       "pubDate": null
     }
   ]
