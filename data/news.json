@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T14:52:19.775Z",
+  "updatedAt": "2026-12-04T15:07:22.658Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Nasdaq e S&P 500 caem com Nvidia após notícia de atraso de relatório trimestral",
+      "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
+      "pubDate": null
+    },
+    {
       "title": "Desconfiança do mercado com ajuste fiscal volta e afetam Bolsa e real em dezembro",
       "link": "https://www.infomoney.com.br/mercados/o-freio-do-rali-bolsa-e-real-caem-em-dezembro-e-mercado-volta-a-cobrar-ajuste-fiscal/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
-      "pubDate": null
-    },
-    {
-      "title": "Anthropic entra no Nasdaq-100 em 21 de dezembro pela regra de entrada rápida",
-      "link": "https://www.infomoney.com.br/mercados/anthropic-entra-no-nasdaq-100-em-21-de-dezembro-pela-regra-de-entrada-rapida/",
       "pubDate": null
     }
   ]
