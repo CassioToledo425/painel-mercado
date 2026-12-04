@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T16:52:16.008Z",
+  "updatedAt": "2026-12-04T17:07:18.079Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
+      "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Exterior pode \"ajudar\" o Ibovespa em meio à volatilidade do mercado com fiscal?",
       "link": "https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "pubDate": null
     }
   ]
