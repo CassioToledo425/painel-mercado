@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T20:37:17.319Z",
+  "updatedAt": "2026-12-04T20:52:24.126Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas fecham em alta, mas distantes dos picos da sessão, com pacote fiscal no foco",
+      "link": "https://www.infomoney.com.br/mercados/taxas-fecham-em-alta-mas-distantes-dos-picos-da-sessao-com-pacote-fiscal-no-foco/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-04122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Bitcoin estende perdas e cai abaixo dos US$ 50 mil com temores sobre criptografia",
-      "link": "https://www.infomoney.com.br/mercados/bitcoin-estende-queda-com-temores-sobre-ia-e-computacao-quantica-abalando-mercados/",
       "pubDate": null
     }
   ]
