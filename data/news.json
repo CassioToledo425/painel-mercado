@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T14:37:15.087Z",
+  "updatedAt": "2026-12-04T14:52:19.775Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Desconfiança do mercado com ajuste fiscal volta e afetam Bolsa e real em dezembro",
+      "link": "https://www.infomoney.com.br/mercados/o-freio-do-rali-bolsa-e-real-caem-em-dezembro-e-mercado-volta-a-cobrar-ajuste-fiscal/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-altas-firmes-em-meio-a-preocupacoes-com-a-politica-fiscal/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Anthropic entra no Nasdaq-100 em 21 de dezembro pela regra de entrada rápida",
       "link": "https://www.infomoney.com.br/mercados/anthropic-entra-no-nasdaq-100-em-21-de-dezembro-pela-regra-de-entrada-rapida/",
-      "pubDate": null
-    },
-    {
-      "title": "Brava Energia (BRAV3) produz 61.312 boe/d em novembro",
-      "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-produz-61-312-boe-d-em-novembro/",
-      "pubDate": null
-    },
-    {
-      "title": "Tecnisa diz que grupo controlador aumentou participação na empresa para 45%",
-      "link": "https://www.infomoney.com.br/mercados/tecnisa-diz-que-grupo-controlador-aumentou-participacao-na-empresa-para-45/",
       "pubDate": null
     }
   ]
