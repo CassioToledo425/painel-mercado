@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T22:25:52.106Z",
-  "lastAttemptAt": "2026-12-04T22:25:52.106Z",
+  "updatedAt": "2026-12-05T02:52:13.072Z",
+  "lastAttemptAt": "2026-12-05T02:52:13.072Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -17,16 +17,16 @@
       "symbol": "^IXIC",
       "name": "Nasdaq",
       "price": 24186.78,
-      "changePercent": -2.3664454313604137,
-      "marketTime": 1796422559,
+      "changePercent": -2.366366608807981,
+      "marketTime": 1796422560,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 104.945,
-      "changePercent": -0.08949057016918316,
+      "price": 104.898,
+      "changePercent": 0,
       "marketTime": 1796421599,
       "stale": false,
       "unit": "pts"

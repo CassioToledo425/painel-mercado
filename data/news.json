@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-04T22:25:55.643Z",
+  "updatedAt": "2026-12-05T02:52:13.698Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "RD Saúde (RADL3) aprova R$ 165,8 mi em proventos",
+      "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos/",
+      "pubDate": null
+    },
+    {
+      "title": "Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestre",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/",
+      "pubDate": null
+    },
+    {
       "title": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
       "link": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo; entenda",
       "link": "https://www.infomoney.com.br/mercados/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-entenda/",
-      "pubDate": null
-    },
-    {
-      "title": "Saúde: Santander rebaixa Fleury e Dasa e coloca Rede D'Or como principal recomendação",
-      "link": "https://www.infomoney.com.br/mercados/saude-santander-rebaixa-fleury-e-dasa-e-coloca-rede-dor-como-principal-recomendacao/",
-      "pubDate": null
-    },
-    {
-      "title": "Brava Energia (BRAV3): ações caem mais de 4% com queda da produção e do petróleo",
-      "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-acoes-caem-forte-com-queda-da-producao-e-do-petroleo/",
       "pubDate": null
     }
   ]
