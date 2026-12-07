@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T21:37:13.811Z",
+  "updatedAt": "2026-12-07T21:52:17.232Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%",
+      "link": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
+      "pubDate": null
+    },
+    {
       "title": "Tesla e SpaceX encerram negociações sobre fusão após impasse; ação TSLA cai 10%",
       "link": "https://www.infomoney.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-acao-tsla-cai-forte/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Wall Street fecha em queda conforme aumentam preocupações com crescimento da IA",
       "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-recuam-com-preocupacoes-sobre-crescimento-da-ia/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
       "pubDate": null
     }
   ]
