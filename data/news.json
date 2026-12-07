@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T16:22:15.178Z",
+  "updatedAt": "2026-12-07T16:37:20.905Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "País pode perder entre 1,17% e 1,35% do PIB até 2030 com crise climática",
+      "link": "https://www.infomoney.com.br/mercados/pais-pode-perder-entre-117-e-135-do-pib-ate-2030-com-crise-climatica/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas dos DIs têm quedas firmes com noticiário sobre pacote fiscal",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-firmes-com-noticiario-sobre-pacote-fiscal/",
-      "pubDate": null
-    },
-    {
-      "title": "Além da Selic: o que pode destravar um retorno de 25% nos fundos imobiliários?",
-      "link": "https://www.infomoney.com.br/mercados/fundos-imobiliarios-retorno-25-juros-selic/",
       "pubDate": null
     }
   ]
