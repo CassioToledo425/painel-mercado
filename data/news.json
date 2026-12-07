@@ -44,10 +44,10 @@
       "pubDate": null
     }
   ],
-  "lastAttemptAt": "2026-12-07T13:22:35.175Z",
+  "lastAttemptAt": "2026-12-07T13:37:14.351Z",
   "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
   "errors": [
-    "RSS: HTTP 502",
-    "HTML: This operation was aborted"
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: HTTP 502"
   ]
 }
