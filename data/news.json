@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T15:07:17.268Z",
+  "updatedAt": "2026-12-07T15:22:36.687Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Além da Selic: o que pode destravar um retorno de 25% nos fundos imobiliários?",
+      "link": "https://www.infomoney.com.br/mercados/fundos-imobiliarios-retorno-25-juros-selic/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Black Friday perde força e BBA alerta para impacto das compras antecipadas no varejo",
       "link": "https://www.infomoney.com.br/mercados/black-friday-perde-forca-e-bba-alerta-para-impacto-das-compras-antecipadas-no-varejo/",
-      "pubDate": null
-    },
-    {
-      "title": "Futuros do minério de ferro caem com demanda fraca da China",
-      "link": "https://www.infomoney.com.br/mercados/futuros-do-minerio-de-ferro-caem-com-demanda-fraca-da-china/",
       "pubDate": null
     }
   ]
