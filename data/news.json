@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T14:37:18.032Z",
+  "updatedAt": "2026-12-07T14:52:18.294Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,13 +24,8 @@
       "pubDate": null
     },
     {
-      "title": "Black Friday perde força e BBA alerta para impacto das compras antecipadas no varejo",
-      "link": "https://www.infomoney.com.br/mercados/black-friday-perde-forca-e-bba-alerta-para-impacto-das-compras-antecipadas-no-varejo/",
-      "pubDate": null
-    },
-    {
-      "title": "Futuros do minério de ferro caem com demanda fraca da China",
-      "link": "https://www.infomoney.com.br/mercados/futuros-do-minerio-de-ferro-caem-com-demanda-fraca-da-china/",
+      "title": "Ibovespa avança com mercado atento a mais detalhes sobre novo pacote de ajuste fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
       "pubDate": null
     },
     {
@@ -39,8 +34,13 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
+      "title": "Black Friday perde força e BBA alerta para impacto das compras antecipadas no varejo",
+      "link": "https://www.infomoney.com.br/mercados/black-friday-perde-forca-e-bba-alerta-para-impacto-das-compras-antecipadas-no-varejo/",
+      "pubDate": null
+    },
+    {
+      "title": "Futuros do minério de ferro caem com demanda fraca da China",
+      "link": "https://www.infomoney.com.br/mercados/futuros-do-minerio-de-ferro-caem-com-demanda-fraca-da-china/",
       "pubDate": null
     }
   ]
