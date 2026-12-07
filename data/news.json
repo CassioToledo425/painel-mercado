@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T12:07:13.635Z",
+  "updatedAt": "2026-12-07T12:22:21.944Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -29,6 +29,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro cai com expectativa por anúncio de medidas de ajuste fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-expectativa-por-anuncio-de-medidas-de-ajuste-fiscal/",
+      "pubDate": null
+    },
+    {
       "title": "Ataques cibernéticos atingem empresas e leva companhia japonesa a desistir de IPO",
       "link": "https://www.infomoney.com.br/mercados/ataques-ciberneticos-atingem-empresas-e-leva-companhia-japonesa-a-desistir-de-ipo/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Casas Bahia, Vale, Camil, Alupar, Vibra e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "JPMorgan vê Trabuco reduzindo riscos, mas alerta para 2027 difícil para Brasil",
-      "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/",
       "pubDate": null
     }
   ]
