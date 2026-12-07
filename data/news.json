@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T11:52:16.409Z",
+  "updatedAt": "2026-12-07T12:07:13.635Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ataques cibernéticos atingem empresas e leva companhia japonesa a desistir de IPO",
+      "link": "https://www.infomoney.com.br/mercados/ataques-ciberneticos-atingem-empresas-e-leva-companhia-japonesa-a-desistir-de-ipo/",
+      "pubDate": null
+    },
+    {
       "title": "Casas Bahia, Vale, Camil, Alupar, Vibra e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/casas-bahia-vale-camil-alupar-vibra-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "JPMorgan vê Trabuco reduzindo riscos, mas alerta para 2027 difícil para Brasil",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Alupar investirá R$ 650 milhões em projeto de armazenamento de energia no Ceará",
-      "link": "https://www.infomoney.com.br/mercados/alupar-investira-r-650-milhoes-em-projeto-de-armazenamento-de-energia-no-ceara/",
       "pubDate": null
     }
   ]
