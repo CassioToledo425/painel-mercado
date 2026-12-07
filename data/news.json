@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T21:07:14.394Z",
+  "updatedAt": "2026-12-07T21:22:14.236Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-07122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje cai a R$ 5,69, longe da mínima do dia, após anúncio de proposta fiscal",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa: por que índice virou para queda após o anúncio do novo pacote fiscal?",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
       "pubDate": null
     }
   ]
