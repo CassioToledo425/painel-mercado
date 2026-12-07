@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T19:07:18.102Z",
+  "updatedAt": "2026-12-07T19:37:21.960Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,23 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa perde potência e oscila, com anúncio de pacote fiscal",
+      "title": "Ibovespa: por que índice virou para queda após o anúncio do novo pacote fiscal?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar hoje ameniza queda após anúncio de nova proposta fiscal",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa recua e luta pelos 169 mil, com anúncio de pacote fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
       "pubDate": null
     },
     {
-      "title": "Engie, Alupar e CPFL podem ter retornos de até 22% com leilões de baterias",
-      "link": "https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/",
-      "pubDate": null
-    },
-    {
-      "title": "Azzas (AZZA3): cisão parcial avança e assembleia é marcada para dia 23; o que olhar?",
-      "link": "https://www.infomoney.com.br/mercados/azzas-azza3-cisao-parcial-avanca-e-assembleia-e-marcada-para-dia-23-o-que-olhar/",
-      "pubDate": null
-    },
-    {
-      "title": "Banco do Brasil (BBAS3) se torna aposta controversa entre os bancões para 2027",
-      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-se-torna-aposta-controversa-entre-os-bancoes-para-2027/",
+      "title": "PEC do ajuste fiscal: entenda em 8 pontos o pacote anunciado pelo governo",
+      "link": "https://www.infomoney.com.br/mercados/pec-do-ajuste-fiscal-entenda-em-8-pontos-o-pacote-anunciado-pelo-governo/",
       "pubDate": null
     }
   ]
