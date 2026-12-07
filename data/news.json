@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-07T13:07:18.622Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-eleva-a-r8-por-acao-oferta-para-aumentar-fatia-na-kepler-weber/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-07T13:22:35.175Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: HTTP 502",
+    "HTML: This operation was aborted"
   ]
 }
