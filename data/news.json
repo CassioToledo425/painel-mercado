@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T11:22:19.349Z",
+  "updatedAt": "2026-12-07T11:37:17.805Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "JPMorgan vê Trabuco reduzindo riscos, mas alerta para 2027 difícil para Brasil",
+      "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-trabuco-reduzindo-riscos-mas-alerta-para-2027-dificil-para-brasil/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Neoenergia conquista 3 projetos em leilões de baterias",
       "link": "https://www.infomoney.com.br/mercados/neoenergia-conquista-3-projetos-em-leiloes-de-baterias/",
-      "pubDate": null
-    },
-    {
-      "title": "Iguatemi (IGTI11) capta R$ 640 milhões via CRI",
-      "link": "https://www.infomoney.com.br/mercados/iguatemi-igti11-capta-r-640-milhoes-via-cri/",
       "pubDate": null
     }
   ]
