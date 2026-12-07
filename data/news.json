@@ -1,6 +1,6 @@
 {
-  "status": "stale",
-  "updatedAt": "2026-12-07T13:07:18.622Z",
+  "status": "ok",
+  "updatedAt": "2026-12-07T14:22:18.292Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje recua com mercado à espera de nova proposta fiscal",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/",
       "pubDate": null
@@ -37,17 +42,6 @@
       "title": "Vale tem piso mais claro, mas segue sem gatilho; Gerdau é preferida, diz Itaú BBA",
       "link": "https://www.infomoney.com.br/mercados/vale-tem-piso-mais-claro-mas-segue-sem-gatilho-gerdau-e-preferida-diz-itau-bba/",
       "pubDate": null
-    },
-    {
-      "title": "Fundo do Mubadala eleva a R$8 por ação oferta para aumentar fatia na Kepler Weber",
-      "link": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-eleva-a-r8-por-acao-oferta-para-aumentar-fatia-na-kepler-weber/",
-      "pubDate": null
     }
-  ],
-  "lastAttemptAt": "2026-12-07T14:07:15.305Z",
-  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
-  "errors": [
-    "RSS: feed RSS sem itens reconhecíveis",
-    "HTML: HTTP 502"
   ]
 }
