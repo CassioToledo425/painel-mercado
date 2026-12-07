@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T18:52:16.451Z",
+  "updatedAt": "2026-12-07T19:07:18.102Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa perde potência e oscila, com anúncio de pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/",
+      "pubDate": null
+    },
+    {
       "title": "Engie, Alupar e CPFL podem ter retornos de até 22% com leilões de baterias",
       "link": "https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Banco do Brasil (BBAS3) se torna aposta controversa entre os bancões para 2027",
       "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-se-torna-aposta-controversa-entre-os-bancoes-para-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas da Europa fecham sem direção única com incerteza sobre IA",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-sem-direcao-unica-com-incerteza-sobre-ia/",
       "pubDate": null
     }
   ]
