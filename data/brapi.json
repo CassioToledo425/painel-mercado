@@ -1,59 +1,59 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T11:07:24.490Z",
-  "b3AttemptAt": "2026-12-07T11:07:22.472Z",
-  "b3Slot": "2026-12-07 08h",
+  "updatedAt": "2026-12-07T15:07:15.246Z",
+  "b3AttemptAt": "2026-12-07T15:07:13.383Z",
+  "b3Slot": "2026-12-07 12h",
   "source": "BRAPI",
   "schedule": "uma vez por janela: 08h / 12h / 16h (dias úteis) · America/Sao_Paulo",
   "stocks": [
     {
       "symbol": "VALE3",
       "name": "VALE3",
-      "price": 58.4,
-      "changePercent": 1.13,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 57.76,
+      "changePercent": -1.1,
+      "marketTime": "2026-12-07T15:06:30.000Z"
     },
     {
       "symbol": "GGBR4",
       "name": "GGBR4",
-      "price": 25.68,
-      "changePercent": 2.11,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 25.49,
+      "changePercent": -0.74,
+      "marketTime": "2026-12-07T15:06:30.000Z"
     },
     {
       "symbol": "PETR4",
       "name": "PETR4",
-      "price": 41.78,
-      "changePercent": 0.94,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 42.24,
+      "changePercent": 1.1,
+      "marketTime": "2026-12-07T15:06:30.000Z"
     },
     {
       "symbol": "ARML3",
       "name": "ARML3",
-      "price": 4.65,
-      "changePercent": -3.93,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 4.98,
+      "changePercent": 7.1,
+      "marketTime": "2026-12-07T15:02:30.000Z"
     },
     {
       "symbol": "CYRE3",
       "name": "CYRE3",
-      "price": 20.18,
-      "changePercent": -1.61,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 20.81,
+      "changePercent": 3.12,
+      "marketTime": "2026-12-07T15:05:30.000Z"
     },
     {
       "symbol": "MRVE3",
       "name": "MRVE3",
-      "price": 5.45,
-      "changePercent": 0.55,
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "price": 5.74,
+      "changePercent": 5.32,
+      "marketTime": "2026-12-07T15:01:30.000Z"
     }
   ],
   "ibovespa": {
     "symbol": "^BVSP",
     "name": "IBOVESPA",
-    "price": 170284.48,
-    "changePercent": -0.25,
-    "marketTime": "2026-12-04T21:18:00.000Z"
+    "price": 171275.06,
+    "changePercent": 0.58,
+    "marketTime": "2026-12-07T14:50:01.000Z"
   }
 }
