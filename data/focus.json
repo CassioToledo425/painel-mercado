@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T11:07:26.555Z",
+  "updatedAt": "2026-12-07T17:22:17.940Z",
   "source": "BCB Boletim Focus (mediana, ExpectativasMercadoAnuais)",
   "year": "2027",
   "selic": {
     "median": 13,
-    "surveyDate": "2026-11-27",
+    "surveyDate": "2026-12-04",
     "year": "2027"
   },
   "ipca": {
-    "median": 5.1885,
-    "surveyDate": "2026-11-27",
+    "median": 5.316,
+    "surveyDate": "2026-12-04",
     "year": "2027"
   }
 }

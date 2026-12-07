@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T17:07:14.579Z",
+  "updatedAt": "2026-12-07T17:22:18.232Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "RD Saúde (RADL3): ações sobem forte com anúncio de abertura de farmácias",
+      "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-acoes-sobem-forte-com-anuncio-de-abertura-de-farmacias/",
+      "pubDate": null
+    },
+    {
       "title": "País pode perder entre 1,17% e 1,35% do PIB até 2030 com crise climática",
       "link": "https://www.infomoney.com.br/mercados/pais-pode-perder-entre-117-e-135-do-pib-ate-2030-com-crise-climatica/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Nasdaq e S&P 500 recuam com preocupações sobre crescimento da IA",
       "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-recuam-com-preocupacoes-sobre-crescimento-da-ia/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs têm quedas firmes com noticiário sobre pacote fiscal",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-firmes-com-noticiario-sobre-pacote-fiscal/",
       "pubDate": null
     }
   ]
