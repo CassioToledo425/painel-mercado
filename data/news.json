@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T14:37:17.576Z",
+  "updatedAt": "2026-12-08T14:52:18.736Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO",
+      "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+      "pubDate": null
+    },
+    {
       "title": "Goldman reduz preço-alvo da Cogna e corta projeções de lucro da Yduqs",
       "link": "https://www.infomoney.com.br/mercados/goldman-reduz-preco-alvo-da-cogna-e-corta-projecoes-de-lucro-da-yduqs/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa segue frustração com novo pacote fiscal e cai mais de 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
-      "pubDate": null
-    },
-    {
-      "title": "Queda de 68% do Bitcoin marca o mais longo \"bear market\" da sua história",
-      "link": "https://www.infomoney.com.br/mercados/queda-de-68-do-bitcoin-marca-o-mais-longo-bear-market-da-sua-historia/",
       "pubDate": null
     }
   ]
