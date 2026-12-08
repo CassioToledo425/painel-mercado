@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T21:22:14.478Z",
+  "updatedAt": "2026-12-08T21:37:14.355Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
+      "pubDate": null
+    },
+    {
       "title": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
       "link": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
       "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Criptomoedas: bitcoin volta a cair, mas fluxos positivos em ETFs limitam perdas",
-      "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-volta-a-cair-mas-fluxos-positivos-em-etfs-limitam-perdas/",
       "pubDate": null
     }
   ]
