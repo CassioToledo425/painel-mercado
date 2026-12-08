@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T14:22:21.318Z",
+  "updatedAt": "2026-12-08T14:37:17.576Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Goldman reduz preço-alvo da Cogna e corta projeções de lucro da Yduqs",
+      "link": "https://www.infomoney.com.br/mercados/goldman-reduz-preco-alvo-da-cogna-e-corta-projecoes-de-lucro-da-yduqs/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje sobe mais de 1% e se aproxima dos R$ 5,80 com pacote fiscal e exterior",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Queda de 68% do Bitcoin marca o mais longo \"bear market\" da sua história",
       "link": "https://www.infomoney.com.br/mercados/queda-de-68-do-bitcoin-marca-o-mais-longo-bear-market-da-sua-historia/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai e perde os 167 mil pontos",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
       "pubDate": null
     }
   ]
