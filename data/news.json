@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T15:37:14.501Z",
+  "updatedAt": "2026-12-08T15:52:19.533Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Não é só rumor sobre CEO: por que BB sobe bem mais do que outros bancos nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+      "pubDate": null
+    },
+    {
       "title": "Por que a ação do Magalu caiu mais de 12% após o anúncio do pacote de ajuste fiscal?",
       "link": "https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai e tenta sustentar os 167 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
-      "pubDate": null
-    },
-    {
-      "title": "BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO",
-      "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
       "pubDate": null
     }
   ]
