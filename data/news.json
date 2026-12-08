@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T18:07:14.618Z",
+  "updatedAt": "2026-12-08T18:22:14.281Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "XP vê Ibovespa a 205 mil pontos e vê estrangeiros \"comandando\" a Bolsa em 2027",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa recua pelo sexto dia seguido; dólar sobe 1%",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
+      "pubDate": null
+    },
+    {
+      "title": "XP vê Ibovespa a 205 mil pontos e estrangeiros \"comandando\" a Bolsa em 2027",
       "link": "https://www.infomoney.com.br/mercados/xp-ve-ibovespa-a-205-mil-pontos-e-ve-estrangeiros-comandando-a-bolsa-em-2027/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "Não é só rumor sobre CEO: por que BB sobe bem mais do que outros bancos nesta terça",
       "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
-      "pubDate": null
-    },
-    {
-      "title": "Por que a ação do Magalu caiu mais de 12% após o anúncio do pacote de ajuste fiscal?",
-      "link": "https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/",
       "pubDate": null
     }
   ]
