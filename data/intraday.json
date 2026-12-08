@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T11:37:11.704Z",
-  "lastAttemptAt": "2026-12-08T11:37:11.704Z",
+  "updatedAt": "2026-12-08T11:52:14.619Z",
+  "lastAttemptAt": "2026-12-08T11:52:14.619Z",
   "source": "Yahoo Finance chart (5 min) via GitHub Actions",
   "b3Session": {
     "start": 1796734800,
@@ -497,6 +497,10 @@
         [
           1796728800,
           6.1534
+        ],
+        [
+          1796729100,
+          6.1522
         ],
         [
           1796729291,
