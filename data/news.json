@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T21:37:14.355Z",
+  "updatedAt": "2026-12-08T21:52:27.858Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Não é só rumor sobre CEO: por que BB subiu 7,5%, enquanto outros bancos tiveram queda",
+      "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+      "pubDate": null
+    },
+    {
       "title": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
       "link": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
-      "link": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
-      "pubDate": null
-    },
-    {
-      "title": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
-      "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
       "pubDate": null
     }
   ]
