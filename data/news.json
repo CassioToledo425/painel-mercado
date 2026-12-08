@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T20:52:19.227Z",
+  "updatedAt": "2026-12-08T21:07:14.250Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
+      "link": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
+      "pubDate": null
+    },
+    {
       "title": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
       "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Criptomoedas: bitcoin volta a cair, mas fluxos positivos em ETFs limitam perdas",
       "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-volta-a-cair-mas-fluxos-positivos-em-etfs-limitam-perdas/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs fecham em alta com desconfiança do mercado sobre pacote fiscal",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/",
       "pubDate": null
     }
   ]
