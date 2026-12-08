@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T12:07:17.939Z",
+  "updatedAt": "2026-12-08T12:22:13.809Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-08122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Futuro cai com pacote fiscal no radar e expectativa por decisões de juros",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-pacote-fiscal-no-radar-e-expectativa-por-decisoes-de-juros/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Minério cai com enfraquecimento das expectativas de novos estímulos na China",
       "link": "https://www.infomoney.com.br/mercados/minerio-cai-com-enfraquecimento-das-expectativas-de-novos-estimulos-na-china/",
-      "pubDate": null
-    },
-    {
-      "title": "Alta da CSLL pode cortar até R$ 8,3 bi dos lucros dos bancos em 2027, calcula Goldman",
-      "link": "https://www.infomoney.com.br/mercados/alta-da-csll-pode-cortar-ate-r-83-bi-dos-lucros-dos-bancos-em-2027-calcula-goldman/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras, Direcional, WEG, Vibra, Mills e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
