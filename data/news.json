@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T20:07:15.216Z",
+  "updatedAt": "2026-12-08T20:22:19.212Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "PRIO pode ampliar produção e pagar proventos, mas M&A pode limitar pagamentos",
+      "link": "https://www.infomoney.com.br/mercados/prio-pode-ampliar-producao-e-pagar-proventos-mas-ma-pode-limitar-pagamentos/",
+      "pubDate": null
+    },
+    {
       "title": "WEG (WEGE3): o que leilão de baterias pode indicar para a companhia?",
       "link": "https://www.infomoney.com.br/mercados/weg-wege3-o-que-leilao-de-baterias-pode-indicar-para-a-companhia/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa recua pelo sexto dia seguido; dólar sobe 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
-      "pubDate": null
-    },
-    {
-      "title": "XP vê Ibovespa a 205 mil pontos e estrangeiros \"comandando\" a Bolsa em 2027",
-      "link": "https://www.infomoney.com.br/mercados/xp-ve-ibovespa-a-205-mil-pontos-e-ve-estrangeiros-comandando-a-bolsa-em-2027/",
       "pubDate": null
     }
   ]
