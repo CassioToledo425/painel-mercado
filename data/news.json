@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T15:22:18.837Z",
+  "updatedAt": "2026-12-08T15:37:14.501Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Por que a ação do Magalu caiu mais de 12% após o anúncio do pacote de ajuste fiscal?",
+      "link": "https://www.infomoney.com.br/mercados/por-que-a-acao-do-magalu-caiu-mais-de-12-apos-o-anuncio-do-pacote-de-ajuste-fiscal/",
+      "pubDate": null
+    },
+    {
       "title": "Direcional (DIRR3) pode ganhar escala e diversificação em acordo com Pacaembu",
       "link": "https://www.infomoney.com.br/mercados/direcional-dirr3-pode-ganhar-escala-e-diversificacao-em-acordo-com-pacaembu/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO",
       "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
-      "pubDate": null
-    },
-    {
-      "title": "Goldman reduz preço-alvo da Cogna e corta projeções de lucro da Yduqs",
-      "link": "https://www.infomoney.com.br/mercados/goldman-reduz-preco-alvo-da-cogna-e-corta-projecoes-de-lucro-da-yduqs/",
       "pubDate": null
     }
   ]
