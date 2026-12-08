@@ -1,51 +1,51 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T19:22:14.680Z",
-  "lastAttemptAt": "2026-12-08T19:22:14.680Z",
+  "updatedAt": "2026-12-08T19:37:13.755Z",
+  "lastAttemptAt": "2026-12-08T19:37:13.755Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7259.92,
-      "changePercent": 0.5175464587250483,
-      "marketTime": 1796757732,
+      "price": 7247.37,
+      "changePercent": 0.3437848734655665,
+      "marketTime": 1796758623,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 24035.516,
-      "changePercent": 0.879210493898795,
-      "marketTime": 1796757731,
+      "price": 23981.258,
+      "changePercent": 0.6514848148254705,
+      "marketTime": 1796758629,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 104.743,
-      "changePercent": 0.0946064752876319,
-      "marketTime": 1796757131,
+      "price": 104.726,
+      "changePercent": 0.07836091892511146,
+      "marketTime": 1796758027,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^TNX",
       "name": "Treasury 10 anos",
-      "price": 4.992,
-      "changePercent": -0.23980815347720957,
-      "marketTime": 1796756825,
+      "price": 5.004,
+      "changePercent": 0,
+      "marketTime": 1796757725,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 90.58,
-      "changePercent": 0.7676048503726751,
-      "marketTime": 1796757133,
+      "price": 90.7,
+      "changePercent": 0.9011013460896676,
+      "marketTime": 1796758022,
       "stale": false,
       "unit": "usd"
     },
@@ -54,7 +54,7 @@
       "name": "Cobre (libra-peso)",
       "price": 5.5815,
       "changePercent": 0.6310285765798277,
-      "marketTime": 1796757131,
+      "marketTime": 1796758025,
       "stale": false,
       "unit": "usd"
     }

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-08T19:22:14.994Z",
+  "updatedAt": "2026-12-08T19:37:17.530Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,11 +24,6 @@
       "pubDate": null
     },
     {
-      "title": "Morre Frank Miller, autor de HQs que reinventaram Batman e Demolidor, aos 69 anos",
-      "link": "https://www.infomoney.com.br/mercados/morre-frank-miller-autor-de-hqs-que-reinventaram-batman-e-demolidor-aos-69-anos/",
-      "pubDate": null
-    },
-    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa recua pelo sexto dia seguido; dólar sobe 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
       "pubDate": null
@@ -41,6 +36,11 @@
     {
       "title": "Varejo, construção, bancos: como novo pacote fiscal afeta diversos setores da Bolsa?",
       "link": "https://www.infomoney.com.br/mercados/varejo-construcao-bancos-como-novo-pacote-fiscal-afeta-diversos-setores-da-bolsa/",
+      "pubDate": null
+    },
+    {
+      "title": "Não é só rumor sobre CEO: por que BB sobe bem mais do que outros bancos nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/",
       "pubDate": null
     }
   ]
