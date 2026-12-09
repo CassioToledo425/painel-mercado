@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T19:22:25.338Z",
+  "updatedAt": "2026-12-09T19:37:17.219Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Wall Street cai após Fed aumentar juros e dar sinais de mais altas",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-alta-juros-federal-reserve-desempenho-acoes-091226/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje ameniza perdas e volta para R$ 5,70 após Fed subir juros",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa vira para queda com decisão do Fed",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Marcopolo (POMO4): Itaú BBA vê ação barata, mas não o suficiente para compra",
-      "link": "https://www.infomoney.com.br/mercados/marcopolo-pomo4-itau-bba-ve-acao-barata-mas-nao-o-suficiente-para-compra/",
       "pubDate": null
     }
   ]
