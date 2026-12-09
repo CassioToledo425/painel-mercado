@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T21:22:17.918Z",
+  "updatedAt": "2026-12-09T21:37:15.803Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "S&P 500 fecha praticamente estável após Fed elevar juros e sinalizar mais altas",
+      "title": "Ibovespa fecha próximo da estabilidade, após Fed; dólar cai a R$ 5,68",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Bolsas de NY atenuam perdas após queda com sinal de altas nos juros pelo Fed em 2027",
       "link": "https://www.infomoney.com.br/mercados/wall-street-alta-juros-federal-reserve-desempenho-acoes-091226/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa",
       "link": "https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa fecha em alta e quebra sequência de 6 quedas após Fomc e à espera do Copom",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-09122026-decisoes-fomc-antes-copom-radar/",
       "pubDate": null
     }
   ]
