@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T11:52:21.481Z",
+  "updatedAt": "2026-12-09T12:07:25.912Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
+      "pubDate": null
+    },
+    {
       "title": "Cosan fecha acordo para vender 10% da Rumo para Cofco por R$ 3,42 bi",
       "link": "https://www.infomoney.com.br/mercados/cosan-fecha-acordo-para-vender-10-da-rumo-para-cofco-por-r-342-bi/",
       "pubDate": null
@@ -31,16 +36,6 @@
     {
       "title": "Rumo, Cosan, WEG, Brava, Cury, São Carlos e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/rumo-cosan-weg-brava-cury-sao-carlos-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "AXIA Energia converte 74,9 milhões de ações preferenciais em ordinárias",
-      "link": "https://www.infomoney.com.br/mercados/axia-energia-converte-749-milhoes-de-acoes-preferenciais-em-ordinarias/",
       "pubDate": null
     }
   ]
