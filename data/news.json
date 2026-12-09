@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T15:37:25.739Z",
+  "updatedAt": "2026-12-09T15:52:19.347Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Cosan manterá desinvestimentos para prosseguir com desalavancagem, diz CEO",
+      "link": "https://www.infomoney.com.br/mercados/cosan-mantera-desinvestimentos-para-prosseguir-com-desalavancagem-diz-ceo/",
+      "pubDate": null
+    },
+    {
+      "title": "Reajuste de planos individuais está no radar do mercado e pode beneficiar Hapvida",
+      "link": "https://www.infomoney.com.br/mercados/reajuste-de-planos-individuais-esta-no-radar-do-mercado-e-pode-beneficiar-hapvida/",
+      "pubDate": null
+    },
+    {
       "title": "China pede que UE evite novas restrições comerciais e promete defender interesses",
       "link": "https://www.infomoney.com.br/mercados/china-pede-que-ue-evite-novas-restricoes-comerciais-e-promete-defender-interesses/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Dólar hoje cai abaixo de R$ 5,70 antes de decisões de juros no Brasil e nos EUA",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "WEG reforça presença na América do Norte, mas aquisição deve ter impacto limitado",
-      "link": "https://www.infomoney.com.br/mercados/weg-reforca-presenca-na-america-do-norte-mas-aquisicao-deve-ter-impacto-limitado/",
-      "pubDate": null
-    },
-    {
-      "title": "Fortuna de Trump chega ao menor nível do ano e acumula queda de US$ 700 mi em 2026",
-      "link": "https://www.infomoney.com.br/mercados/fortuna-de-trump-chega-ao-menor-nivel-do-ano-e-acumula-queda-de-us-700-mi-em-2026/",
       "pubDate": null
     }
   ]
