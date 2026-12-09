@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T11:07:24.585Z",
+  "updatedAt": "2026-12-09T11:22:15.018Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Banrisul (BRSR6) anuncia R$ 70 mi em proventos; veja quem tem direito",
+      "link": "https://www.infomoney.com.br/mercados/banrisul-brsr6-anuncia-r-70-mi-em-proventos-veja-quem-tem-direito/",
+      "pubDate": null
+    },
+    {
       "title": "Cury pagará segunda parcela de dividendos de R$ 30 milhões na segunda-feira",
       "link": "https://www.infomoney.com.br/mercados/cury-pagara-segunda-parcela-de-dividendos-de-r-30-milhoes-na-segunda-feira/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Brava Energia (BRAV3) propõe troca integral do conselho após aquisição pela Ecopetrol",
-      "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-propoe-troca-integral-do-conselho-apos-aquisicao-pela-ecopetrol/",
       "pubDate": null
     }
   ]
