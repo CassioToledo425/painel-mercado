@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T14:22:17.477Z",
+  "updatedAt": "2026-12-09T14:37:21.983Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Randoncorp e Fras-le avançam após anúncio de nova estrutura corporativa",
+      "link": "https://www.infomoney.com.br/mercados/randoncorp-e-fras-le-avancam-apos-anuncio-de-nova-estrutura-corporativa/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com pacote fiscal e decisões sobre juros em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje cai abaixo de R$ 5,70 antes de decisões de juros no Brasil e nos EUA",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "XP revisa utilities, eleva Isa Energia (ISAE3) para compra e CPFL (CPFE3) para neutra",
-      "link": "https://www.infomoney.com.br/mercados/xp-revisa-utilities-eleva-isa-energia-isae3-para-compra-e-cpfl-cpfe3-para-neutra/",
       "pubDate": null
     }
   ]
