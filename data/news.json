@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T11:37:15.824Z",
+  "updatedAt": "2026-12-09T11:52:21.481Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Cosan fecha acordo para vender 10% da Rumo para Cofco por R$ 3,42 bi",
+      "link": "https://www.infomoney.com.br/mercados/cosan-fecha-acordo-para-vender-10-da-rumo-para-cofco-por-r-342-bi/",
+      "pubDate": null
+    },
+    {
       "title": "Rumo, Cosan, WEG, Brava, Cury, São Carlos e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/rumo-cosan-weg-brava-cury-sao-carlos-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "AXIA Energia converte 74,9 milhões de ações preferenciais em ordinárias",
       "link": "https://www.infomoney.com.br/mercados/axia-energia-converte-749-milhoes-de-acoes-preferenciais-em-ordinarias/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-se-destaca-entre-gigantes-de-petroleo-por-reservas-e-ativos-aponta-goldman-sachs/",
       "pubDate": null
     }
   ]

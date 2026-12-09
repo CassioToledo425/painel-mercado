@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-09T11:37:13.220Z",
   "source": "Yahoo Finance FX via GitHub Actions",
   "schedule": "a cada execução do workflow (dias úteis, 08h–18h) · America/Sao_Paulo",
@@ -12,5 +12,7 @@
     "bid": 6.198,
     "pctChange": -0.0806061583104932,
     "timestamp": 1796815991
-  }
+  },
+  "lastAttemptAt": "2026-12-09T11:52:15.664Z",
+  "warning": "Falha temporária na atualização do câmbio; mantido o último dado válido."
 }
