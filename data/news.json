@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T14:52:22.262Z",
+  "updatedAt": "2026-12-09T15:07:15.898Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "WEG reforça presença na América do Norte, mas aquisição deve ter impacto limitado",
+      "link": "https://www.infomoney.com.br/mercados/weg-reforca-presenca-na-america-do-norte-mas-aquisicao-deve-ter-impacto-limitado/",
+      "pubDate": null
+    },
+    {
       "title": "Fortuna de Trump chega ao menor nível do ano e acumula queda de US$ 700 mi em 2026",
       "link": "https://www.infomoney.com.br/mercados/fortuna-de-trump-chega-ao-menor-nivel-do-ano-e-acumula-queda-de-us-700-mi-em-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa tem leve alta com atenção ao pacote fiscal e Super Quarta em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-09122026-decisoes-fomc-antes-copom-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Randoncorp e Fras-le avançam após anúncio de nova estrutura corporativa",
-      "link": "https://www.infomoney.com.br/mercados/randoncorp-e-fras-le-avancam-apos-anuncio-de-nova-estrutura-corporativa/",
       "pubDate": null
     }
   ]
