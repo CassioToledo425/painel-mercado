@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T15:07:15.898Z",
+  "updatedAt": "2026-12-09T15:22:20.892Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje cai abaixo de R$ 5,70 antes de decisões de juros no Brasil e nos EUA",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
+      "pubDate": null
+    },
+    {
       "title": "WEG reforça presença na América do Norte, mas aquisição deve ter impacto limitado",
       "link": "https://www.infomoney.com.br/mercados/weg-reforca-presenca-na-america-do-norte-mas-aquisicao-deve-ter-impacto-limitado/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com pacote fiscal e decisões sobre juros em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa tem leve alta com atenção ao pacote fiscal e Super Quarta em foco",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-09122026-decisoes-fomc-antes-copom-radar/",
       "pubDate": null
     }
   ]
