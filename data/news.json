@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T18:37:19.369Z",
+  "updatedAt": "2026-12-09T18:52:18.744Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Marcopolo (POMO4): Itaú BBA vê ação barata, mas não o suficiente para compra",
+      "link": "https://www.infomoney.com.br/mercados/marcopolo-pomo4-itau-bba-ve-acao-barata-mas-nao-o-suficiente-para-compra/",
+      "pubDate": null
+    },
+    {
       "title": "Brasil tem fluxo cambial negativo de US$3,698 bilhões em novembro, diz BC",
       "link": "https://www.infomoney.com.br/mercados/brasil-tem-fluxo-cambial-negativo-de-us3698-bilhoes-em-novembro-diz-bc/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Petrobras (PETR4): a oportunidade de US$ 6 bilhões que a estatal pode ter no refino",
       "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-a-oportunidade-de-us-6-bilhoes-que-a-estatal-pode-ter-no-refino/",
-      "pubDate": null
-    },
-    {
-      "title": "WEG e Embraer seguem entre favoritas da XP; Tupy e Iochpe-Maxion lideram em autopeças",
-      "link": "https://www.infomoney.com.br/mercados/weg-e-embraer-seguem-entre-favoritas-da-xp-tupy-e-iochpe-maxion-lideram-em-autopecas/",
       "pubDate": null
     }
   ]
