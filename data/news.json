@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T20:52:20.319Z",
+  "updatedAt": "2026-12-09T21:07:22.026Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/",
+      "pubDate": null
+    },
+    {
+      "title": "USDA inicia nova investigação sobre JBS e National Beef, da MBRF, diz WSJ",
+      "link": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-09122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed",
       "link": "https://www.infomoney.com.br/mercados/warsh-diz-que-inflacao-segue-elevada-e-sinaliza-necessidade-de-mais-acao-do-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Eu não recebi e-mail de Trump, diz Warsh sobre pressão para queda de juros",
-      "link": "https://www.infomoney.com.br/mercados/pressao-trump-juros-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Wall Street cai após Fed aumentar juros e dar sinais de mais altas",
-      "link": "https://www.infomoney.com.br/mercados/wall-street-alta-juros-federal-reserve-desempenho-acoes-091226/",
       "pubDate": null
     }
   ]
