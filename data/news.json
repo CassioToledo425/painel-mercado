@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T15:22:20.892Z",
+  "updatedAt": "2026-12-09T15:37:25.739Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "China pede que UE evite novas restrições comerciais e promete defender interesses",
+      "link": "https://www.infomoney.com.br/mercados/china-pede-que-ue-evite-novas-restricoes-comerciais-e-promete-defender-interesses/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje cai abaixo de R$ 5,70 antes de decisões de juros no Brasil e nos EUA",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Fortuna de Trump chega ao menor nível do ano e acumula queda de US$ 700 mi em 2026",
       "link": "https://www.infomoney.com.br/mercados/fortuna-de-trump-chega-ao-menor-nivel-do-ano-e-acumula-queda-de-us-700-mi-em-2026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com pacote fiscal e decisões sobre juros em foco",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
       "pubDate": null
     }
   ]
