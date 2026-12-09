@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-09T16:22:21.196Z",
+  "updatedAt": "2026-12-09T16:37:17.726Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Mercado pressiona CSN por clareza sobre venda de ativos de infraestrutura",
+      "link": "https://www.infomoney.com.br/mercados/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
+      "pubDate": null
+    },
+    {
+      "title": "Estoques de petróleo nos EUA sobem 2,4 milhões de barris, diz DoE, acima do esperado",
+      "link": "https://www.infomoney.com.br/mercados/estoques-de-petroleo-nos-eua-sobem-24-milhoes-de-barris-diz-doe-acima-do-esperado/",
+      "pubDate": null
+    },
+    {
       "title": "Cosan anuncia venda de fatia da Rumo por R$ 3,4 bi: quem ganha e quais são os riscos?",
       "link": "https://www.infomoney.com.br/mercados/cosan-anuncia-venda-de-fatia-da-rumo-por-r-34-bi-quem-ganha-e-quais-sao-os-riscos/",
       "pubDate": null
@@ -31,11 +41,6 @@
     {
       "title": "Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio",
       "link": "https://www.infomoney.com.br/mercados/opcoes-de-dolar-b3-cambio-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "BB (BBAS3) vê estabilização dos resultados em 2027, diz CFO",
-      "link": "https://www.infomoney.com.br/mercados/bb-bbas3-ve-estabilizacao-dos-resultados-em-2027-diz-cfo/",
       "pubDate": null
     }
   ]
