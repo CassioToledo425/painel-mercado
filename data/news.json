@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T13:07:22.481Z",
+  "updatedAt": "2026-12-10T13:22:18.016Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -29,6 +29,11 @@
       "pubDate": null
     },
     {
+      "title": "JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda",
+      "link": "https://www.infomoney.com.br/mercados/jpmorgan-mantem-cautela-com-autopecas-e-corta-marcopolo-pomo4-para-venda/",
+      "pubDate": null
+    },
+    {
       "title": "JPMorgan vê Ibovespa a 200 mil pontos em 2027 e coloca BB como ação \"para evitar\"",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar avança após decisões de Fed e Copom e aprovação de projeto fiscal na Câmara",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
-      "pubDate": null
-    },
-    {
-      "title": "China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa",
-      "link": "https://www.infomoney.com.br/mercados/china-sinaliza-cortes-de-juros-em-2027-e-promete-politica-fiscal-mais-proativa/",
       "pubDate": null
     }
   ]
