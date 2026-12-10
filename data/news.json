@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T17:52:15.990Z",
+  "updatedAt": "2026-12-10T18:07:14.223Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa perde quase 3 mil pontos, com exterior e pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028",
+      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-alivio-de-capital-anima-mas-melhora-so-deve-ganhar-forca-em-2028/",
+      "pubDate": null
+    },
+    {
       "title": "Tributária pode ser boa para teles? BBI mantém visão neutra, mas eleva preços-alvo",
       "link": "https://www.infomoney.com.br/mercados/tributaria-pode-ser-boa-para-teles-bbi-mantem-visao-neutra-mas-eleva-precos-alvo/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Bolsa já cai 21% desde o auge eleitoral; por que os 164 mil pontos preocupam?",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-trade-eleitoral-suporte-164-mil-pontos/",
-      "pubDate": null
-    },
-    {
-      "title": "Mercado Livre: após receio com Cide-Digital, novo desenho será mais positivo?",
-      "link": "https://www.infomoney.com.br/mercados/mercado-livre-apos-receio-com-cide-digital-novo-desenho-sera-mais-positivo/",
-      "pubDate": null
-    },
-    {
-      "title": "Tupy dá novo passo para fortalecer governança após eleger novo presidente do conselho",
-      "link": "https://www.infomoney.com.br/mercados/tupy-da-novo-passo-para-fortalecer-governanca-apos-eleger-novo-presidente-do-conselho/",
       "pubDate": null
     }
   ]
