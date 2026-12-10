@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T12:37:25.898Z",
+  "updatedAt": "2026-12-10T12:52:20.391Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+      "pubDate": null
+    },
+    {
+      "title": "JPMorgan vê Ibovespa a 200 mil pontos em 2027 e coloca BB como ação \"para evitar\"",
+      "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar avança após decisões de Fed e Copom e aprovação de projeto fiscal na Câmara",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "China sinaliza cortes de juros em 2027 e promete política fiscal mais proativa",
       "link": "https://www.infomoney.com.br/mercados/china-sinaliza-cortes-de-juros-em-2027-e-promete-politica-fiscal-mais-proativa/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
       "pubDate": null
     }
   ]
