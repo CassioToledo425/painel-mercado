@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T13:22:18.016Z",
+  "updatedAt": "2026-12-10T13:37:17.679Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,23 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "title": "Ibovespa recua 1% com BC cauteloso e ajustes em medidas fiscais",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar supera R$ 5,70 após decisões de Fed e Copom e aprovação de projeto fiscal",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior, juros e pacote fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
       "pubDate": null
     },
     {
       "title": "JPMorgan mantém cautela com autopeças e corta Marcopolo (POMO4) para venda",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-mantem-cautela-com-autopecas-e-corta-marcopolo-pomo4-para-venda/",
-      "pubDate": null
-    },
-    {
-      "title": "JPMorgan vê Ibovespa a 200 mil pontos em 2027 e coloca BB como ação \"para evitar\"",
-      "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-ibovespa-a-200-mil-pontos-em-2027-e-coloca-bb-como-acao-para-evitar/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar avança após decisões de Fed e Copom e aprovação de projeto fiscal na Câmara",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
       "pubDate": null
     }
   ]
