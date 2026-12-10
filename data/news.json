@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T21:22:23.790Z",
+  "updatedAt": "2026-12-10T21:37:22.040Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Por que a Cosan (CSAN3) caiu 14% desde que anunciou a venda de fatia da Rumo?",
+      "link": "https://www.infomoney.com.br/mercados/csan3-por-que-a-cosan-nao-para-de-cair-desde-que-anunciou-a-venda-de-fatia-da-rumo/",
+      "pubDate": null
+    },
+    {
       "title": "Dow Jones, S&P 500 e Nasdaq caem 3% com temores com IA e visão sobre juros altos",
       "link": "https://www.infomoney.com.br/mercados/dow-jones-sp-500-e-nasdaq-caem-3-com-temores-com-ia-e-visao-sobre-juros-altos/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa cai 1,5%: visão de juros altos e pacote fiscal desidratado guiam forte baixa",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo fecha sem direção entre tensões geopolíticas e perspectivas de oferta",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-10122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Nvidia: Jensen Huang pede desculpas por \"julgamento equivocado\" em segurança",
-      "link": "https://www.infomoney.com.br/mercados/nvidia-jensen-huang-pede-desculpas-por-julgamento-equivocado-em-seguranca/",
       "pubDate": null
     }
   ]
