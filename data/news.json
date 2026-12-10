@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T18:37:13.307Z",
+  "updatedAt": "2026-12-10T18:52:16.031Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ações europeias caem após sinalização hawkish do Fed",
+      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
+      "pubDate": null
+    },
+    {
+      "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
+      "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
+      "pubDate": null
+    },
+    {
       "title": "Por que a Cosan (CSAN3) não para de cair desde que anunciou a venda de fatia da Rumo?",
       "link": "https://www.infomoney.com.br/mercados/csan3-por-que-a-cosan-nao-para-de-cair-desde-que-anunciou-a-venda-de-fatia-da-rumo/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa perde quase 3 mil pontos, com exterior e pacote fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028",
-      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-alivio-de-capital-anima-mas-melhora-so-deve-ganhar-forca-em-2028/",
-      "pubDate": null
-    },
-    {
-      "title": "Tributária pode ser boa para teles? BBI mantém visão neutra, mas eleva preços-alvo",
-      "link": "https://www.infomoney.com.br/mercados/tributaria-pode-ser-boa-para-teles-bbi-mantem-visao-neutra-mas-eleva-precos-alvo/",
       "pubDate": null
     }
   ]
