@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T20:07:17.155Z",
+  "updatedAt": "2026-12-10T20:22:15.156Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar salta 1,7% e se aproxima dos R$ 5,80, de olho em exterior e no pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
+      "pubDate": null
+    },
+    {
       "title": "Trump: Fed acabou de fazer o mercado de ações cair 1.500 pontos, ou US$ 2,3 trilhões",
       "link": "https://www.infomoney.com.br/mercados/trump-fed-acabou-de-fazer-o-mercado-de-acoes-cair-1-500-pontos-ou-us-23-trilhoes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
       "link": "https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/",
-      "pubDate": null
-    },
-    {
-      "title": "Ações europeias caem após sinalização hawkish do Fed",
-      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
       "pubDate": null
     }
   ]
