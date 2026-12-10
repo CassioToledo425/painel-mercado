@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T12:07:22.912Z",
+  "updatedAt": "2026-12-10T12:22:20.478Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro recua após decisões de juros e antes de inflação nos EUA",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-decisoes-de-juros-e-antes-de-inflacao-nos-eua/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Nvidia alerta para risco de multa substancial relacionada ao fluxo de chips de Taiwan",
       "link": "https://www.infomoney.com.br/mercados/nvidia-alerta-para-risco-de-multa-substancial-relacionada-ao-fluxo-de-chips-de-taiwan/",
-      "pubDate": null
-    },
-    {
-      "title": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
