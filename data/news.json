@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T19:37:25.709Z",
+  "updatedAt": "2026-12-10T19:52:19.280Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "BofA prevê um 2027 de alta para bolsas globais, sem tanta concentração em techs",
+      "link": "https://www.infomoney.com.br/mercados/bofa-preve-um-2027-de-alta-para-bolsas-globais-sem-tanta-concentracao-em-techs/",
+      "pubDate": null
+    },
+    {
       "title": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
       "link": "https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
       "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Por que a Cosan (CSAN3) não para de cair desde que anunciou a venda de fatia da Rumo?",
-      "link": "https://www.infomoney.com.br/mercados/csan3-por-que-a-cosan-nao-para-de-cair-desde-que-anunciou-a-venda-de-fatia-da-rumo/",
       "pubDate": null
     }
   ]
