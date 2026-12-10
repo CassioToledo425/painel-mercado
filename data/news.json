@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T15:22:16.532Z",
+  "updatedAt": "2026-12-10T15:37:17.439Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Selic em 13,75% de novo: o financiamento imobiliário pode ficar mais barato?",
+      "link": "https://www.infomoney.com.br/mercados/selic-em-1375-de-novo-o-financiamento-imobiliario-pode-ficar-mais-barato/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior, juros e pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa pode chegar a 190 mil pontos em 2027, mas alta será seletiva, diz BofA",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-pode-chegar-a-190-mil-pontos-em-2027-mas-alta-sera-seletiva-diz-bofa/",
-      "pubDate": null
-    },
-    {
-      "title": "Pacote fiscal desidratado, \"efeitos\" Copom e Fed: o que faz Ibovespa cair mais de 1%?",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Bradesco, BB e Santander podem \"ganhar capital\" mesmo com imposto maior; entenda",
-      "link": "https://www.infomoney.com.br/mercados/bradesco-bb-e-santander-podem-ganhar-capital-mesmo-com-imposto-maior-entenda/",
       "pubDate": null
     }
   ]
