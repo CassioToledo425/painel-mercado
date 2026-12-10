@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T19:22:20.777Z",
+  "updatedAt": "2026-12-10T19:37:25.709Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
+      "link": "https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/",
+      "pubDate": null
+    },
+    {
       "title": "Ações europeias caem após sinalização hawkish do Fed",
       "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Por que a Cosan (CSAN3) não para de cair desde que anunciou a venda de fatia da Rumo?",
       "link": "https://www.infomoney.com.br/mercados/csan3-por-que-a-cosan-nao-para-de-cair-desde-que-anunciou-a-venda-de-fatia-da-rumo/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa perde quase 3 mil pontos, com exterior e pacote fiscal",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
       "pubDate": null
     }
   ]
