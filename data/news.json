@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T14:52:17.259Z",
+  "updatedAt": "2026-12-10T15:07:21.136Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Pacote fiscal desidratado, \"efeitos\" Copom e Fed: o que faz Ibovespa cair mais de 1%?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas dos DIs têm quedas leves com decisões sobre juros e pacote fiscal no foco",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-quedas-leves-com-decisoes-sobre-juros-e-pacote-fiscal-no-foco/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa recua 1% com BC cauteloso e ajustes em medidas fiscais",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua/",
       "pubDate": null
     }
   ]
