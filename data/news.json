@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T11:52:16.926Z",
+  "updatedAt": "2026-12-10T12:07:22.912Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
+      "pubDate": null
+    },
+    {
       "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
       "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Klabin, PetroRecôncavo, Tupy, Romi, Hypera e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/klabin-petroreconcavo-tupy-romi-hypera-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "PetroRecôncavo (RECV3) tem queda de 4,7% na produção de novembro",
-      "link": "https://www.infomoney.com.br/mercados/petroreconcavo-recv3-tem-queda-de-47-na-producao-de-novembro/",
       "pubDate": null
     }
   ]
