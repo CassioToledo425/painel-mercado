@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T17:22:16.164Z",
+  "updatedAt": "2026-12-10T17:37:14.182Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Tributária pode ser boa para teles? BBI mantém visão neutra, mas eleva preços-alvo",
+      "link": "https://www.infomoney.com.br/mercados/tributaria-pode-ser-boa-para-teles-bbi-mantem-visao-neutra-mas-eleva-precos-alvo/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsa já cai 21% desde o auge eleitoral; por que os 164 mil pontos preocupam?",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-queda-trade-eleitoral-suporte-164-mil-pontos/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Tupy dá novo passo para fortalecer governança após eleger novo presidente do conselho",
       "link": "https://www.infomoney.com.br/mercados/tupy-da-novo-passo-para-fortalecer-governanca-apos-eleger-novo-presidente-do-conselho/",
-      "pubDate": null
-    },
-    {
-      "title": "Coinbase promete proteger 100% dos bitcoins contra ataques quânticos",
-      "link": "https://www.infomoney.com.br/mercados/coinbase-promete-proteger-100-dos-bitcoins-contra-ataques-quanticos/",
       "pubDate": null
     }
   ]
