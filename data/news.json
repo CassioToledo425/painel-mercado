@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T19:52:19.280Z",
+  "updatedAt": "2026-12-10T20:07:17.155Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Trump: Fed acabou de fazer o mercado de ações cair 1.500 pontos, ou US$ 2,3 trilhões",
+      "link": "https://www.infomoney.com.br/mercados/trump-fed-acabou-de-fazer-o-mercado-de-acoes-cair-1-500-pontos-ou-us-23-trilhoes/",
+      "pubDate": null
+    },
+    {
       "title": "BofA prevê um 2027 de alta para bolsas globais, sem tanta concentração em techs",
       "link": "https://www.infomoney.com.br/mercados/bofa-preve-um-2027-de-alta-para-bolsas-globais-sem-tanta-concentracao-em-techs/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ações europeias caem após sinalização hawkish do Fed",
       "link": "https://www.infomoney.com.br/mercados/acoes-europeias-caem-apos-sinalizacao-hawkish-do-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "DeepSeek planeja IPO mirando avaliação de US$ 250 bilhões",
-      "link": "https://www.infomoney.com.br/mercados/deepseek-planeja-ipo-mirando-avaliacao-de-us-250-bilhoes/",
       "pubDate": null
     }
   ]
