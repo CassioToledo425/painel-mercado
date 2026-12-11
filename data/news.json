@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T19:07:33.900Z",
+  "updatedAt": "2026-12-11T19:22:18.307Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,8 +24,13 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com exterior e pacote fiscal; dólar cai",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa volta a subir, com VALE3 e ITUB4; dólar cai",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Hapvida: judicialização segue sendo risco evidente para HAPV3 e ações caem",
+      "link": "https://www.infomoney.com.br/mercados/hapvida-judicializacao-segue-sendo-risco-evidente-para-hapv3-e-acoes-caem/",
       "pubDate": null
     },
     {
@@ -36,11 +41,6 @@
     {
       "title": "Startups: Meta exclui concorrente no WhatsApp enquanto expande o próprio agente de IA",
       "link": "https://www.infomoney.com.br/mercados/startups-meta-exclui-concorrente-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
-      "pubDate": null
-    },
-    {
-      "title": "Localiza e Movida: BofA alerta sobre \"faca caindo\", mas mantém compra para as ações",
-      "link": "https://www.infomoney.com.br/mercados/localiza-e-movida-bofa-alerta-sobre-faca-caindo-mas-mantem-compra-para-as-acoes/",
       "pubDate": null
     }
   ]
