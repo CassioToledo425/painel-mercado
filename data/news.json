@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T13:52:16.281Z",
+  "updatedAt": "2026-12-11T14:07:23.111Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
+      "link": "https://www.infomoney.com.br/mercados/petroleiras-caem-na-bolsa-apos-tombo-do-petroleo-petrobras-e-prio-recuam-mais-de-2/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "Fim da escala 6×1 pode elevar custos de empresas de educação, alerta Morgan Stanley",
       "link": "https://www.infomoney.com.br/mercados/fim-da-escala-6x1-pode-elevar-custos-de-empresas-de-educacao-alerta-morgan-stanley/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobre após aprovação do pacote fiscal",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "B3 prevê elevar investimentos em até 77% em 2027, para R$ 460 milhões",
-      "link": "https://www.infomoney.com.br/mercados/b3-preve-elevar-investimentos-em-ate-77-em-2027-para-r-460-milhoes/",
       "pubDate": null
     }
   ]
