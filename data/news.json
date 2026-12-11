@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T15:07:31.366Z",
+  "updatedAt": "2026-12-11T15:22:21.156Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "GameStop aprova plano para vender até 600 milhões de ações",
+      "link": "https://www.infomoney.com.br/mercados/gamestop-aprova-plano-para-vender-ate-600-milhoes-de-acoes/",
+      "pubDate": null
+    },
+    {
+      "title": "Bill Gates faz alerta sobre IA: ataques cibernéticos devem disparar em 2027",
+      "link": "https://www.infomoney.com.br/mercados/bill-gates-faz-alerta-sobre-ia-ataques-ciberneticos-devem-disparar-em-2027/",
+      "pubDate": null
+    },
+    {
       "title": "XP vê desconto excessivo em Renner, C&A e Riachuelo e reitera compra para ações",
       "link": "https://www.infomoney.com.br/mercados/xp-ve-desconto-excessivo-em-renner-ca-e-riachuelo-e-reitera-compra-para-acoes/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
-      "link": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/",
       "pubDate": null
     }
   ]
