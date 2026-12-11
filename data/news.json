@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T13:22:15.478Z",
+  "updatedAt": "2026-12-11T13:37:18.310Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+      "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobre após aprovação do pacote fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "Minério tem queda semanal conforme esperanças de novos estímulos na China diminuem",
       "link": "https://www.infomoney.com.br/mercados/minerio-tem-queda-semanal-conforme-esperancas-de-novos-estimulos-na-china-diminuem/",
-      "pubDate": null
-    },
-    {
-      "title": "Banco do Brasil (BBAS3) diz não ter recebido indicação de Lula para presidência",
-      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-diz-nao-ter-recebido-indicacao-de-lula-para-presidencia/",
       "pubDate": null
     }
   ]
