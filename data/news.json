@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T12:07:16.593Z",
+  "updatedAt": "2026-12-11T12:22:14.114Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Futuro sobe após tombo da véspera com pacote fiscal e dados no radar",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-apos-tombo-da-vespera-com-pacote-fiscal-e-dados-no-radar/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Raízen, Ambev, Petrobras, Embraer, Americanas, B3 e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "B3 (B3SA3) registra alta de 48,5% no volume negociado em novembro",
-      "link": "https://www.infomoney.com.br/mercados/b3-b3sa3-registra-alta-de-485-no-volume-negociado-em-novembro/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-confira/",
       "pubDate": null
     }
   ]
