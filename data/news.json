@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T20:07:21.976Z",
+  "updatedAt": "2026-12-11T20:22:17.147Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força",
       "link": "https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Hapvida: judicialização segue sendo risco evidente para HAPV3 e ações caem",
       "link": "https://www.infomoney.com.br/mercados/hapvida-judicializacao-segue-sendo-risco-evidente-para-hapv3-e-acoes-caem/",
-      "pubDate": null
-    },
-    {
-      "title": "Proteínas: Santander eleva JBS e destaca MBRF como uma das favoritas no setor",
-      "link": "https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/",
       "pubDate": null
     }
   ]
