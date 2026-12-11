@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T18:37:23.525Z",
+  "updatedAt": "2026-12-11T18:52:32.470Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com exterior e pacote fiscal; dólar cai",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Proteínas: Santander eleva JBS e destaca MBRF como uma das favoritas no setor",
+      "link": "https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/",
+      "pubDate": null
+    },
+    {
       "title": "Startups: Meta exclui concorrente no WhatsApp enquanto expande o próprio agente de IA",
       "link": "https://www.infomoney.com.br/mercados/startups-meta-exclui-concorrente-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Localiza e Movida: BofA alerta sobre \"faca caindo\", mas mantém compra para as ações",
       "link": "https://www.infomoney.com.br/mercados/localiza-e-movida-bofa-alerta-sobre-faca-caindo-mas-mantem-compra-para-as-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Mapa de Risco: Lula tenta evitar que ajuste fiscal repita erros do governo Dilma 2",
-      "link": "https://www.infomoney.com.br/mercados/mapa-de-risco-lula-tenta-evitar-que-ajuste-fiscal-repita-erros-do-governo-dilma-2/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
       "pubDate": null
     }
   ]
