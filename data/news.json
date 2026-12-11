@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T17:07:20.940Z",
+  "updatedAt": "2026-12-11T17:22:21.619Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Localiza e Movida: BofA alerta sobre \"faca caindo\", mas mantém compra para as ações",
+      "link": "https://www.infomoney.com.br/mercados/localiza-e-movida-bofa-alerta-sobre-faca-caindo-mas-mantem-compra-para-as-acoes/",
+      "pubDate": null
+    },
+    {
       "title": "Mapa de Risco: Lula tenta evitar que ajuste fiscal repita erros do governo Dilma 2",
       "link": "https://www.infomoney.com.br/mercados/mapa-de-risco-lula-tenta-evitar-que-ajuste-fiscal-repita-erros-do-governo-dilma-2/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Anthropic lidera reestruturação enxuta dos índices Russell",
       "link": "https://www.infomoney.com.br/mercados/anthropic-lidera-reestruturacao-enxuta-dos-indices-russell/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4%",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
       "pubDate": null
     }
   ]
