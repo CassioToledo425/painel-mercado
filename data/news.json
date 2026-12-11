@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T19:37:18.612Z",
+  "updatedAt": "2026-12-11T19:52:23.474Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força",
+      "link": "https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa volta a subir, com VALE3 e ITUB4; dólar cai",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Proteínas: Santander eleva JBS e destaca MBRF como uma das favoritas no setor",
       "link": "https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/",
-      "pubDate": null
-    },
-    {
-      "title": "Startups: Meta exclui concorrente no WhatsApp enquanto expande o próprio agente de IA",
-      "link": "https://www.infomoney.com.br/mercados/startups-meta-exclui-concorrente-no-whatsapp-enquanto-expande-o-proprio-agente-de-ia/",
       "pubDate": null
     }
   ]
