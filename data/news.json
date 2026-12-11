@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T16:37:22.800Z",
+  "updatedAt": "2026-12-11T16:52:17.013Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Mapa de Risco: Lula tenta evitar que ajuste fiscal repita erros do governo Dilma 2",
+      "link": "https://www.infomoney.com.br/mercados/mapa-de-risco-lula-tenta-evitar-que-ajuste-fiscal-repita-erros-do-governo-dilma-2/",
+      "pubDate": null
+    },
+    {
+      "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "Anthropic lidera reestruturação enxuta dos índices Russell",
       "link": "https://www.infomoney.com.br/mercados/anthropic-lidera-reestruturacao-enxuta-dos-indices-russell/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "B3 prevê despesas ajustadas entre R$ 2,550 bi e R$ 2,760 bi em 2027",
-      "link": "https://www.infomoney.com.br/mercados/b3-preve-despesas-ajustadas-entre-r-2550-bi-e-r-2760-bi-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar sobe por pressão externa e risco fiscal; alta pode favorecer ajuste no Brasil?",
-      "link": "https://www.infomoney.com.br/mercados/dolar-sobe-por-pressao-externa-e-risco-fiscal-alta-pode-favorecer-ajuste-no-brasil/",
       "pubDate": null
     }
   ]
