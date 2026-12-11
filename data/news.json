@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T15:37:15.320Z",
+  "updatedAt": "2026-12-11T15:52:21.670Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4%",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "GameStop aprova plano para vender até 600 milhões de ações",
       "link": "https://www.infomoney.com.br/mercados/gamestop-aprova-plano-para-vender-ate-600-milhoes-de-acoes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "XP vê desconto excessivo em Renner, C&A e Riachuelo e reitera compra para ações",
       "link": "https://www.infomoney.com.br/mercados/xp-ve-desconto-excessivo-em-renner-ca-e-riachuelo-e-reitera-compra-para-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/",
       "pubDate": null
     }
   ]
