@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T14:52:20.031Z",
+  "updatedAt": "2026-12-11T15:07:31.366Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "XP vê desconto excessivo em Renner, C&A e Riachuelo e reitera compra para ações",
+      "link": "https://www.infomoney.com.br/mercados/xp-ve-desconto-excessivo-em-renner-ca-e-riachuelo-e-reitera-compra-para-acoes/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa ensaia recuperação após forte queda na véspera, mas mercado externo limita",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
       "link": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Fim da escala 6×1 pode elevar custos de empresas de educação, alerta Morgan Stanley",
-      "link": "https://www.infomoney.com.br/mercados/fim-da-escala-6x1-pode-elevar-custos-de-empresas-de-educacao-alerta-morgan-stanley/",
       "pubDate": null
     }
   ]
