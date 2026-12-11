@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T20:22:17.147Z",
+  "updatedAt": "2026-12-11T20:37:13.710Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força",
       "link": "https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa volta a subir, com VALE3 e ITUB4; dólar cai",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Hapvida: judicialização segue sendo risco evidente para HAPV3 e ações caem",
-      "link": "https://www.infomoney.com.br/mercados/hapvida-judicializacao-segue-sendo-risco-evidente-para-hapv3-e-acoes-caem/",
       "pubDate": null
     }
   ]
