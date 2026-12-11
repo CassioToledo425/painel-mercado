@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-10T21:52:21.307Z",
+  "updatedAt": "2026-12-11T04:20:55.440Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs fecham com variações modestas após decisões sobre juros",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-com-variacoes-modestas-apos-decisoes-sobre-juros/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar sobe globalmente e DXY renova máxima em 21 meses com visão de juros mais altos",
       "link": "https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-e-dxy-renova-maxima-em-21-meses-com-visao-de-juros-mais-altos/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Por que a Cosan (CSAN3) caiu 14% desde que anunciou a venda de fatia da Rumo?",
-      "link": "https://www.infomoney.com.br/mercados/csan3-por-que-a-cosan-nao-para-de-cair-desde-que-anunciou-a-venda-de-fatia-da-rumo/",
       "pubDate": null
     }
   ]
