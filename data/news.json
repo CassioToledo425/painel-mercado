@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T12:22:14.114Z",
+  "updatedAt": "2026-12-11T12:37:21.513Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Anthropic aguarda veredicto de Wall Street à medida que dúvidas pós-IPO diminuem",
+      "link": "https://www.infomoney.com.br/mercados/anthropic-aguarda-veredicto-de-wall-street-a-medida-que-duvidas-pos-ipo-diminuem/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Raízen, Ambev, Petrobras, Embraer, Americanas, B3 e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
