@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T14:07:23.111Z",
+  "updatedAt": "2026-12-11T14:22:21.581Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,8 +24,13 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
-      "link": "https://www.infomoney.com.br/mercados/petroleiras-caem-na-bolsa-apos-tombo-do-petroleo-petrobras-e-prio-recuam-mais-de-2/",
+      "link": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/",
       "pubDate": null
     },
     {
@@ -36,11 +41,6 @@
     {
       "title": "Fim da escala 6×1 pode elevar custos de empresas de educação, alerta Morgan Stanley",
       "link": "https://www.infomoney.com.br/mercados/fim-da-escala-6x1-pode-elevar-custos-de-empresas-de-educacao-alerta-morgan-stanley/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
       "pubDate": null
     }
   ]
