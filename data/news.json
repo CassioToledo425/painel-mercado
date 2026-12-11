@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T11:52:18.949Z",
+  "updatedAt": "2026-12-11T12:07:16.593Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
+      "pubDate": null
+    },
+    {
       "title": "Raízen, Ambev, Petrobras, Embraer, Americanas, B3 e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/raizen-ambev-petrobras-embraer-americanas-b3-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira",
       "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-confira/",
-      "pubDate": null
-    },
-    {
-      "title": "Embraer (EMBJ3) aprova proventos no valor de R$ 106 milhões",
-      "link": "https://www.infomoney.com.br/mercados/embraer-embj3-aprova-proventos-no-valor-de-r-106-milhoes/",
       "pubDate": null
     }
   ]
