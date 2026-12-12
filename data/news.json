@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-12T07:35:38.327Z",
+  "updatedAt": "2026-12-12T10:59:58.895Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Venezuela volta ao radar dos investidores, mas recuperação deve ser gradual",
+      "link": "https://www.infomoney.com.br/mercados/venezuela-volta-ao-radar-dos-investidores-mas-recuperacao-deve-ser-gradual/",
+      "pubDate": null
+    },
+    {
       "title": "Conselho da Kepler Weber se posiciona contra oferta de fundo do Mubadala",
       "link": "https://www.infomoney.com.br/mercados/conselho-da-kepler-weber-se-posiciona-contra-oferta-de-fundo-do-mubadala/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "PRIO, Petrobras e Brava caem até 6,5% com derrocada do petróleo na sessão",
       "link": "https://www.infomoney.com.br/mercados/petroleiras-petroleo-queda-11122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Hapvida: judicialização segue sendo risco evidente para HAPV3 e ações caem 10%",
-      "link": "https://www.infomoney.com.br/mercados/hapvida-judicializacao-segue-sendo-risco-evidente-para-hapv3-e-acoes-caem/",
       "pubDate": null
     }
   ]

@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-12T07:35:37.797Z",
-  "lastAttemptAt": "2026-12-12T07:35:37.797Z",
+  "updatedAt": "2026-12-12T10:59:57.054Z",
+  "lastAttemptAt": "2026-12-12T10:59:57.054Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -17,7 +17,7 @@
       "symbol": "^IXIC",
       "name": "Nasdaq",
       "price": 23587.96,
-      "changePercent": 1.0868959653454908,
+      "changePercent": 1.0870692499882142,
       "marketTime": 1797027359,
       "stale": false,
       "unit": "pts"
