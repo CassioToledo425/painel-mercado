@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-11T21:52:18.430Z",
+  "updatedAt": "2026-12-12T04:07:59.611Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Conselho da Kepler Weber se posiciona contra oferta de fundo do Mubadala",
+      "link": "https://www.infomoney.com.br/mercados/conselho-da-kepler-weber-se-posiciona-contra-oferta-de-fundo-do-mubadala/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa tem nova baixa e cai 3% na semana, marcada por pressão externa e fiscal",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-recuperacao-apos-forte-queda-na-vespera-mas-mercado-externo-limita/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Hapvida: judicialização segue sendo risco evidente para HAPV3 e ações caem 10%",
       "link": "https://www.infomoney.com.br/mercados/hapvida-judicializacao-segue-sendo-risco-evidente-para-hapv3-e-acoes-caem/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa vira no final e acaba negativo, com fiscal e indicadores; dólar cai R$ 5,75",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
       "pubDate": null
     }
   ]
