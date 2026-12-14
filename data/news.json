@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T15:52:15.526Z",
+  "updatedAt": "2026-12-14T16:07:17.992Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Anthropic sobe com recomendações otimistas compensando receios com fim de restrições",
+      "link": "https://www.infomoney.com.br/mercados/anthropic-oscila-entre-fim-de-restricao-a-venda-de-acoes-e-recomendacoes-otimistas/",
+      "pubDate": null
+    },
+    {
+      "title": "Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/",
+      "pubDate": null
+    },
+    {
       "title": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
       "link": "https://www.infomoney.com.br/mercados/opep-eleva-projecao-de-producao-de-liquidos-do-brasil-para-2027/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
       "link": "https://www.infomoney.com.br/mercados/opep-mantem-previsoes-para-alta-da-oferta-de-petroleo-fora-da-opep-em-2026-e-2027-4/",
-      "pubDate": null
-    },
-    {
-      "title": "Anthropic oscila entre fim de restrição à venda de ações e recomendações otimistas",
-      "link": "https://www.infomoney.com.br/mercados/anthropic-oscila-entre-fim-de-restricao-a-venda-de-acoes-e-recomendacoes-otimistas/",
-      "pubDate": null
-    },
-    {
-      "title": "BBI rebaixa Lavvi para neutro e mantém preferência por Cyrela em média e alta renda",
-      "link": "https://www.infomoney.com.br/mercados/bbi-rebaixa-lavvi-para-neutro-e-mantem-preferencia-por-cyrela-em-media-e-alta-renda/",
       "pubDate": null
     }
   ]
