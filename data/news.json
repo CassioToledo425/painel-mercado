@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T16:22:19.992Z",
+  "updatedAt": "2026-12-14T16:37:18.233Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Índices Nasdaq e S&P sobem com empresas de tecnologia liderando os ganhos",
+      "link": "https://www.infomoney.com.br/mercados/indices-nasdaq-e-sp-sobem-com-empresas-de-tecnologia-liderando-os-ganhos/",
+      "pubDate": null
+    },
+    {
+      "title": "Como as negociações entre EUA e México podem afetar o setor siderúrgico brasileiro?",
+      "link": "https://www.infomoney.com.br/mercados/como-as-negociacoes-entre-eua-e-mexico-podem-afetar-o-setor-siderurgico-brasileiro/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Anthropic sobe com recomendações otimistas compensando receios com fim de restrições",
       "link": "https://www.infomoney.com.br/mercados/anthropic-oscila-entre-fim-de-restricao-a-venda-de-acoes-e-recomendacoes-otimistas/",
-      "pubDate": null
-    },
-    {
-      "title": "Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa?",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/",
-      "pubDate": null
-    },
-    {
-      "title": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
-      "link": "https://www.infomoney.com.br/mercados/opep-eleva-projecao-de-producao-de-liquidos-do-brasil-para-2027/",
       "pubDate": null
     }
   ]
