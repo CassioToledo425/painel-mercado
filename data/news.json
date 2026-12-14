@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T14:37:15.505Z",
+  "updatedAt": "2026-12-14T14:52:23.479Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "BBI rebaixa Lavvi para neutro e mantém preferência por Cyrela em média e alta renda",
+      "link": "https://www.infomoney.com.br/mercados/bbi-rebaixa-lavvi-para-neutro-e-mantem-preferencia-por-cyrela-em-media-e-alta-renda/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
+      "pubDate": null
+    },
+    {
       "title": "Crescimento de receita da Oracle não deve salvar ações do pior ano desde 2001",
       "link": "https://www.infomoney.com.br/mercados/oracle-crescimento-de-receita-nao-deve-salvar-acoes-do-pior-ano-desde-2001/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa recua abaixo de 164 mil pontos com pressão de Vale",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-      "pubDate": null
-    },
-    {
-      "title": "A5X fecha acordo com LSEG para contrato futuro de bitcoin no Brasil",
-      "link": "https://www.infomoney.com.br/mercados/a5x-fecha-acordo-com-lseg-para-contrato-futuro-de-bitcoin-no-brasil/",
-      "pubDate": null
-    },
-    {
-      "title": "Anthropic entra no Nasdaq-100 e CoreWeave deixa o índice em 21 de dezembro",
-      "link": "https://www.infomoney.com.br/mercados/anthropic-entra-no-nasdaq-100-e-coreweave-deixa-o-indice-em-21-de-dezembro/",
       "pubDate": null
     }
   ]
