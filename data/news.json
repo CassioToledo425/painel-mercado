@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T14:22:19.538Z",
+  "updatedAt": "2026-12-14T14:37:15.505Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Crescimento de receita da Oracle não deve salvar ações do pior ano desde 2001",
+      "link": "https://www.infomoney.com.br/mercados/oracle-crescimento-de-receita-nao-deve-salvar-acoes-do-pior-ano-desde-2001/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa recua abaixo de 164 mil pontos com pressão de Vale",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Anthropic entra no Nasdaq-100 e CoreWeave deixa o índice em 21 de dezembro",
       "link": "https://www.infomoney.com.br/mercados/anthropic-entra-no-nasdaq-100-e-coreweave-deixa-o-indice-em-21-de-dezembro/",
-      "pubDate": null
-    },
-    {
-      "title": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério",
-      "link": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
       "pubDate": null
     }
   ]
