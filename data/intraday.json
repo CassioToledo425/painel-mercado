@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T11:37:13.235Z",
-  "lastAttemptAt": "2026-12-14T11:37:13.235Z",
+  "updatedAt": "2026-12-14T11:52:12.815Z",
+  "lastAttemptAt": "2026-12-14T11:52:12.815Z",
   "source": "Yahoo Finance chart (5 min) via GitHub Actions",
   "b3Session": {
     "start": 1797253200,
@@ -73,10 +73,10 @@
       ]
     },
     "EURBRL": {
-      "price": 6.177,
-      "changePercent": -0.26801859984500764,
+      "price": 6.173,
+      "changePercent": -0.3326013949883743,
       "previousClose": 6.1936,
-      "marketTime": 1797248143,
+      "marketTime": 1797248743,
       "points": [
         [
           1797206700,
@@ -315,8 +315,16 @@
           6.1759
         ],
         [
-          1797248143,
+          1797248100,
           6.177
+        ],
+        [
+          1797248400,
+          6.1762
+        ],
+        [
+          1797248743,
+          6.173
         ]
       ]
     },
