@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T16:07:17.992Z",
+  "updatedAt": "2026-12-14T16:22:19.992Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
+      "pubDate": null
+    },
+    {
       "title": "Anthropic sobe com recomendações otimistas compensando receios com fim de restrições",
       "link": "https://www.infomoney.com.br/mercados/anthropic-oscila-entre-fim-de-restricao-a-venda-de-acoes-e-recomendacoes-otimistas/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
       "link": "https://www.infomoney.com.br/mercados/opep-eleva-projecao-de-producao-de-liquidos-do-brasil-para-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
-      "link": "https://www.infomoney.com.br/mercados/opep-mantem-previsoes-para-alta-da-oferta-de-petroleo-fora-da-opep-em-2026-e-2027-4/",
       "pubDate": null
     }
   ]
