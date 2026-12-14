@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T21:22:19.471Z",
+  "updatedAt": "2026-12-14T21:37:19.595Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,23 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Google lança agente de IA que responde e-mails, organiza agenda e faz compras",
-      "link": "https://www.infomoney.com.br/mercados/google-lanca-agente-de-ia-que-responde-e-mails-organiza-agenda-e-faz-compras/",
+      "title": "Bolsas de NY fecham em queda e ampliam perdas com cautela em tecnologia",
+      "link": "https://www.infomoney.com.br/mercados/indices-nasdaq-e-sp-sobem-com-empresas-de-tecnologia-liderando-os-ganhos/",
+      "pubDate": null
+    },
+    {
+      "title": "Ações da Vale fecham em queda de mais de 4% com terceira baixa seguida do minério",
+      "link": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa cai pela terceira vez seguida e acompanha exterior; dólar sobe a R$ 5,77",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
       "pubDate": null
     },
     {
       "title": "Dólar hoje sobe a R$ 5,77, seguindo exterior e com fiscal ainda no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo fecha em alta, buscando recuperação em meio a novas tensões no Oriente Médio",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-14122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Criptos: bitcoin registra queda com dólar valorizado diante de juros americanos altos",
-      "link": "https://www.infomoney.com.br/mercados/criptos-bitcoin-registra-queda-com-dolar-valorizado-diante-de-juros-americanos-altos/",
       "pubDate": null
     }
   ]
