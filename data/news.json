@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T14:07:22.049Z",
+  "updatedAt": "2026-12-14T14:22:19.538Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa recua abaixo de 164 mil pontos com pressão de Vale",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
+      "pubDate": null
+    },
+    {
       "title": "A5X fecha acordo com LSEG para contrato futuro de bitcoin no Brasil",
       "link": "https://www.infomoney.com.br/mercados/a5x-fecha-acordo-com-lseg-para-contrato-futuro-de-bitcoin-no-brasil/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério",
       "link": "https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/",
-      "pubDate": null
-    },
-    {
-      "title": "Nova cobrança sobre carros importados pode dar alívio para Localiza e Movida?",
-      "link": "https://www.infomoney.com.br/mercados/nova-cobranca-sobre-carros-importados-pode-dar-alivio-para-localiza-e-movida/",
       "pubDate": null
     }
   ]
