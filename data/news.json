@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-14T12:37:28.439Z",
+  "updatedAt": "2026-12-14T12:52:19.803Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Raízen detalha novas dívidas previstas em plano de recuperação extrajudicial",
+      "link": "https://www.infomoney.com.br/mercados/raizen-detalha-novas-dividas-previstas-em-plano-de-recuperacao-extrajudicial/",
+      "pubDate": null
+    },
+    {
       "title": "Minerva (BEEF3) obtém habilitação de unidade em MT para exportar carne à China",
       "link": "https://www.infomoney.com.br/mercados/minerva-beef3-obtem-habilitacao-de-unidade-em-mt-para-exportar-carne-a-china/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BBAS3, ITUB4, PETR4 e VALE3: ações podem cair mais? Veja os suportes",
       "link": "https://www.infomoney.com.br/mercados/bbas3-itub4-petr4-vale3-acoes-suportes-copiar/",
-      "pubDate": null
-    },
-    {
-      "title": "Sabesp (SBSP3) aprova programa de recompra de até 17,8 milhões de ações",
-      "link": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-aprova-programa-de-recompra-de-ate-178-milhoes-de-acoes/",
       "pubDate": null
     }
   ]
