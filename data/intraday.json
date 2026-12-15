@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T15:22:15.201Z",
-  "lastAttemptAt": "2026-12-15T15:22:15.201Z",
+  "updatedAt": "2026-12-15T15:22:41.604Z",
+  "lastAttemptAt": "2026-12-15T15:22:41.604Z",
   "source": "Yahoo Finance chart (5 min) via GitHub Actions",
   "b3Session": {
     "start": 1797339600,
@@ -9,10 +9,10 @@
   },
   "series": {
     "USDBRL": {
-      "price": 5.7792,
-      "changePercent": 0.15076683129711727,
+      "price": 5.7796,
+      "changePercent": 0.15769863963261604,
       "previousClose": 5.7705,
-      "marketTime": 1797348134,
+      "marketTime": 1797348160,
       "points": [
         [
           1797295200,
@@ -327,8 +327,8 @@
           5.7779
         ],
         [
-          1797348134,
-          5.7792
+          1797348160,
+          5.7796
         ]
       ]
     },
@@ -821,10 +821,10 @@
       ]
     },
     "IBOV": {
-      "price": 164178.98,
-      "changePercent": 0.38430957446522807,
+      "price": 164119.52,
+      "changePercent": 0.34795381779467377,
       "previousClose": 163550.44,
-      "marketTime": 1797347221,
+      "marketTime": 1797347251,
       "points": [
         [
           1797339600,
@@ -931,8 +931,8 @@
           164271.7031
         ],
         [
-          1797347221,
-          164178.9844
+          1797347251,
+          164119.5156
         ]
       ]
     }
