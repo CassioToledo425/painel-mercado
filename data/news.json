@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T12:37:19.419Z",
+  "updatedAt": "2026-12-15T12:52:16.689Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Testamento de Buffett inclui esposa, filhos e funcionários da sede da Berkshire",
+      "link": "https://www.infomoney.com.br/mercados/testamento-de-buffett-inclui-esposa-filhos-e-funcionarios-da-sede-da-berkshire/",
+      "pubDate": null
+    },
+    {
       "title": "Tenda prevê vendas líquidas entre R$5,95 bi e R$6,45 bi em 2027",
       "link": "https://www.infomoney.com.br/mercados/tenda-preve-vendas-liquidas-entre-r595-bi-e-r645-bi-em-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair?",
-      "link": "https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/",
       "pubDate": null
     }
   ]
