@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T14:37:19.865Z",
+  "updatedAt": "2026-12-15T14:52:22.346Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,8 +24,13 @@
       "pubDate": null
     },
     {
-      "title": "Dólar hoje sobe e atinge R$ 5,80 com ata do Copom e exterior em foco",
+      "title": "Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
     },
     {
@@ -36,11 +41,6 @@
     {
       "title": "Blau fecha acordo na Turquia e pode adicionar 10% ao EBITDA em 2029; ação sobe",
       "link": "https://www.infomoney.com.br/mercados/blau-blau3-fecha-acordo-na-turquia-e-pode-adicionar-10-ao-ebitda-em-2029-acao-sobe/",
-      "pubDate": null
-    },
-    {
-      "title": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo em 62%; ação cai forte",
-      "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
       "pubDate": null
     }
   ]
