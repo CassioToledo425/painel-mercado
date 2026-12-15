@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T16:07:14.052Z",
+  "updatedAt": "2026-12-15T16:22:20.394Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Reforma tributária pode elevar custos e pressionar caixa do varejo, aponta JPMorgan",
+      "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do-varejo-aponta-jpmorgan/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Fleury: Itaú BBA vê pouco espaço para alta e corta FLRY3 para neutra; ação cai",
-      "link": "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/",
       "pubDate": null
     }
   ]
