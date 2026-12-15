@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T11:56:57.006Z",
+  "updatedAt": "2026-12-15T12:07:19.323Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ações da Nvidia têm oscilação drástico enquanto escrutínio sobre Huang persiste",
       "link": "https://www.infomoney.com.br/mercados/acoes-da-nvidia-tem-oscilacao-drastico-enquanto-escrutinio-sobre-huang-persiste/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
       "link": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
       "pubDate": null
     }
   ]
