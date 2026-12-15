@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T19:52:22.457Z",
+  "updatedAt": "2026-12-15T20:07:17.578Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsa barata em 2027: por que Bradesco BBI vê oportunidade e Citi mantém cautela?",
       "link": "https://www.infomoney.com.br/mercados/bolsa-barata-em-2027-por-que-bradesco-bbi-ve-oportunidade-e-citi-mantem-cautela/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Trader reduziu em 90% o tamanho das operações e deu a volta por cima no mercado",
-      "link": "https://www.infomoney.com.br/mercados/trader-reduziu-operacoes-deu-volta-por-cima/",
       "pubDate": null
     }
   ]
