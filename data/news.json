@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T21:22:20.171Z",
+  "updatedAt": "2026-12-15T21:37:19.319Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Oracle salta 10%, mas ações dos EUA fecham em baixa com peso do setor de energia",
+      "link": "https://www.infomoney.com.br/mercados/oracle-salta-10-mas-acoes-dos-eua-fecham-em-baixa-com-peso-do-setor-de-energia/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "pubDate": null
+    },
+    {
       "title": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo em 62%; ação cai",
       "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Fleury: Itaú BBA vê pouco espaço para alta e corta FLRY3 para neutra; ação cai 2,77%",
       "link": "https://www.infomoney.com.br/mercados/fleury-itau-bba-ve-pouco-espaco-para-alta-e-corta-flry3-para-neutra-acao-cai/",
-      "pubDate": null
-    },
-    {
-      "title": "Blau fecha acordo na Turquia e pode adicionar 10% ao EBITDA em 2029; ação sobe",
-      "link": "https://www.infomoney.com.br/mercados/blau-blau3-fecha-acordo-na-turquia-e-pode-adicionar-10-ao-ebitda-em-2029-acao-sobe/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo cai ao menor nível em quatro meses com temor sobre demanda",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-cai-ao-menor-nivel-em-quatro-meses-com-temor-sobre-demanda/",
       "pubDate": null
     }
   ]
