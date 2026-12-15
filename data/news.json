@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T12:07:19.323Z",
+  "updatedAt": "2026-12-15T12:22:20.494Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petrobras, Pine, M. Dias, Blau, Kepler Weber e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/petrobras-pine-m-dias-blau-kepler-weber-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "Banco Pine (PINE4; PINE3) aprovou a aquisição de até 10 milhões de ações",
-      "link": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
       "pubDate": null
     }
   ]
