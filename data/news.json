@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T20:07:17.578Z",
+  "updatedAt": "2026-12-15T20:22:21.194Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje fecha dia estável, a R$ 5,77, em sessão de alta no exterior",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026; veja quem mais perdeu",
       "link": "https://www.infomoney.com.br/mercados/empresas-da-b3-perdem-r-179-bi-em-valor-de-mercado-em-2026-veja-quem-mais-perdeu/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
     }
   ]
