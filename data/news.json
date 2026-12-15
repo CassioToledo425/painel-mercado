@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T11:07:19.211Z",
+  "updatedAt": "2026-12-15T11:22:26.545Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -29,6 +29,11 @@
       "pubDate": null
     },
     {
+      "title": "Tim, Vivo, Cemig, BradSaúde, Rede D'or e mais empresas anunciam proventos",
+      "link": "https://www.infomoney.com.br/mercados/tim-vivo-cemig-bradsaude-rede-dor-e-mais-empresas-anunciam-proventos/",
+      "pubDate": null
+    },
+    {
       "title": "Minidólar (WDOF27) mantém viés de alta, mas fechamento acende alerta para correção",
       "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-15122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Mini-índice (WINZ26) recua e mantém viés de baixa; confira os suportes",
       "link": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-15122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
-      "link": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-15122026/",
       "pubDate": null
     }
   ]
