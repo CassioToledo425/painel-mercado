@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T18:22:17.182Z",
+  "updatedAt": "2026-12-15T18:37:27.298Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026; veja quem mais perdeu",
+      "link": "https://www.infomoney.com.br/mercados/empresas-da-b3-perdem-r-179-bi-em-valor-de-mercado-em-2026-veja-quem-mais-perdeu/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "São Martinho pode subir 84%? Morgan Stanley vê oportunidade após decisão da Índia",
       "link": "https://www.infomoney.com.br/mercados/sao-martinho-smto3-pode-subir-84-morgan-stanley-ve-oportunidade-apos-decisao-da-india/",
-      "pubDate": null
-    },
-    {
-      "title": "Brasil é o mercado mais barato da região, mas estrangeiro olha para o fiscal, diz BBI",
-      "link": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/",
       "pubDate": null
     }
   ]
