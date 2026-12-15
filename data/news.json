@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T12:52:16.689Z",
+  "updatedAt": "2026-12-15T13:07:14.623Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
+      "pubDate": null
+    },
+    {
       "title": "Testamento de Buffett inclui esposa, filhos e funcionários da sede da Berkshire",
       "link": "https://www.infomoney.com.br/mercados/testamento-de-buffett-inclui-esposa-filhos-e-funcionarios-da-sede-da-berkshire/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Itaú BBA rebaixa Natura (NATU3) para venda e corta preço-alvo de R$ 10 para R$ 3,80",
       "link": "https://www.infomoney.com.br/mercados/itau-bba-rebaixa-natura-natu3-para-venda-e-corta-preco-alvo-de-r-10-para-r-380-desempenho-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
       "pubDate": null
     }
   ]
