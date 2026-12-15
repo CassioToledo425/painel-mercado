@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T16:37:15.818Z",
+  "updatedAt": "2026-12-15T16:52:21.657Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Brasil é o mercado mais barato da região, mas estrangeiro olha para o fiscal, diz BBI",
+      "link": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/",
+      "pubDate": null
+    },
+    {
       "title": "Reforma tributária pode elevar custos e pressionar caixa do varejo, aponta JPMorgan",
       "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-pode-elevar-custos-e-pressionar-caixa-do-varejo-aponta-jpmorgan/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BBI rebaixa Marcopolo e Intelbras para neutra e eleva Tupy e Iochpe-Maxion à compra",
       "link": "https://www.infomoney.com.br/mercados/bbi-rebaixa-marcopolo-e-intelbras-para-neutra-e-eleva-tupy-e-iochpe-maxion-a-compra/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
       "pubDate": null
     }
   ]
