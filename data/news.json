@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T17:22:19.466Z",
+  "updatedAt": "2026-12-15T17:37:19.663Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "São Martinho pode subir 84%? Morgan Stanley vê oportunidade após decisão da Índia",
+      "link": "https://www.infomoney.com.br/mercados/sao-martinho-smto3-pode-subir-84-morgan-stanley-ve-oportunidade-apos-decisao-da-india/",
+      "pubDate": null
+    },
+    {
       "title": "Brasil é o mercado mais barato da região, mas estrangeiro olha para o fiscal, diz BBI",
       "link": "https://www.infomoney.com.br/mercados/brasil-e-o-mercado-mais-barato-da-regiao-mas-estrangeiro-olha-para-o-fiscal-diz-bbi/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
-      "pubDate": null
-    },
-    {
-      "title": "BBI rebaixa Marcopolo e Intelbras para neutra e eleva Tupy e Iochpe-Maxion à compra",
-      "link": "https://www.infomoney.com.br/mercados/bbi-rebaixa-marcopolo-e-intelbras-para-neutra-e-eleva-tupy-e-iochpe-maxion-a-compra/",
       "pubDate": null
     }
   ]
