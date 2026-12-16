@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T16:37:23.256Z",
+  "updatedAt": "2026-12-16T16:52:14.676Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Rali de Natal? Ibovespa contraria \"tradição\" e já acumula queda histórica em dezembro",
+      "link": "https://www.infomoney.com.br/mercados/rali-de-natal-ibovespa-contraria-tradicao-e-ja-acumula-queda-historica-em-dezembro/",
+      "pubDate": null
+    },
+    {
       "title": "Dívida, juro? Ataques cibernéticos são o maior temor do mercado em 2027, diz Deutsche",
       "link": "https://www.infomoney.com.br/mercados/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Saldo comercial do Brasil soma RS$ 78,5 bi até novembro; petróleo é destaque, diz FGV",
       "link": "https://www.infomoney.com.br/mercados/saldo-comercial-do-brasil-soma-rs-785-bi-ate-novembro-petroleo-e-destaque-diz-fgv/",
-      "pubDate": null
-    },
-    {
-      "title": "BBA vê oportunidades na expansão da IA e destaca potencial do Brasil em data centers",
-      "link": "https://www.infomoney.com.br/mercados/bba-ve-oportunidades-na-expansao-da-ia-e-destaca-potencial-do-brasil-em-data-centers/",
       "pubDate": null
     }
   ]
