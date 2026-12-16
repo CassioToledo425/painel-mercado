@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T18:52:17.062Z",
+  "updatedAt": "2026-12-16T19:07:19.178Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
       "link": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dívida, juro? Ataques cibernéticos são o maior temor do mercado em 2027, diz Deutsche",
       "link": "https://www.infomoney.com.br/mercados/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche/",
-      "pubDate": null
-    },
-    {
-      "title": "Citi adota postura defensiva em ações brasileiras após resgates; veja o que mudou",
-      "link": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/",
       "pubDate": null
     }
   ]
