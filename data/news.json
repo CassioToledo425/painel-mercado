@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T19:52:18.843Z",
+  "updatedAt": "2026-12-16T20:07:17.810Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs têm variações modestas em dia sem gatilhos de operação no noticiário",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/",
+      "pubDate": null
+    },
+    {
       "title": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-risco-subestimado-do-el-nino-e-aponta-acoes-brasileiras-afetadas/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
       "link": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
-      "pubDate": null
-    },
-    {
-      "title": "Rali de Natal? Ibovespa contraria \"tradição\" e já acumula queda histórica em dezembro",
-      "link": "https://www.infomoney.com.br/mercados/rali-de-natal-ibovespa-contraria-tradicao-e-ja-acumula-queda-historica-em-dezembro/",
       "pubDate": null
     }
   ]
