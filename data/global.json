@@ -1,33 +1,33 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T20:52:14.131Z",
-  "lastAttemptAt": "2026-12-16T20:52:14.131Z",
+  "updatedAt": "2026-12-16T21:07:21.125Z",
+  "lastAttemptAt": "2026-12-16T21:07:21.125Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 6981.96,
-      "changePercent": 1.2838255389891287,
-      "marketTime": 1797454331,
+      "price": 6974.08,
+      "changePercent": 1.1695142932576659,
+      "marketTime": 1797455238,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 23495.844,
-      "changePercent": 1.685314579994801,
-      "marketTime": 1797454330,
+      "price": 23448.498,
+      "changePercent": 1.4804105593473802,
+      "marketTime": 1797455236,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 106.582,
-      "changePercent": 0.8144077335628589,
-      "marketTime": 1797453731,
+      "price": 106.586,
+      "changePercent": 0.8181912770405074,
+      "marketTime": 1797454636,
       "stale": false,
       "unit": "pts"
     },
@@ -43,18 +43,18 @@
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 85.02,
-      "changePercent": 3.9618488628026345,
-      "marketTime": 1797453645,
+      "price": 85.03,
+      "changePercent": 3.9740767913915382,
+      "marketTime": 1797454631,
       "stale": false,
       "unit": "usd"
     },
     {
       "symbol": "HG=F",
       "name": "Cobre (libra-peso)",
-      "price": 5.3365,
-      "changePercent": 0.3950710187188394,
-      "marketTime": 1797453719,
+      "price": 5.3385,
+      "changePercent": 0.4326968300253915,
+      "marketTime": 1797454591,
       "stale": false,
       "unit": "usd"
     }
