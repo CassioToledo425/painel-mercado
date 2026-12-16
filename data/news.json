@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T20:07:17.810Z",
+  "updatedAt": "2026-12-16T20:15:09.396Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs têm variações modestas em dia sem gatilhos de operação no noticiário",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
-      "pubDate": null
-    },
-    {
-      "title": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
-      "link": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
       "pubDate": null
     }
   ]
