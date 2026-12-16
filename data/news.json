@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T12:37:15.951Z",
+  "updatedAt": "2026-12-16T12:52:16.480Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "Da alta de 30% à ameaça dos 160 mil pontos: o que revelam os gráficos do Ibovespa?",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-160-mil-pontos-analise-tecnica/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-hoje-abertura-fechamento-16122026/",
       "pubDate": null
     }
   ]
