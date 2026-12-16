@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T11:52:26.068Z",
+  "updatedAt": "2026-12-16T12:07:29.340Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "Motiva (MOTV3): como intervenção do governo de SP em linhas de trem afetará empresa?",
       "link": "https://www.infomoney.com.br/mercados/motiva-motv3-como-intervencao-do-governo-de-sp-em-linhas-de-trem-afetara-empresa/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Brisanet garante R$ 17,6 milhões em leilão para expandir cobertura móvel no Nordeste",
       "link": "https://www.infomoney.com.br/mercados/brisanet-garante-r-176-milhoes-em-leilao-para-expandir-cobertura-movel-no-nordeste/",
-      "pubDate": null
-    },
-    {
-      "title": "Pague Menos (PGMN3) aprova pagamento de proventos e aumento de capital",
-      "link": "https://www.infomoney.com.br/mercados/pague-menos-pgmn3-aprova-pagamento-de-proventos-e-aumento-de-capital/",
       "pubDate": null
     }
   ]
