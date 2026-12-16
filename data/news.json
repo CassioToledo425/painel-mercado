@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T14:07:20.013Z",
+  "updatedAt": "2026-12-16T14:22:20.791Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,18 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Legislatura que chega ao fim em janeiro trouxe saldo negativo para a agenda ambiental",
-      "link": "https://www.infomoney.com.br/mercados/legislatura-que-chega-ao-fim-em-janeiro-trouxe-saldo-negativo-para-a-agenda-ambiental/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e busca os 163 mil pontos",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe e busca manter os 163 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
       "pubDate": null
     },
     {
-      "title": "Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027",
-      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/",
+      "title": "Dólar cai ante real na contramão do exterior, apesar de pressão fiscal",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/",
+      "pubDate": null
+    },
+    {
+      "title": "BBI vê nova investigação antidumping como avanço, mas mantém cautela com setor de aço",
+      "link": "https://www.infomoney.com.br/mercados/bbi-ve-nova-investigacao-antidumping-como-avanco-mas-mantem-cautela-com-setor-de-aco/",
+      "pubDate": null
+    },
+    {
+      "title": "Legislatura que chega ao fim em janeiro trouxe saldo negativo para a agenda ambiental",
+      "link": "https://www.infomoney.com.br/mercados/legislatura-que-chega-ao-fim-em-janeiro-trouxe-saldo-negativo-para-a-agenda-ambiental/",
       "pubDate": null
     }
   ]
