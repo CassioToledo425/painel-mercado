@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T13:22:31.386Z",
+  "updatedAt": "2026-12-16T13:37:17.721Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "title": "Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027",
+      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e busca os 163 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "Da alta de 30% à ameaça dos 160 mil pontos: o que revelam os gráficos do Ibovespa?",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-160-mil-pontos-analise-tecnica/",
-      "pubDate": null
-    },
-    {
-      "title": "Vale (VALE3): por que o JPMorgan vê potencial de alta de mais de 100% para a ação?",
-      "link": "https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/",
       "pubDate": null
     }
   ]
