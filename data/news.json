@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T17:37:15.910Z",
+  "updatedAt": "2026-12-16T17:52:19.517Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "CSN (CSNA3): venda de ativos pode não resolver crise da dívida, alerta JPMorgan",
+      "link": "https://www.infomoney.com.br/mercados/csn-csna3-venda-de-ativos-pode-nao-resolver-crise-da-divida-alerta-jpmorgan/",
+      "pubDate": null
+    },
+    {
       "title": "Rali de Natal? Ibovespa contraria \"tradição\" e já acumula queda histórica em dezembro",
       "link": "https://www.infomoney.com.br/mercados/rali-de-natal-ibovespa-contraria-tradicao-e-ja-acumula-queda-historica-em-dezembro/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Citi adota postura defensiva em ações brasileiras após resgates; veja o que mudou",
       "link": "https://www.infomoney.com.br/mercados/citi-adota-postura-defensiva-em-acoes-brasileiras-apos-resgates-veja-o-que-mudou/",
-      "pubDate": null
-    },
-    {
-      "title": "Saldo comercial do Brasil soma RS$ 78,5 bi até novembro; petróleo é destaque, diz FGV",
-      "link": "https://www.infomoney.com.br/mercados/saldo-comercial-do-brasil-soma-rs-785-bi-ate-novembro-petroleo-e-destaque-diz-fgv/",
       "pubDate": null
     }
   ]
