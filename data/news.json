@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T19:37:17.473Z",
+  "updatedAt": "2026-12-16T19:52:18.843Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
+      "link": "https://www.infomoney.com.br/mercados/jpmorgan-ve-risco-subestimado-do-el-nino-e-aponta-acoes-brasileiras-afetadas/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Rali de Natal? Ibovespa contraria \"tradição\" e já acumula queda histórica em dezembro",
       "link": "https://www.infomoney.com.br/mercados/rali-de-natal-ibovespa-contraria-tradicao-e-ja-acumula-queda-historica-em-dezembro/",
-      "pubDate": null
-    },
-    {
-      "title": "Dívida, juro? Ataques cibernéticos são o maior temor do mercado em 2027, diz Deutsche",
-      "link": "https://www.infomoney.com.br/mercados/divida-juro-ataques-ciberneticos-sao-o-maior-temor-do-mercado-em-2027-diz-deutsche/",
       "pubDate": null
     }
   ]
