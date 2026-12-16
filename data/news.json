@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-15T21:52:21.786Z",
+  "updatedAt": "2026-12-16T05:00:10.684Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "WEG (WEGE3) aprova proventos no valor de R$ 367 mi; veja quem tem direito",
+      "link": "https://www.infomoney.com.br/mercados/weg-wege3-aprova-proventos-no-valor-de-r-367-mi-veja-quem-tem-direito/",
+      "pubDate": null
+    },
+    {
       "title": "Americanas (AMER3) faz acordo com Receita sobre dívida de R$ 7,5 bilhões",
       "link": "https://www.infomoney.com.br/mercados/americanas-amer3-faz-acordo-com-receita-sobre-divida-de-r-75-bilhoes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Oracle salta 10%, mas ações dos EUA fecham em baixa com peso do setor de energia",
       "link": "https://www.infomoney.com.br/mercados/oracle-salta-10-mas-acoes-dos-eua-fecham-em-baixa-com-peso-do-setor-de-energia/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
       "pubDate": null
     }
   ]
