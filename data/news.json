@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T14:22:20.791Z",
+  "updatedAt": "2026-12-16T14:37:19.979Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa ensaia trégua com apoio de bancos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-ensaia-tregua-com-apoio-de-bancos/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe e busca manter os 163 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BBI vê nova investigação antidumping como avanço, mas mantém cautela com setor de aço",
       "link": "https://www.infomoney.com.br/mercados/bbi-ve-nova-investigacao-antidumping-como-avanco-mas-mantem-cautela-com-setor-de-aco/",
-      "pubDate": null
-    },
-    {
-      "title": "Legislatura que chega ao fim em janeiro trouxe saldo negativo para a agenda ambiental",
-      "link": "https://www.infomoney.com.br/mercados/legislatura-que-chega-ao-fim-em-janeiro-trouxe-saldo-negativo-para-a-agenda-ambiental/",
       "pubDate": null
     }
   ]
