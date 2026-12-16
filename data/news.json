@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T12:07:29.340Z",
+  "updatedAt": "2026-12-16T12:22:27.452Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-hoje-abertura-fechamento-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Americanas, WEG, Allos, Pague Menos, Brisanet e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/americanas-weg-allos-pague-menos-brisanet-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "Brisanet garante R$ 17,6 milhões em leilão para expandir cobertura móvel no Nordeste",
-      "link": "https://www.infomoney.com.br/mercados/brisanet-garante-r-176-milhoes-em-leilao-para-expandir-cobertura-movel-no-nordeste/",
       "pubDate": null
     }
   ]
