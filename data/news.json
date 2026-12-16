@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T21:37:21.151Z",
+  "updatedAt": "2026-12-16T21:40:16.395Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo sobe 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-16122026/",
+      "pubDate": null
+    },
+    {
       "title": "Bitcoin tem nova queda com dólar forte e expectativas de juros elevados nos EUA",
       "link": "https://www.infomoney.com.br/mercados/bitcoin-tem-nova-queda-com-dolar-forte-e-expectativas-de-juros-elevados-nos-eua/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa consegue a 2ª alta de dezembro, com bancos; dólar volta a andar de lado",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Bitcoin cai quase 50% em três meses; por que os US$ 40 mil preocupam?",
-      "link": "https://www.infomoney.com.br/mercados/bitcoin-queda-suporte-40-mil-analise-tecnica/",
       "pubDate": null
     }
   ]
