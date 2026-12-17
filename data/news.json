@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T21:22:28.418Z",
+  "updatedAt": "2026-12-17T21:37:17.932Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ações nos EUA disparam; Nasdaq sobe cerca de 4% com setor de techs impulsionando alta",
+      "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
+      "pubDate": null
+    },
+    {
+      "title": "Taxas dos DIs caem em meio a mudanças nas projeções do BC e comentários de Galípolo",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-em-meio-a-mudancas-nas-projecoes-do-bc-e-comentarios-de-galipolo/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa emenda a 2ª alta seguida, com Petrobras e exterior; dólar recua mais de 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV",
       "link": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
-      "pubDate": null
-    },
-    {
-      "title": "Transição energética: Brasil investirá até R$ 60 mi em pesquisa de minerais críticos",
-      "link": "https://www.infomoney.com.br/mercados/transicao-energetica-brasil-investira-ate-r-60-mi-em-pesquisa-de-minerais-criticos/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
       "pubDate": null
     }
   ]
