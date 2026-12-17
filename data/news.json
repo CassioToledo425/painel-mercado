@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T13:22:27.858Z",
+  "updatedAt": "2026-12-17T13:37:21.487Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dasa nega negociação envolvendo venda de sua participação na Rede Américas",
+      "link": "https://www.infomoney.com.br/mercados/dasa-nega-negociacao-envolvendo-venda-de-sua-participacao-na-rede-americas/",
+      "pubDate": null
+    },
+    {
+      "title": "BC decreta liquidação extrajudicial de fintech suspeita de envolvimento com PCC",
+      "link": "https://www.infomoney.com.br/mercados/bc-decreta-liquidacao-extrajudicial-de-fintech-suspeita-de-envolvimento-com-pcc/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe 1% e retoma os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
       "link": "https://www.infomoney.com.br/mercados/raizen-inicia-avaliacao-de-socios-na-distribuicao-de-combustiveis-e-lubrificantes/",
-      "pubDate": null
-    },
-    {
-      "title": "BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027",
-      "link": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/",
       "pubDate": null
     }
   ]
