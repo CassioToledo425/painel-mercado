@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T14:52:24.832Z",
+  "updatedAt": "2026-12-17T15:07:18.278Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Jovens de 16 anos poderão dirigir? Câmara aprova novas regras para tirar CNH",
+      "link": "https://www.infomoney.com.br/mercados/jovens-de-16-anos-poderao-dirigir-camara-aprova-novas-regras-para-tirar-cnh/",
+      "pubDate": null
+    },
+    {
       "title": "Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra",
       "link": "https://www.infomoney.com.br/mercados/klabin-klbn11-itau-bba-ve-valuation-atrativo-e-eleva-recomendacao-para-compra/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Dasa nega negociação envolvendo venda de sua participação na Rede Américas",
       "link": "https://www.infomoney.com.br/mercados/dasa-nega-negociacao-envolvendo-venda-de-sua-participacao-na-rede-americas/",
-      "pubDate": null
-    },
-    {
-      "title": "BC decreta liquidação extrajudicial de fintech suspeita de envolvimento com PCC",
-      "link": "https://www.infomoney.com.br/mercados/bc-decreta-liquidacao-extrajudicial-de-fintech-suspeita-de-envolvimento-com-pcc/",
       "pubDate": null
     }
   ]
