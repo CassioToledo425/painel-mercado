@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T12:07:16.483Z",
+  "updatedAt": "2026-12-17T12:22:19.355Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro sobe com Relatório de política monetária, Galípolo e Durigan no radar",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-sobe-com-relatorio-de-politica-monetaria-galipolo-e-durigan-no-radar/",
+      "pubDate": null
+    },
+    {
+      "title": "Anvisa barra insumos de canetas emagrecedoras manipuladas: quais ações podem ganhar?",
+      "link": "https://www.infomoney.com.br/mercados/anvisa-barra-insumos-de-canetas-emagrecedoras-manipuladas-quais-acoes-podem-ganhar/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Raízen, Porto, Axia, IRB, Hapvida, IRB e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "Hapvida (HAPV3) mantém estudos para reavaliar portfólio de ativos em fase preliminar",
-      "link": "https://www.infomoney.com.br/mercados/hapvida-hapv3-mantem-estudos-para-reavaliar-portfolio-de-ativos-em-fase-preliminar/",
-      "pubDate": null
-    },
-    {
-      "title": "SpaceX diz que Musk pode doar ações a crianças após dispensa do período de bloqueio",
-      "link": "https://www.infomoney.com.br/mercados/spacex-diz-que-musk-pode-doar-acoes-a-criancas-apos-dispensa-do-periodo-de-bloqueio/",
       "pubDate": null
     }
   ]
