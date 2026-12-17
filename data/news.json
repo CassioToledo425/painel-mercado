@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T21:37:17.932Z",
+  "updatedAt": "2026-12-17T21:52:18.462Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa fecha acima de 165 mil: por que índice subiu mesmo com as projeções do BC?",
+      "link": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
+      "pubDate": null
+    },
+    {
       "title": "Ações nos EUA disparam; Nasdaq sobe cerca de 4% com setor de techs impulsionando alta",
       "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa emenda a 2ª alta seguida, com Petrobras e exterior; dólar recua mais de 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-      "pubDate": null
-    },
-    {
-      "title": "DIRR3, TEND3 e CURY3: ações sobem forte com decisões do Conselho do FGTS sobre MCMV",
-      "link": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
       "pubDate": null
     }
   ]
