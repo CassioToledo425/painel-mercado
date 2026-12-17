@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T18:22:19.468Z",
+  "updatedAt": "2026-12-17T18:37:16.360Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "IA, data centers e crédito: Morgan aponta os grandes debates dos mercados para 2027",
+      "link": "https://www.infomoney.com.br/mercados/ia-data-centers-e-credito-morgan-aponta-os-grandes-debates-dos-mercados-para-2027/",
+      "pubDate": null
+    },
+    {
       "title": "Câmara dos EUA derruba veto de Trump à divulgação de arquivos do caso Epstein",
       "link": "https://www.infomoney.com.br/mercados/camara-dos-eua-derruba-veto-de-trump-a-divulgacao-de-arquivos-do-caso-epstein/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
       "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe e retoma os 165 mil pontos",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
       "pubDate": null
     }
   ]
