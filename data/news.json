@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T19:22:21.168Z",
+  "updatedAt": "2026-12-17T19:37:22.614Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
+      "link": "https://www.infomoney.com.br/mercados/empresas-recompram-39-mais-acoes-quando-ibovespa-cai-veja-destaques/",
+      "pubDate": null
+    },
+    {
+      "title": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
+      "link": "https://www.infomoney.com.br/mercados/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-das-incertezas-sobre-fed/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "IA, data centers e crédito: Morgan aponta os grandes debates dos mercados para 2027",
       "link": "https://www.infomoney.com.br/mercados/ia-data-centers-e-credito-morgan-aponta-os-grandes-debates-dos-mercados-para-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos",
-      "link": "https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/",
-      "pubDate": null
-    },
-    {
-      "title": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
-      "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
       "pubDate": null
     }
   ]
