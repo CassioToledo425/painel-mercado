@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T20:22:20.331Z",
+  "updatedAt": "2026-12-17T20:37:32.824Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Transição energética: Brasil investirá até R$ 60 mi em pesquisa de minerais críticos",
+      "link": "https://www.infomoney.com.br/mercados/transicao-energetica-brasil-investira-ate-r-60-mi-em-pesquisa-de-minerais-criticos/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
+      "pubDate": null
+    },
+    {
       "title": "DIRR3, TEND3 e mais construtoras saltam com decisões do Conselho do FGTS sobre MCMV",
       "link": "https://www.infomoney.com.br/mercados/dirr3-tend3-e-mais-construtoras-saltam-com-decisoes-do-conselho-do-fgts-sobre-mcmv/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
       "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-17122026/",
-      "pubDate": null
-    },
-    {
-      "title": "STF tem maioria para aprovar súmula contra pautas-bomba do Congresso",
-      "link": "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
       "pubDate": null
     }
   ]
