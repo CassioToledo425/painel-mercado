@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T16:52:19.619Z",
+  "updatedAt": "2026-12-17T17:07:31.212Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos",
+      "link": "https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/",
+      "pubDate": null
+    },
+    {
       "title": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
       "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
       "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
-      "pubDate": null
-    },
-    {
-      "title": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
-      "link": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
       "pubDate": null
     }
   ]
