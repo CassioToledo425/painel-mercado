@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T19:52:21.854Z",
+  "updatedAt": "2026-12-17T20:07:22.581Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "STF tem maioria para aprovar súmula contra pautas-bomba do Congresso",
+      "link": "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
+      "pubDate": null
+    },
+    {
       "title": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
       "link": "https://www.infomoney.com.br/mercados/empresas-recompram-39-mais-acoes-quando-ibovespa-cai-veja-destaques/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-      "pubDate": null
-    },
-    {
-      "title": "IA, data centers e crédito: Morgan aponta os grandes debates dos mercados para 2027",
-      "link": "https://www.infomoney.com.br/mercados/ia-data-centers-e-credito-morgan-aponta-os-grandes-debates-dos-mercados-para-2027/",
       "pubDate": null
     }
   ]
