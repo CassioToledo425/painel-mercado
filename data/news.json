@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T12:52:15.394Z",
+  "updatedAt": "2026-12-17T13:07:17.865Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+      "pubDate": null
+    },
+    {
       "title": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
       "link": "https://www.infomoney.com.br/mercados/raizen-inicia-avaliacao-de-socios-na-distribuicao-de-combustiveis-e-lubrificantes/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
       "link": "https://www.infomoney.com.br/mercados/petroleo-reage-apos-renovar-minimas-petrobras-petr4-pode-acompanhar/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje recua ante o real acompanhando exterior",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
       "pubDate": null
     }
   ]
