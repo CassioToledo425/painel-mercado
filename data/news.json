@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T11:52:19.681Z",
+  "updatedAt": "2026-12-17T12:07:16.483Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+      "pubDate": null
+    },
+    {
       "title": "Raízen, Porto, Axia, IRB, Hapvida, IRB e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "SpaceX diz que Musk pode doar ações a crianças após dispensa do período de bloqueio",
       "link": "https://www.infomoney.com.br/mercados/spacex-diz-que-musk-pode-doar-acoes-a-criancas-apos-dispensa-do-periodo-de-bloqueio/",
-      "pubDate": null
-    },
-    {
-      "title": "Axia (AXIA3) eleva nível de segurança de barragem da usina de Colíder para normal",
-      "link": "https://www.infomoney.com.br/mercados/axia-axia3-eleva-nivel-de-seguranca-de-barragem-da-usina-de-colider-para-normal/",
       "pubDate": null
     }
   ]
