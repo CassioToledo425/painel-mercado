@@ -1,60 +1,60 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T17:07:26.024Z",
-  "lastAttemptAt": "2026-12-17T17:07:26.024Z",
+  "updatedAt": "2026-12-17T17:11:27.636Z",
+  "lastAttemptAt": "2026-12-17T17:11:27.636Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7172.72,
-      "changePercent": 2.848260989263105,
-      "marketTime": 1797527242,
+      "price": 7165.92,
+      "changePercent": 2.750757089107096,
+      "marketTime": 1797527484,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 24315.861,
-      "changePercent": 3.6990130455264176,
-      "marketTime": 1797527243,
+      "price": 24289.21,
+      "changePercent": 3.5853554457944368,
+      "marketTime": 1797527484,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 106.196,
-      "changePercent": -0.395805586298746,
-      "marketTime": 1797526642,
+      "price": 106.15,
+      "changePercent": -0.43895027106116163,
+      "marketTime": 1797526884,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^TNX",
       "name": "Treasury 10 anos",
-      "price": 4.979,
-      "changePercent": 1.7160367722165584,
-      "marketTime": 1797526335,
+      "price": 4.975,
+      "changePercent": 1.6343207354443323,
+      "marketTime": 1797526585,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 87.53,
-      "changePercent": 3.4633569739952805,
-      "marketTime": 1797526628,
+      "price": 87.48,
+      "changePercent": 3.404255319148948,
+      "marketTime": 1797526844,
       "stale": false,
       "unit": "usd"
     },
     {
       "symbol": "HG=F",
       "name": "Cobre (libra-peso)",
-      "price": 5.469,
-      "changePercent": 3.3251464197997382,
-      "marketTime": 1797526619,
+      "price": 5.478,
+      "changePercent": 3.49518231626676,
+      "marketTime": 1797526885,
       "stale": false,
       "unit": "usd"
     }
