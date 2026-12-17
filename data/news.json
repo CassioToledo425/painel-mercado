@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T15:37:23.984Z",
+  "updatedAt": "2026-12-17T15:52:17.460Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe e retoma os 165 mil pontos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
+      "pubDate": null
+    },
+    {
       "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
       "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
       "link": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
-      "pubDate": null
-    },
-    {
-      "title": "Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra",
-      "link": "https://www.infomoney.com.br/mercados/klabin-klbn11-itau-bba-ve-valuation-atrativo-e-eleva-recomendacao-para-compra/",
       "pubDate": null
     }
   ]
