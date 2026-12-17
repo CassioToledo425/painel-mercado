@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-17T17:22:18.974Z",
+  "updatedAt": "2026-12-17T17:37:22.586Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Câmara dos EUA derruba veto de Trump à divulgação de arquivos do caso Epstein",
+      "link": "https://www.infomoney.com.br/mercados/camara-dos-eua-derruba-veto-de-trump-a-divulgacao-de-arquivos-do-caso-epstein/",
+      "pubDate": null
+    },
+    {
       "title": "Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos",
       "link": "https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe e retoma os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
-      "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
       "pubDate": null
     }
   ]
