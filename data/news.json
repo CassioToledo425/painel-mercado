@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T15:07:42.855Z",
+  "updatedAt": "2026-12-18T15:22:20.671Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
+      "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
+      "pubDate": null
+    },
+    {
       "title": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
       "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "\"Triple Witching\" de US$ 7,6 tri: EUA terão maior vencimento de opções da história",
       "link": "https://www.infomoney.com.br/mercados/triple-witching-de-us-76-tri-eua-terao-maior-vencimento-de-opcoes-da-historia/",
-      "pubDate": null
-    },
-    {
-      "title": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
-      "link": "https://www.infomoney.com.br/mercados/o-que-esperar-do-dolar-em-2027/",
       "pubDate": null
     }
   ]
