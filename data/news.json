@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T18:37:26.873Z",
+  "updatedAt": "2026-12-18T18:52:24.469Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
+      "pubDate": null
+    },
+    {
       "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
       "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor?",
       "link": "https://www.infomoney.com.br/mercados/piso-nacional-de-r-65-mil-para-farmaceuticos-quais-os-impactos-para-o-setor/",
-      "pubDate": null
-    },
-    {
-      "title": "Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?",
-      "link": "https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/",
       "pubDate": null
     }
   ]
