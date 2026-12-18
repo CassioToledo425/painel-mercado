@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T16:44:53.900Z",
+  "updatedAt": "2026-12-18T16:52:23.932Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?",
+      "link": "https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila e ronda os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
       "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
-      "pubDate": null
-    },
-    {
-      "title": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
-      "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
       "pubDate": null
     }
   ]
