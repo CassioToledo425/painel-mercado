@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T20:22:36.573Z",
+  "updatedAt": "2026-12-18T20:37:22.119Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos ameaçados",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs fecham em baixa; Treasuries avançam",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-treasuries-avancam/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
-      "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
       "pubDate": null
     }
   ]
