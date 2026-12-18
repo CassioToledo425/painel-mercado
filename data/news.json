@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T14:22:28.723Z",
+  "updatedAt": "2026-12-18T14:37:20.488Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "\"Triple Witching\" de US$ 7,6 tri: EUA terão maior vencimento de opções da história",
+      "link": "https://www.infomoney.com.br/mercados/triple-witching-de-us-76-tri-eua-terao-maior-vencimento-de-opcoes-da-historia/",
+      "pubDate": null
+    },
+    {
       "title": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
       "link": "https://www.infomoney.com.br/mercados/o-que-esperar-do-dolar-em-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "JPMorgan eleva recomendação do Grupo Mateus e vê vendas voltando a crescer em 2027",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-recomendacao-do-grupo-mateus-e-ve-vendas-voltando-a-crescer-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil",
-      "link": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/",
       "pubDate": null
     }
   ]
