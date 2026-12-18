@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T16:07:23.437Z",
+  "updatedAt": "2026-12-18T16:22:33.022Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila e ronda os 165 mil pontos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
+      "pubDate": null
+    },
+    {
       "title": "Minha Casa, Minha Vida reduz juro e sobe teto de financiamento; veja ações que ganham",
       "link": "https://www.infomoney.com.br/mercados/minha-casa-minha-vida-reduz-juro-e-sobe-teto-de-financiamento-veja-acoes-que-ganham/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Startups: Empresas de IA brasileiras batem recorde de captação em 2026",
       "link": "https://www.infomoney.com.br/mercados/startups-empresas-de-ia-brasileiras-batem-recorde-de-captacao-em-2026/",
-      "pubDate": null
-    },
-    {
-      "title": "Cautela com fiscal no Brasil e também exterior: o que faz Ibovespa registrar queda",
-      "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
       "pubDate": null
     }
   ]
