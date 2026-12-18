@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T19:52:25.371Z",
+  "updatedAt": "2026-12-18T20:22:36.573Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs fecham em baixa; Treasuries avançam",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-treasuries-avancam/",
+      "pubDate": null
+    },
+    {
       "title": "O que esperar da Petrobras (PETR3; PETR4) em 2027?",
       "link": "https://www.infomoney.com.br/mercados/o-que-esperar-da-petrobras-petr3-petr4-em-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
       "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
-      "pubDate": null
-    },
-    {
-      "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai",
-      "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
       "pubDate": null
     }
   ]
