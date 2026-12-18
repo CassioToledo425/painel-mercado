@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T13:52:20.594Z",
+  "updatedAt": "2026-12-18T14:07:22.423Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
+      "link": "https://www.infomoney.com.br/mercados/o-que-esperar-do-dolar-em-2027/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil",
       "link": "https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/",
-      "pubDate": null
-    },
-    {
-      "title": "Raízen diz que concluirá recuperação extrajudicial nesta 6ª-feira",
-      "link": "https://www.infomoney.com.br/mercados/raizen-diz-que-concluira-recuperacao-extrajudicial-nesta-6a-feira/",
       "pubDate": null
     }
   ]
