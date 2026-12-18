@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T14:37:20.488Z",
+  "updatedAt": "2026-12-18T14:52:25.698Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Cautela com fiscal no Brasil e também no exterior: o que faz Ibovespa registrar queda",
+      "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
+      "pubDate": null
+    },
+    {
       "title": "\"Triple Witching\" de US$ 7,6 tri: EUA terão maior vencimento de opções da história",
       "link": "https://www.infomoney.com.br/mercados/triple-witching-de-us-76-tri-eua-terao-maior-vencimento-de-opcoes-da-historia/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-      "pubDate": null
-    },
-    {
-      "title": "JPMorgan eleva recomendação do Grupo Mateus e vê vendas voltando a crescer em 2027",
-      "link": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-recomendacao-do-grupo-mateus-e-ve-vendas-voltando-a-crescer-em-2027/",
       "pubDate": null
     }
   ]
