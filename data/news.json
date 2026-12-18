@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T15:52:25.216Z",
+  "updatedAt": "2026-12-18T16:07:23.437Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Minha Casa, Minha Vida reduz juro e sobe teto de financiamento; veja ações que ganham",
+      "link": "https://www.infomoney.com.br/mercados/minha-casa-minha-vida-reduz-juro-e-sobe-teto-de-financiamento-veja-acoes-que-ganham/",
+      "pubDate": null
+    },
+    {
       "title": "Raízen: novas ações caem até 27% na estreia, enquanto RAIZ55 sobe após recuperação",
       "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Cautela com fiscal no Brasil e também exterior: o que faz Ibovespa registrar queda",
       "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/",
-      "pubDate": null
-    },
-    {
-      "title": "\"Triple Witching\" de US$ 7,6 tri: EUA terão maior vencimento de opções da história",
-      "link": "https://www.infomoney.com.br/mercados/triple-witching-de-us-76-tri-eua-terao-maior-vencimento-de-opcoes-da-historia/",
       "pubDate": null
     }
   ]
