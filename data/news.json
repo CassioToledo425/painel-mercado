@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T20:37:22.119Z",
+  "updatedAt": "2026-12-18T20:52:40.370Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos ameaçados",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-18122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "O que esperar da Petrobras (PETR3; PETR4) em 2027?",
       "link": "https://www.infomoney.com.br/mercados/o-que-esperar-da-petrobras-petr3-petr4-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
       "pubDate": null
     }
   ]
