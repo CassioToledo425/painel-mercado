@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T11:07:24.636Z",
+  "updatedAt": "2026-12-18T11:22:24.983Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Kepler Weber informa que oferta de ações do Brazil Galáxia não atingiu mínimo exigido",
+      "link": "https://www.infomoney.com.br/mercados/kepler-weber-informa-que-oferta-de-acoes-do-brazil-galaxia-nao-atingiu-minimo-exigido/",
+      "pubDate": null
+    },
+    {
+      "title": "CPFL aprova assinatura de termo para compensação por cortes de geração",
+      "link": "https://www.infomoney.com.br/mercados/cpfl-aprova-assinatura-de-termo-para-compensacao-por-cortes-de-geracao/",
+      "pubDate": null
+    },
+    {
       "title": "Tenda (TEND3) capta R$ 200 milhões via notas comerciais",
       "link": "https://www.infomoney.com.br/mercados/tenda-tend3-capta-r-200-milhoes-via-notas-comerciais/",
       "pubDate": null
@@ -31,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Direcional, Renner, Sanepar, C&A e mais empresas anunciam proventos; veja valores",
-      "link": "https://www.infomoney.com.br/mercados/direcional-renner-sanepar-ca-e-mais-empresas-anunciam-proventos-veja-valores/",
       "pubDate": null
     }
   ]
