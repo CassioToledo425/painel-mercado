@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T18:22:33.422Z",
+  "updatedAt": "2026-12-18T18:37:26.873Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
+      "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
+      "pubDate": null
+    },
+    {
       "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai",
       "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?",
       "link": "https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?",
-      "link": "https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/",
       "pubDate": null
     }
   ]
