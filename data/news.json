@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-18T17:52:36.728Z",
+  "updatedAt": "2026-12-18T18:03:45.679Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai",
+      "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
+      "pubDate": null
+    },
+    {
       "title": "Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor?",
       "link": "https://www.infomoney.com.br/mercados/piso-nacional-de-r-65-mil-para-farmaceuticos-quais-os-impactos-para-o-setor/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?",
       "link": "https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila e ronda os 165 mil pontos",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
       "pubDate": null
     }
   ]
