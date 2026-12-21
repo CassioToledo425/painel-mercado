@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T12:37:18.440Z",
+  "updatedAt": "2026-12-21T12:52:42.913Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Problemas da Nvidia levam acionistas a pressionar por mudanças na diretoria",
+      "link": "https://www.infomoney.com.br/mercados/problemas-da-nvidia-levam-acionistas-a-pressionar-por-mudancas-na-diretoria/",
+      "pubDate": null
+    },
+    {
       "title": "Minério de ferro atinge mínima em mais de quatro anos com aumento de estoques",
       "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-atinge-minima-em-mais-de-quatro-anos-com-aumento-de-estoques/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Dólar hoje sobe em semana de feriado e expectativa por dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-com-inflacao-dos-eua-e-reforma-tributaria-no-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
       "pubDate": null
     }
   ]
