@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T14:37:17.972Z",
+  "updatedAt": "2026-12-21T14:52:22.235Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "IA: dívida de US$ 1 tri mexe com mercado e fará com que juros subam ainda mais",
+      "link": "https://www.infomoney.com.br/mercados/ia-divida-de-us-1-tri-mexe-com-mercado-e-fara-com-que-juros-subam-ainda-mais/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e tenta manter os 166 mil pontos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "pubDate": null
+    },
+    {
       "title": "SmartFit (SMFT3) salta após BBA elevar preço-alvo e destacar valor da operação andina",
       "link": "https://www.infomoney.com.br/mercados/smartfit-smft3-salta-apos-bba-elevar-preco-alvo-e-destacar-valor-da-operacao-andina/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa: o que explica início positivo da semana mais curta na bolsa brasileira?",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe 1% e retoma os 167 mil pontos",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai forte",
-      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/",
       "pubDate": null
     }
   ]
