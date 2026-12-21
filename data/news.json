@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T18:37:20.064Z",
+  "updatedAt": "2026-12-21T18:52:21.941Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027",
+      "link": "https://www.infomoney.com.br/mercados/novo-chairman-do-bradesco-assume-cargo-e-ve-cenario-dificil-para-bancos-em-2027/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
       "link": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/",
-      "pubDate": null
-    },
-    {
-      "title": "UBS BB mantém compra para Bradsaúde e vê JCP de R$ 870 milhões em 2027",
-      "link": "https://www.infomoney.com.br/mercados/ubs-bb-mantem-compra-para-bradsaude-e-ve-jcp-de-r-870-milhoes-em-2027/",
       "pubDate": null
     }
   ]
