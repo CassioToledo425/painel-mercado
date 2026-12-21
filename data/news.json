@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T18:22:20.467Z",
+  "updatedAt": "2026-12-21T18:37:20.064Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
+      "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "UBS BB mantém compra para Bradsaúde e vê JCP de R$ 870 milhões em 2027",
       "link": "https://www.infomoney.com.br/mercados/ubs-bb-mantem-compra-para-bradsaude-e-ve-jcp-de-r-870-milhoes-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "PRIO (PRIO3): XP mantém compra e vê dividendos de US$ 2,3 bilhões em 2027",
-      "link": "https://www.infomoney.com.br/mercados/prio-prio3-xp-mantem-compra-e-ve-dividendos-de-us-23-bilhoes-em-2027/",
       "pubDate": null
     }
   ]
