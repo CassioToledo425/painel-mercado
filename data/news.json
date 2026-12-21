@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T12:07:23.775Z",
+  "updatedAt": "2026-12-21T12:22:22.189Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje sobe em semana de feriado e expectativa por dados de inflação",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-com-inflacao-dos-eua-e-reforma-tributaria-no-radar/",
       "pubDate": null
@@ -34,13 +39,8 @@
       "pubDate": null
     },
     {
-      "title": "Casas Bahia, Magalu, Tenda, Tecnisa, BB Seguridade, e mais ações para acompanhar hoje",
+      "title": "Casas Bahia, Magalu, Tenda, Tecnisa, BB Seguridade e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/casas-bahia-magalu-tenda-tecnisa-bb-seguridade-e-mais-acoes-para-acompanhar-hoje/",
-      "pubDate": null
-    },
-    {
-      "title": "Movida (MOVI3) anuncia proventos de R$ 300 milhões; veja quem tem direito",
-      "link": "https://www.infomoney.com.br/mercados/movida-movi3-anuncia-proventos-de-r-300-milhoes-veja-quem-tem-direito/",
       "pubDate": null
     }
   ]
