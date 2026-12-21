@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T11:07:27.185Z",
+  "updatedAt": "2026-12-21T11:22:19.745Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,18 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Tecnisa (TCSA3) elege Renato Nigri como CEO",
-      "link": "https://www.infomoney.com.br/mercados/tecnisa-elege-renato-nigri-como-ceo/",
-      "pubDate": null
-    },
-    {
-      "title": "BRB conclui acordo com adesão dos cinco Tribunais de Justiça do País",
-      "link": "https://www.infomoney.com.br/mercados/brb-conclui-acordo-com-adesao-dos-cinco-tribunais-de-justica-do-pais/",
-      "pubDate": null
-    },
-    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Tenda aprova venda de carteira de recebíveis imobiliários de até R$ 350 milhões",
+      "link": "https://www.infomoney.com.br/mercados/tenda-aprova-venda-de-carteira-de-recebiveis-imobiliarios-de-ate-r-350-milhoes/",
+      "pubDate": null
+    },
+    {
+      "title": "BB Seguridade (BBSE3) vai destinar 100% do lucro para pagamento de dividendos",
+      "link": "https://www.infomoney.com.br/mercados/bb-seguridade-bbse3-vai-destinar-100-do-lucro-para-pagamento-de-dividendos/",
+      "pubDate": null
+    },
+    {
+      "title": "Tecnisa (TCSA3) elege Renato Nigri como CEO",
+      "link": "https://www.infomoney.com.br/mercados/tecnisa-elege-renato-nigri-como-ceo/",
       "pubDate": null
     }
   ]
