@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T11:22:19.745Z",
+  "updatedAt": "2026-12-21T11:37:19.961Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
+      "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BB Seguridade (BBSE3) vai destinar 100% do lucro para pagamento de dividendos",
       "link": "https://www.infomoney.com.br/mercados/bb-seguridade-bbse3-vai-destinar-100-do-lucro-para-pagamento-de-dividendos/",
-      "pubDate": null
-    },
-    {
-      "title": "Tecnisa (TCSA3) elege Renato Nigri como CEO",
-      "link": "https://www.infomoney.com.br/mercados/tecnisa-elege-renato-nigri-como-ceo/",
       "pubDate": null
     }
   ]
