@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T12:52:42.913Z",
+  "updatedAt": "2026-12-21T13:07:18.395Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Corte de preços volta a se intensificar e é notícia negativa para Localiza e Movida",
+      "link": "https://www.infomoney.com.br/mercados/rent3-movi3-corte-de-precos-volta-a-se-intensificar-e-e-noticia-negativa-para-localiza-e-movida/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Minério de ferro atinge mínima em mais de quatro anos com aumento de estoques",
       "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-atinge-minima-em-mais-de-quatro-anos-com-aumento-de-estoques/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje sobe em semana de feriado e expectativa por dados de inflação",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
       "pubDate": null
     }
   ]
