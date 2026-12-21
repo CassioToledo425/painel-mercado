@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T21:22:24.026Z",
+  "updatedAt": "2026-12-21T21:37:21.681Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35%",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa engata 4ª alta seguida, em linha com exterior; dólar vira no final e recua",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "pubDate": null
+    },
+    {
       "title": "CVM absolve cinco ex-diretores da Oi em processo sobre irregularidades contábeis",
       "link": "https://www.infomoney.com.br/mercados/cvm-absolve-cinco-ex-diretores-da-oi-em-processo-sobre-irregularidades-contabeis/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Criptomoedas: bitcoin recua com perspectiva de juros altos e temores sobre segurança",
       "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-recua-com-perspectiva-de-juros-altos-e-temores-sobre-seguranca/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo fecha em alta, com ataques no Oriente Médio",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-21122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
       "pubDate": null
     }
   ]
