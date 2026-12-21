@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T13:52:21.377Z",
+  "updatedAt": "2026-12-21T14:07:22.830Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa: o que explica início positivo da semana mais curta na bolsa brasileira?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe 1% e retoma os 167 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Corte de preços volta a se intensificar e é notícia negativa para Localiza e Movida",
       "link": "https://www.infomoney.com.br/mercados/rent3-movi3-corte-de-precos-volta-a-se-intensificar-e-e-noticia-negativa-para-localiza-e-movida/",
-      "pubDate": null
-    },
-    {
-      "title": "Problemas da Nvidia levam acionistas a pressionar por mudanças na diretoria",
-      "link": "https://www.infomoney.com.br/mercados/problemas-da-nvidia-levam-acionistas-a-pressionar-por-mudancas-na-diretoria/",
       "pubDate": null
     }
   ]
