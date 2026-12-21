@@ -1,16 +1,16 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T17:22:35.034Z",
+  "updatedAt": "2026-12-21T17:37:16.294Z",
   "source": "Yahoo Finance FX via GitHub Actions",
   "schedule": "a cada execução do workflow (dias úteis, 08h–18h) · America/Sao_Paulo",
   "USDBRL": {
-    "bid": 5.6803,
-    "pctChange": 0.036983551125348645,
-    "timestamp": 1797873753
+    "bid": 5.6766,
+    "pctChange": -0.028177943714569963,
+    "timestamp": 1797874634
   },
   "EURBRL": {
-    "bid": 6.0749,
-    "pctChange": 0.6461339651087756,
-    "timestamp": 1797873492
+    "bid": 6.0692,
+    "pctChange": 0.5516990009774939,
+    "timestamp": 1797874387
   }
 }
