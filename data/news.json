@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T19:52:20.660Z",
+  "updatedAt": "2026-12-21T20:07:40.695Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas longas dos DIs caem de olho em pesquisa Focus",
+      "link": "https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/",
+      "pubDate": null
+    },
+    {
       "title": "Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027",
       "link": "https://www.infomoney.com.br/mercados/novo-chairman-do-bradesco-assume-cargo-e-ve-cenario-dificil-para-bancos-em-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
-      "pubDate": null
-    },
-    {
-      "title": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
-      "link": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/",
       "pubDate": null
     }
   ]
