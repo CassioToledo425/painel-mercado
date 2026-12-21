@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T18:07:45.608Z",
+  "updatedAt": "2026-12-21T18:22:20.467Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "pubDate": null
+    },
+    {
       "title": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
       "link": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "PRIO (PRIO3): XP mantém compra e vê dividendos de US$ 2,3 bilhões em 2027",
       "link": "https://www.infomoney.com.br/mercados/prio-prio3-xp-mantem-compra-e-ve-dividendos-de-us-23-bilhoes-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "PRIO, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo em leilão",
-      "link": "https://www.infomoney.com.br/mercados/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-em-leilao/",
       "pubDate": null
     }
   ]
