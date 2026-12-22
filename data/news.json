@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T21:07:18.772Z",
+  "updatedAt": "2026-12-22T21:22:42.881Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs recuam de olho em dados de inflação",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
       "pubDate": null
     }
   ]
