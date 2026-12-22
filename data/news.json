@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T20:52:19.553Z",
+  "updatedAt": "2026-12-22T21:07:18.772Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Taxas dos DIs recuam de olho em dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
-      "pubDate": null
-    },
-    {
-      "title": "Ações europeias ampliam sequência de alta para quatro pregões com setor automotivo",
-      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-ampliam-sequencia-de-alta-para-quatro-pregoes-com-setor-automotivo/",
       "pubDate": null
     }
   ]
