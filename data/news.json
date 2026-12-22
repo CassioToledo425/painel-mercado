@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T11:22:19.371Z",
+  "updatedAt": "2026-12-22T11:37:29.162Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/",
+      "pubDate": null
+    },
+    {
       "title": "Casas Bahia apresenta plano de recuperação judicial para reestruturar dívidas",
       "link": "https://www.infomoney.com.br/mercados/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-reestruturar-dividas/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Bolsas da Ásia caem com aval do Congresso dos EUA a maior controle a chips inovadores",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-caem-com-aval-do-congresso-dos-eua-a-maior-controle-a-chips-inovadores/",
-      "pubDate": null
-    },
-    {
-      "title": "Multiplan (MULT3), Localiza (RENT3) e Vamos (VAMO3) anunciam proventos",
-      "link": "https://www.infomoney.com.br/mercados/multiplan-mult3-localiza-rent3-e-vamos-vamo3-anunciam-proventos/",
-      "pubDate": null
-    },
-    {
-      "title": "Consórcio, financiamento ou à vista: como o assessor deve orientar o cliente",
-      "link": "https://www.infomoney.com.br/mercados/consorcio-financiamento-ou-quitacao-a-vista-como-o-assessor-deve-orientar-o-cliente/",
       "pubDate": null
     }
   ]
