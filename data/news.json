@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T15:52:18.149Z",
+  "updatedAt": "2026-12-22T16:07:20.287Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Minério está perto de \"ruptura\" a US$ 85? Mercado vê impactos para VALE3 e CMIN3",
+      "link": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
       "pubDate": null
@@ -31,11 +41,6 @@
     {
       "title": "Ibovespa recua em dia de ajustes e pressão de Vale",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/",
       "pubDate": null
     }
   ]
