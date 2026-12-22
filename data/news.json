@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T16:07:20.287Z",
+  "updatedAt": "2026-12-22T16:22:20.671Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
+      "pubDate": null
+    },
+    {
       "title": "Minério está perto de \"ruptura\" a US$ 85? Mercado vê impactos para VALE3 e CMIN3",
       "link": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa recua em dia de ajustes e pressão de Vale",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
       "pubDate": null
     }
   ]
