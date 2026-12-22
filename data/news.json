@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T20:07:22.066Z",
+  "updatedAt": "2026-12-22T20:22:21.919Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs recuam de olho em dados de inflação",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai 1%, em linha com exterior; PETR4 sobe",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Morgan Stanley lista 10 surpresas que podem movimentar os mercados globais em 2027",
-      "link": "https://www.infomoney.com.br/mercados/morgan-stanley-lista-10-surpresas-que-podem-movimentar-os-mercados-globais-em-2027/",
       "pubDate": null
     }
   ]
