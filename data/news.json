@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T21:37:18.691Z",
+  "updatedAt": "2026-12-22T21:52:22.273Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petrobras (PETR4) estende período para apuração de política de preços de combustíveis",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/",
+      "pubDate": null
+    },
+    {
       "title": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
       "link": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
       "pubDate": null
     }
   ]
