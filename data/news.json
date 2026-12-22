@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T16:22:20.671Z",
+  "updatedAt": "2026-12-22T16:37:20.416Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Wall Street recua com restrições a exportações de chips abalando setor de IA",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-recua-com-restricoes-a-exportacoes-de-chips-abalando-setor-de-ia/",
+      "pubDate": null
+    },
+    {
+      "title": "Copel (CPLE3): BBI vê ação como opção defensiva para 2027 e eleva preço-alvo a R$ 20",
+      "link": "https://www.infomoney.com.br/mercados/copel-cple3-bbi-ve-acao-como-opcao-defensiva-para-2027-e-eleva-preco-alvo-a-r-20/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Minério está perto de \"ruptura\" a US$ 85? Mercado vê impactos para VALE3 e CMIN3",
       "link": "https://www.infomoney.com.br/mercados/minerio-esta-no-ponto-de-ruptura-a-us-85-mercado-ve-impactos-para-vale3-e-cmin3/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
       "pubDate": null
     }
   ]
