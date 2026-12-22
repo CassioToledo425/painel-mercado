@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T19:22:18.871Z",
+  "updatedAt": "2026-12-22T19:37:24.091Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ações europeias ampliam sequência de alta para quatro pregões com setor automotivo",
+      "link": "https://www.infomoney.com.br/mercados/acoes-europeias-ampliam-sequencia-de-alta-para-quatro-pregoes-com-setor-automotivo/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai 1%, em linha com exterior; PETR4 sobe",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Depois do tombo nas eleições, ainda há oportunidades no varejo?",
       "link": "https://www.infomoney.com.br/mercados/depois-do-tombo-nas-eleicoes-ainda-ha-oportunidades-no-varejo/",
-      "pubDate": null
-    },
-    {
-      "title": "As varejistas mais baratas da Bolsa para 2027, segundo analistas",
-      "link": "https://www.infomoney.com.br/mercados/as-varejistas-mais-baratas-da-bolsa-para-2027-segundo-analistas/",
       "pubDate": null
     }
   ]
