@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-22T14:07:30.677Z",
+  "updatedAt": "2026-12-22T14:22:35.869Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa recua em dia de ajustes e pressão de Vale",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
+      "pubDate": null
+    },
+    {
       "title": "Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4",
       "link": "https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa entra em território de sobrevenda: histórico aponta alta de até 13%, diz BBA",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-entra-em-territorio-de-sobrevenda-historico-aponta-alta-de-ate-13-diz-bba/",
       "pubDate": null
     }
   ]
