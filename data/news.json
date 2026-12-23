@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T18:22:23.538Z",
+  "updatedAt": "2026-12-23T18:37:24.128Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+      "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-pela-5a-sessao-consecutiva-com-alivio-do-petroleo/",
+      "pubDate": null
+    },
+    {
       "title": "Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?",
       "link": "https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
       "link": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
       "pubDate": null
     }
   ]
