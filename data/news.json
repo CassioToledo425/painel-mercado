@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T20:07:22.740Z",
+  "updatedAt": "2026-12-23T20:22:23.732Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
+      "pubDate": null
+    },
+    {
       "title": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
       "link": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar",
       "link": "https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Reviravolta na Anvisa pode reduzir ganhos de RD Saúde e Pague Menos, diz Morgan",
-      "link": "https://www.infomoney.com.br/mercados/reviravolta-na-anvisa-pode-reduzir-ganhos-de-rd-saude-e-pague-menos-diz-morgan/",
       "pubDate": null
     }
   ]
