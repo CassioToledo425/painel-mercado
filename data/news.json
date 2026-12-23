@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T13:37:33.901Z",
+  "updatedAt": "2026-12-23T13:52:18.104Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com dados de inflação em foco",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar hoje tem leve alta com dados de inflação no Brasil e EUA no foco",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
+      "pubDate": null
+    },
+    {
       "title": "Eneva (ENEV3) dá 1º passo na Venezuela e bancos veem nova avenida de crescimento",
       "link": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
       "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-      "pubDate": null
-    },
-    {
-      "title": "Santander lança oferta de troca de ações do Santander Brasil, com leilão em janeiro",
-      "link": "https://www.infomoney.com.br/mercados/santander-lanca-oferta-de-troca-de-acoes-do-santander-brasil-com-leilao-em-janeiro/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras assina contrato com a Yinson para construção da P-88",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-assina-contrato-com-a-yinson-para-construcao-da-p-88/",
       "pubDate": null
     }
   ]
