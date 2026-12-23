@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T15:52:19.286Z",
+  "updatedAt": "2026-12-23T16:07:21.073Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
+      "link": "https://www.infomoney.com.br/mercados/cvm-eleva-limite-de-rlp-de-15-para-20-em-minicontratos-do-ibovespa/",
+      "pubDate": null
+    },
+    {
       "title": "S&P rebaixa rating da Nvidia por falhas de governança e vê risco de novo corte",
       "link": "https://www.infomoney.com.br/mercados/sp-rebaixa-rating-da-nvidia-por-falhas-de-governanca-e-ve-risco-de-novo-corte/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Copasa: revisão divide avaliações, com riscos e surpresas positivas; ações caem",
       "link": "https://www.infomoney.com.br/mercados/copasa-revisao-divide-avaliacoes-com-riscos-e-surpresas-positivas-acoes-caem/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
       "pubDate": null
     }
   ]
