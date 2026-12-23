@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T12:07:24.858Z",
+  "updatedAt": "2026-12-23T12:22:25.308Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro avança com dados de inflação no Brasil e nos EUA no radar",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-avanca-com-dados-de-inflacao-no-brasil-e-nos-eua-no-radar/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
       "pubDate": null
@@ -34,13 +39,8 @@
       "pubDate": null
     },
     {
-      "title": "CSN (CSNA3) tem notas crédito rebaixadas por S&P e Fitch",
+      "title": "CSN (CSNA3) tem notas de crédito rebaixadas por S&P e Fitch",
       "link": "https://www.infomoney.com.br/mercados/csn-csna3-tem-notas-credito-rebaixadas-por-sp-e-fitch/",
-      "pubDate": null
-    },
-    {
-      "title": "Maior baixa do Ibovespa em 2026, ação da CSN (CSNA3) volta a patamares de 2016",
-      "link": "https://www.infomoney.com.br/mercados/maior-baixa-do-ibovespa-em-2026-acao-da-csn-csna3-volta-a-patamares-de-2016/",
       "pubDate": null
     }
   ]
