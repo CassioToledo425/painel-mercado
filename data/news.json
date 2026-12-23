@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T16:52:23.010Z",
+  "updatedAt": "2026-12-23T17:07:16.592Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
+      "link": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
+      "pubDate": null
+    },
+    {
+      "title": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi",
       "link": "https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-      "link": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
       "pubDate": null
     }
   ]
