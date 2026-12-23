@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T21:07:35.481Z",
+  "updatedAt": "2026-12-23T21:22:18.659Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
+      "pubDate": null
+    },
+    {
       "title": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
       "link": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco",
       "link": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
       "pubDate": null
     }
   ]
