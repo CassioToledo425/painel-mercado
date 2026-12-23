@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T20:22:23.732Z",
+  "updatedAt": "2026-12-23T20:33:42.184Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
+      "pubDate": null
+    },
+    {
+      "title": "Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco",
+      "link": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/",
+      "pubDate": null
+    },
+    {
       "title": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
       "pubDate": null
@@ -31,11 +41,6 @@
     {
       "title": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
       "link": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
-      "pubDate": null
-    },
-    {
-      "title": "Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar",
-      "link": "https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/",
       "pubDate": null
     }
   ]
