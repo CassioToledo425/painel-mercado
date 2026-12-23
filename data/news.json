@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T20:52:18.919Z",
+  "updatedAt": "2026-12-23T21:07:35.481Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Família Arnault oferecerá 426 euros por ação para comprar fatia restante na Dior",
+      "link": "https://www.infomoney.com.br/mercados/familia-arnault-oferecera-426-euros-por-acao-para-comprar-fatia-restante-na-dior/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
       "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
-      "link": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
       "pubDate": null
     }
   ]
