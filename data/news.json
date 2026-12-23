@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T11:22:34.571Z",
+  "updatedAt": "2026-12-23T11:37:18.292Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Axia Energia (AXIA3) aprova resgate de R$ 2,2 bilhões em ações preferenciais",
+      "link": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-22-bilhoes-em-acoes-preferenciais/",
+      "pubDate": null
+    },
+    {
       "title": "Sabesp (SBSP3) supera metas de expansão de água e esgoto previstas para 2026",
       "link": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-supera-metas-de-expansao-de-agua-e-esgoto-previstas-para-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras (PETR4) elege William Nozaki como Diretor de Transição Energética",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-elege-william-nozaki-como-diretor-de-transicao-energetica/",
       "pubDate": null
     }
   ]
