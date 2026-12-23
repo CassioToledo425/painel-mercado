@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T14:22:22.866Z",
+  "updatedAt": "2026-12-23T14:37:25.850Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Petrobras muda prazo da política de preços: por que bancos aprovam decisão?",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-muda-prazo-da-politica-de-precos-por-que-bancos-aprovam-decisao/",
+      "pubDate": null
+    },
+    {
+      "title": "Paraguai planeja emissão global de US$ 2 bi em títulos e testa mercado após crise",
+      "link": "https://www.infomoney.com.br/mercados/paraguai-planeja-emissao-global-de-us-2-bi-em-titulos-e-testa-mercado-apos-crise/",
+      "pubDate": null
+    },
+    {
       "title": "Brasil pode ganhar novas bolsas em 2027 e desafiar quase 30 anos de domínio da B3",
       "link": "https://www.infomoney.com.br/mercados/brasil-pode-ganhar-novas-bolsas-em-2027-e-desafiar-quase-30-anos-de-dominio-da-b3/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa cai com dados de inflação em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje tem leve alta com dados de inflação no Brasil e EUA no foco",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Eneva (ENEV3) dá 1º passo na Venezuela e bancos veem nova avenida de crescimento",
-      "link": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
       "pubDate": null
     }
   ]
