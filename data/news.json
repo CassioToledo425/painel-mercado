@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T12:52:31.221Z",
+  "updatedAt": "2026-12-23T13:07:20.930Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
+      "pubDate": null
+    },
+    {
       "title": "Arsae-MG fixa reajuste tarifário médio da Copasa em 7,74% para 2027",
       "link": "https://www.infomoney.com.br/mercados/arsae-mg-fixa-reajuste-tarifario-medio-da-copasa-em-774-para-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Venezuela assina licença com Shell para exploração de gás na Plataforma Deltana Este",
       "link": "https://www.infomoney.com.br/mercados/venezuela-assina-licenca-com-shell-para-exploracao-de-gas-na-plataforma-deltana-este/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje avança frente ao real com inflação no radar dos investidores",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026/",
       "pubDate": null
     }
   ]
