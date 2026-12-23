@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T15:07:44.581Z",
+  "updatedAt": "2026-12-23T15:22:17.677Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "S&P rebaixa rating da Nvidia por falhas de governança e vê risco de novo corte",
+      "link": "https://www.infomoney.com.br/mercados/sp-rebaixa-rating-da-nvidia-por-falhas-de-governanca-e-ve-risco-de-novo-corte/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila com dados de inflação em foco",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras muda prazo da política de preços: por que bancos aprovam decisão?",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-muda-prazo-da-politica-de-precos-por-que-bancos-aprovam-decisao/",
       "pubDate": null
     }
   ]
