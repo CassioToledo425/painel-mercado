@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T21:37:40.942Z",
+  "updatedAt": "2026-12-23T21:52:20.757Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
+      "pubDate": null
+    },
+    {
+      "title": "PRIO (PRIO3) aprova recompra de até 74,3 milhões de ações e dividendos de R$ 1,15 bi",
+      "link": "https://www.infomoney.com.br/mercados/prio-prio3-aprova-recompra-de-ate-743-milhoes-de-acoes-e-dividendos-de-r-115-bi/",
+      "pubDate": null
+    },
+    {
       "title": "Copasa: revisão divide avaliações, com riscos e surpresas positivas; ação cai 4,39%",
       "link": "https://www.infomoney.com.br/mercados/copasa-revisao-divide-avaliacoes-com-riscos-e-surpresas-positivas-acoes-caem/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa sobe com equipe de Trabuco e chega ao Natal perto dos 167 mil pontos",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-      "pubDate": null
-    },
-    {
-      "title": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
       "pubDate": null
     }
   ]
