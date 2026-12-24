@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-24T17:37:16.766Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-24T17:41:23.672Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: This operation was aborted"
   ]
 }
