@@ -1,59 +1,59 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T19:07:16.845Z",
-  "b3AttemptAt": "2026-12-23T19:07:15.352Z",
-  "b3Slot": "2026-12-23 16h",
+  "updatedAt": "2026-12-24T11:07:25.007Z",
+  "b3AttemptAt": "2026-12-24T11:07:22.356Z",
+  "b3Slot": "2026-12-24 08h",
   "source": "BRAPI",
   "schedule": "uma vez por janela: 08h / 12h / 16h (dias úteis) · America/Sao_Paulo",
   "stocks": [
     {
       "symbol": "VALE3",
       "name": "VALE3",
-      "price": 55.09,
-      "changePercent": 0.27,
-      "marketTime": "2026-12-23T19:06:30.000Z"
+      "price": 55.1,
+      "changePercent": 0.29,
+      "marketTime": "2026-12-23T21:00:00.000Z"
     },
     {
       "symbol": "GGBR4",
       "name": "GGBR4",
-      "price": 24.69,
-      "changePercent": 0.57,
-      "marketTime": "2026-12-23T19:06:30.000Z"
+      "price": 24.74,
+      "changePercent": 0.77,
+      "marketTime": "2026-12-23T21:00:00.000Z"
     },
     {
       "symbol": "PETR4",
       "name": "PETR4",
-      "price": 40.88,
-      "changePercent": 0.2,
-      "marketTime": "2026-12-23T19:05:30.000Z"
+      "price": 41.04,
+      "changePercent": 0.59,
+      "marketTime": "2026-12-23T21:00:00.000Z"
     },
     {
       "symbol": "ARML3",
       "name": "ARML3",
       "price": 4.11,
       "changePercent": 0,
-      "marketTime": "2026-12-23T19:06:30.000Z"
+      "marketTime": "2026-12-23T21:00:00.000Z"
     },
     {
       "symbol": "CYRE3",
       "name": "CYRE3",
-      "price": 20.29,
-      "changePercent": 1.4,
-      "marketTime": "2026-12-23T19:05:30.000Z"
+      "price": 20.33,
+      "changePercent": 1.6,
+      "marketTime": "2026-12-23T21:00:00.000Z"
     },
     {
       "symbol": "MRVE3",
       "name": "MRVE3",
       "price": 4.73,
       "changePercent": 1.5,
-      "marketTime": "2026-12-23T19:06:30.000Z"
+      "marketTime": "2026-12-23T21:00:00.000Z"
     }
   ],
   "ibovespa": {
     "symbol": "^BVSP",
     "name": "IBOVESPA",
-    "price": 166669.05,
-    "changePercent": 0.44,
-    "marketTime": "2026-12-23T18:50:31.000Z"
+    "price": 166987.44,
+    "changePercent": 0.63,
+    "marketTime": "2026-12-23T21:17:00.000Z"
   }
 }
