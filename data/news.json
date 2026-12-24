@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T14:52:21.160Z",
+  "updatedAt": "2026-12-24T15:07:17.855Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Deputado do PT propôe acabar com as notas de R$ 50, R$ 100 e R$ 200; entenda",
+      "link": "https://www.infomoney.com.br/mercados/deputado-do-pt-propoe-acabar-com-as-notas-de-r-50-r-100-e-r-200-entenda/",
+      "pubDate": null
+    },
+    {
       "title": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
       "link": "https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Europa: bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal",
       "link": "https://www.infomoney.com.br/mercados/europa-bolsas-fecham-em-alta-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-plataforma-p-79-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses/",
       "pubDate": null
     }
   ]
