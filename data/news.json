@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T19:07:18.935Z",
+  "updatedAt": "2026-12-24T19:22:25.973Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,23 +24,23 @@
       "pubDate": null
     },
     {
-      "title": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
+      "title": "Ouro sobe e estende ganhos em sessão com liquidez limitada pelo feriado de Natal",
+      "link": "https://www.infomoney.com.br/mercados/ouro-sobe-e-estende-ganhos-em-sessao-com-liquidez-limitada-pelo-feriado-de-natal/",
+      "pubDate": null
+    },
+    {
+      "title": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-24122026/",
+      "pubDate": null
+    },
+    {
+      "title": "2026 de choques no mercado deixa Wall Street dividido sobre o que esperar para 2027",
+      "link": "https://www.infomoney.com.br/mercados/2026-de-choques-no-mercado-deixa-wall-street-dividido-sobre-o-que-esperar-para-2027/",
+      "pubDate": null
+    },
+    {
+      "title": "Bitcoin se aproxima de US$ 50 mil com menor preocupação sobre \"problema quântico\"",
       "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
-      "pubDate": null
-    },
-    {
-      "title": "Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques",
-      "link": "https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
-      "link": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
       "pubDate": null
     }
   ]
