@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T18:52:22.067Z",
+  "updatedAt": "2026-12-24T19:07:18.935Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
+      "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
       "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
       "link": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
-      "pubDate": null
-    },
-    {
-      "title": "VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?",
-      "link": "https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/",
       "pubDate": null
     }
   ]
