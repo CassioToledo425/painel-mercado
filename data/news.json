@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-24T18:07:17.313Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-24T18:22:37.829Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: This operation was aborted"
   ]
 }
