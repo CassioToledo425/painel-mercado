@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T19:52:18.372Z",
-  "lastAttemptAt": "2026-12-24T19:52:18.372Z",
+  "updatedAt": "2026-12-24T20:07:18.690Z",
+  "lastAttemptAt": "2026-12-24T20:07:18.690Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -27,7 +27,7 @@
       "name": "Índice Dólar (DXY)",
       "price": 106.064,
       "changePercent": -0.2829878249424171,
-      "marketTime": 1798141336,
+      "marketTime": 1798142225,
       "stale": false,
       "unit": "pts"
     },
@@ -36,7 +36,7 @@
       "name": "Treasury 10 anos",
       "price": 5.028,
       "changePercent": 0,
-      "marketTime": 1798141034,
+      "marketTime": 1798141934,
       "stale": false,
       "unit": "pct"
     },
