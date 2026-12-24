@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T13:37:20.619Z",
+  "updatedAt": "2026-12-24T13:52:18.749Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Europa: bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal",
+      "link": "https://www.infomoney.com.br/mercados/europa-bolsas-fecham-em-alta-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
+      "pubDate": null
+    },
+    {
       "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
       "link": "https://www.infomoney.com.br/mercados/petrobras-plataforma-p-79-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
       "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
-      "pubDate": null
-    },
-    {
-      "title": "S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA",
-      "link": "https://www.infomoney.com.br/mercados/wall-street-sp-500-2a-semana-seguida-de-ganhos-com-recuperacao-de-acoes-de-ia/",
       "pubDate": null
     }
   ]
