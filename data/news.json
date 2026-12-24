@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T14:37:20.366Z",
+  "updatedAt": "2026-12-24T14:52:21.160Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
+      "link": "https://www.infomoney.com.br/mercados/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria/",
+      "pubDate": null
+    },
+    {
+      "title": "Índice de ADRs brasileiros tem leve alta, seguindo Wall Street",
+      "link": "https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/",
+      "pubDate": null
+    },
+    {
       "title": "Europa: bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal",
       "link": "https://www.infomoney.com.br/mercados/europa-bolsas-fecham-em-alta-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
       "link": "https://www.infomoney.com.br/mercados/petrobras-plataforma-p-79-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses/",
-      "pubDate": null
-    },
-    {
-      "title": "Anglo American confirma prolongamento da suspensão de mina de cobre no Chile",
-      "link": "https://www.infomoney.com.br/mercados/anglo-american-confirma-prolongamento-da-suspensao-de-mina-de-cobre-no-chile/",
-      "pubDate": null
-    },
-    {
-      "title": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
-      "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
       "pubDate": null
     }
   ]
