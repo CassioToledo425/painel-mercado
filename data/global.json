@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-24T21:22:16.267Z",
-  "lastAttemptAt": "2026-12-24T21:22:16.267Z",
+  "updatedAt": "2026-12-24T21:37:16.660Z",
+  "lastAttemptAt": "2026-12-24T21:37:16.660Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -27,7 +27,7 @@
       "name": "Índice Dólar (DXY)",
       "price": 106.064,
       "changePercent": -0.2829878249424171,
-      "marketTime": 1798146730,
+      "marketTime": 1798147633,
       "stale": false,
       "unit": "pts"
     },
