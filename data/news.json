@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-25T15:37:17.414Z",
+  "updatedAt": "2026-12-25T15:52:18.770Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+      "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
+      "pubDate": null
+    },
+    {
       "title": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
       "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Minério de ferro de alto teor: o que é e por que é estratégico?",
       "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-de-alto-teor-o-que-e-e-por-que-e-estrategico/",
-      "pubDate": null
-    },
-    {
-      "title": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
-      "link": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
       "pubDate": null
     }
   ]
