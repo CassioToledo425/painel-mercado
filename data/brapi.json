@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-25T15:07:17.489Z",
-  "b3AttemptAt": "2026-12-25T15:07:15.272Z",
-  "b3Slot": "2026-12-25 12h",
+  "updatedAt": "2026-12-25T19:07:16.366Z",
+  "b3AttemptAt": "2026-12-25T19:07:15.058Z",
+  "b3Slot": "2026-12-25 16h",
   "source": "BRAPI",
   "schedule": "uma vez por janela: 08h / 12h / 16h (dias úteis) · America/Sao_Paulo",
   "stocks": [
