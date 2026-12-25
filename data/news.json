@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-25T16:22:19.835Z",
+  "updatedAt": "2026-12-25T16:37:35.049Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
+      "link": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
+      "pubDate": null
+    },
+    {
       "title": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
       "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
       "link": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
-      "pubDate": null
-    },
-    {
-      "title": "Minério de ferro de alto teor: o que é e por que é estratégico?",
-      "link": "https://www.infomoney.com.br/mercados/minerio-de-ferro-de-alto-teor-o-que-e-e-por-que-e-estrategico/",
       "pubDate": null
     }
   ]
