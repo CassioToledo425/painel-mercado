@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-28T17:52:42.648Z",
+  "updatedAt": "2026-12-28T18:07:20.998Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Regulação e renda fixa: o que a Binance planeja para o Brasil em 2027",
+      "link": "https://www.infomoney.com.br/mercados/binance-2027-renda-fixa-regulacao/",
+      "pubDate": null
+    },
+    {
       "title": "IPOs em 2027: após retomada tímida, bancos veem obstáculos para novas estreias na B3",
       "link": "https://www.infomoney.com.br/mercados/ipos-em-2027-apos-retomada-timida-bancos-veem-obstaculos-para-novas-estreias-na-b3/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
       "link": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs sobem em sintonia com avanço do dólar ante o real",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real/",
       "pubDate": null
     }
   ]
