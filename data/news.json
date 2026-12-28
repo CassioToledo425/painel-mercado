@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-28T16:52:21.074Z",
+  "updatedAt": "2026-12-28T17:07:31.410Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "IPOs em 2027: após retomada tímida, bancos veem obstáculos para novas estreias na B3",
+      "link": "https://www.infomoney.com.br/mercados/ipos-em-2027-apos-retomada-timida-bancos-veem-obstaculos-para-novas-estreias-na-b3/",
+      "pubDate": null
+    },
+    {
       "title": "Dólar hoje mantém alta após ataque dos EUA contra Cuba",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Taxas dos DIs sobem em sintonia com avanço do dólar ante o real",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real/",
-      "pubDate": null
-    },
-    {
-      "title": "Raízen fará pré-pagamento parcial de dívida da Raízen Energia no próximo dia 7",
-      "link": "https://www.infomoney.com.br/mercados/raizen-fara-pre-pagamento-parcial-de-divida-da-raizen-energia-no-proximo-dia-7/",
       "pubDate": null
     }
   ]
