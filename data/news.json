@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-28T15:52:20.235Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/etf-do-brasil-ewz-opera-em-queda-seguindo-ny-apos-ataque-dos-eua-contra-cuba/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-28T16:07:44.335Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: This operation was aborted"
   ]
 }
