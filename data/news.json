@@ -1,6 +1,6 @@
 {
-  "status": "stale",
-  "updatedAt": "2026-12-28T13:22:19.371Z",
+  "status": "ok",
+  "updatedAt": "2026-12-28T13:52:21.298Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,30 +24,24 @@
       "pubDate": null
     },
     {
-      "title": "Dólar hoje oscila após abrir em alta, com ataque dos EUA contra Cuba",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+      "title": "Raízen fará pré-pagamento parcial de dívida da Raízen Energia no próximo dia 7",
+      "link": "https://www.infomoney.com.br/mercados/raizen-fara-pre-pagamento-parcial-de-divida-da-raizen-energia-no-proximo-dia-7/",
       "pubDate": null
     },
     {
-      "title": "Ibovespa Futuro recua mais de 1% refletindo ataques dos EUA contra Cuba",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-mais-de-1-refletindo-ataques-dos-eua-contra-cuba/",
+      "title": "ETF do Brasil EWZ opera em queda no pre-market após ataque dos EUA contra Cuba",
+      "link": "https://www.infomoney.com.br/mercados/etf-do-brasil-ewz-opera-em-queda-seguindo-ny-apos-ataque-dos-eua-contra-cuba/",
       "pubDate": null
     },
     {
-      "title": "Santander, PRIO, CSN e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/santander-prio-csn-e-mais-acoes-para-acompanhar-hoje/",
+      "title": "Ibovespa recua nos primeiros negócios com aumento de tensão geopolítica",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/",
       "pubDate": null
     },
     {
-      "title": "Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos",
-      "link": "https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos/",
+      "title": "Preço do minério de ferro tem pouca variação na China",
+      "link": "https://www.infomoney.com.br/mercados/preco-do-minerio-de-ferro-tem-pouca-variacao-na-china/",
       "pubDate": null
     }
-  ],
-  "lastAttemptAt": "2026-12-28T13:37:39.608Z",
-  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
-  "errors": [
-    "RSS: feed RSS sem itens reconhecíveis",
-    "HTML: This operation was aborted"
   ]
 }
