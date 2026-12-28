@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-28T14:37:19.263Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-28T14:52:56.539Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: This operation was aborted"
   ]
 }
