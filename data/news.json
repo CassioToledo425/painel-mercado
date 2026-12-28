@@ -1,6 +1,6 @@
 {
-  "status": "stale",
-  "updatedAt": "2026-12-28T15:52:20.235Z",
+  "status": "ok",
+  "updatedAt": "2026-12-28T16:37:32.018Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje mantém alta após ataque dos EUA contra Cuba",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+      "pubDate": null
+    },
+    {
       "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
       "link": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
       "pubDate": null
@@ -37,17 +42,6 @@
       "title": "Raízen fará pré-pagamento parcial de dívida da Raízen Energia no próximo dia 7",
       "link": "https://www.infomoney.com.br/mercados/raizen-fara-pre-pagamento-parcial-de-divida-da-raizen-energia-no-proximo-dia-7/",
       "pubDate": null
-    },
-    {
-      "title": "ETF do Brasil EWZ opera em queda no pre-market após ataque dos EUA contra Cuba",
-      "link": "https://www.infomoney.com.br/mercados/etf-do-brasil-ewz-opera-em-queda-seguindo-ny-apos-ataque-dos-eua-contra-cuba/",
-      "pubDate": null
     }
-  ],
-  "lastAttemptAt": "2026-12-28T16:22:42.050Z",
-  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
-  "errors": [
-    "RSS: feed RSS sem itens reconhecíveis",
-    "HTML: This operation was aborted"
   ]
 }
