@@ -1,5 +1,5 @@
 {
-  "status": "ok",
+  "status": "stale",
   "updatedAt": "2026-12-28T12:07:16.769Z",
   "source": "InfoMoney página Mercados",
   "items": [
@@ -43,5 +43,11 @@
       "link": "https://www.infomoney.com.br/mercados/qual-reacao-mercados-ao-ataque-de-precisao-dos-eua-contra-cuba/",
       "pubDate": null
     }
+  ],
+  "lastAttemptAt": "2026-12-28T12:22:40.527Z",
+  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
+  "errors": [
+    "RSS: feed RSS sem itens reconhecíveis",
+    "HTML: This operation was aborted"
   ]
 }
