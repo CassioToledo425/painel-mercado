@@ -1,6 +1,6 @@
 {
-  "status": "stale",
-  "updatedAt": "2026-12-28T14:37:19.263Z",
+  "status": "ok",
+  "updatedAt": "2026-12-28T15:07:22.873Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
+      "link": "https://www.infomoney.com.br/mercados/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs sobem em sintonia com avanço do dólar ante o real",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real/",
       "pubDate": null
@@ -37,17 +42,6 @@
       "title": "ETF do Brasil EWZ opera em queda no pre-market após ataque dos EUA contra Cuba",
       "link": "https://www.infomoney.com.br/mercados/etf-do-brasil-ewz-opera-em-queda-seguindo-ny-apos-ataque-dos-eua-contra-cuba/",
       "pubDate": null
-    },
-    {
-      "title": "Ibovespa recua nos primeiros negócios com aumento de tensão geopolítica",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/",
-      "pubDate": null
     }
-  ],
-  "lastAttemptAt": "2026-12-28T14:52:56.539Z",
-  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
-  "errors": [
-    "RSS: feed RSS sem itens reconhecíveis",
-    "HTML: This operation was aborted"
   ]
 }
