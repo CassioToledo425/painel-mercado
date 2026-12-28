@@ -1,6 +1,6 @@
 {
-  "status": "stale",
-  "updatedAt": "2026-12-28T12:07:16.769Z",
+  "status": "ok",
+  "updatedAt": "2026-12-28T12:52:22.576Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje oscila após abrir em alta, com ataque dos EUA contra Cuba",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
+      "pubDate": null
+    },
+    {
+      "title": "Ibovespa Futuro recua mais de 1% refletindo ataques dos EUA contra Cuba",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-mais-de-1-refletindo-ataques-dos-eua-contra-cuba/",
+      "pubDate": null
+    },
+    {
       "title": "Santander, PRIO, CSN e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/santander-prio-csn-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -32,22 +42,6 @@
       "title": "Vale (VALE3) pode surpreender em 2027? O que dizem os gráficos e os fundamentos",
       "link": "https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos/",
       "pubDate": null
-    },
-    {
-      "title": "Bolsas da Europa operam sem direção única, com petróleo em alta e tecnologia em queda",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-operam-sem-direcao-unica-com-petroleo-em-alta-e-tecnologia-em-queda/",
-      "pubDate": null
-    },
-    {
-      "title": "Como mercados podem reagir ao \"ataque de precisão\" dos EUA contra Cuba",
-      "link": "https://www.infomoney.com.br/mercados/qual-reacao-mercados-ao-ataque-de-precisao-dos-eua-contra-cuba/",
-      "pubDate": null
     }
-  ],
-  "lastAttemptAt": "2026-12-28T12:37:55.684Z",
-  "warning": "Falha ao consultar o InfoMoney; mantidas as últimas manchetes válidas.",
-  "errors": [
-    "RSS: feed RSS sem itens reconhecíveis",
-    "HTML: This operation was aborted"
   ]
 }
