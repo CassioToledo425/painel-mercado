@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T17:52:26.832Z",
+  "updatedAt": "2026-12-29T18:07:37.277Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures",
+      "link": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-conclui-emissao-de-r-5-bilhoes-em-debentures/",
+      "pubDate": null
+    },
+    {
       "title": "Calendário Econômico de 2027: confira as principais datas para o investidor",
       "link": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-mistas-em-meio-a-tensoes-geopoliticas-e-expectativa-pelo-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
       "pubDate": null
     }
   ]
