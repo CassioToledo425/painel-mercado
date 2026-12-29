@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T19:22:38.903Z",
+  "updatedAt": "2026-12-29T19:37:26.197Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Banco do Brasil (BBAS3): ações sobem mais de 2% com anúncio de novo CEO",
+      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+      "pubDate": null
+    },
+    {
       "title": "Banco do Brasil (BBAS3) anuncia indicação de Rossano Maranhão como CEO",
       "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Calendário Econômico de 2027: confira as principais datas para o investidor",
       "link": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
-      "pubDate": null
-    },
-    {
-      "title": "Energia de Angra ficará mais barata para as distribuidoras em 2027",
-      "link": "https://www.infomoney.com.br/mercados/energia-de-angra-ficara-mais-barata-para-as-distribuidoras-em-2027/",
       "pubDate": null
     }
   ]
