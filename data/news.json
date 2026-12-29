@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T20:37:35.801Z",
+  "updatedAt": "2026-12-29T20:44:18.936Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
+      "link": "https://www.infomoney.com.br/mercados/precos-do-petroleo-caem-apesar-de-ataques-a-petroleiros-no-golfo/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs fecham em baixa após perderem força no fim da sessão",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-perderem-forca-no-fim-da-sessao/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO",
       "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
-      "pubDate": null
-    },
-    {
-      "title": "Lula indica Rossano Maranhão para presidir o BB (BBAS3) no lugar de Tarciana Medeiros",
-      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
       "pubDate": null
     }
   ]
