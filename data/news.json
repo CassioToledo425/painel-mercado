@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T21:22:18.004Z",
+  "updatedAt": "2026-12-29T21:37:18.215Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
+      "pubDate": null
+    },
+    {
       "title": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
       "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
       "link": "https://www.infomoney.com.br/mercados/precos-do-petroleo-caem-apesar-de-ataques-a-petroleiros-no-golfo/",
-      "pubDate": null
-    },
-    {
-      "title": "Taxas dos DIs fecham em baixa após perderem força no fim da sessão",
-      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-perderem-forca-no-fim-da-sessao/",
       "pubDate": null
     }
   ]
