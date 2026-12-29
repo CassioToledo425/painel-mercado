@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T00:08:38.797Z",
+  "updatedAt": "2026-12-29T03:37:50.330Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que \"operação encolheu\"",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
+      "pubDate": null
+    },
+    {
       "title": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
       "link": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petrobras serve de contrapeso positivo e Ibovespa fecha sessão estável",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/",
       "pubDate": null
     }
   ]
