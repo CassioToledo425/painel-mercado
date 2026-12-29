@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T17:22:27.423Z",
+  "updatedAt": "2026-12-29T17:37:20.269Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Energia de Angra ficará mais barata para as distribuidoras em 2027",
+      "link": "https://www.infomoney.com.br/mercados/energia-de-angra-ficara-mais-barata-para-as-distribuidoras-em-2027/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-mistas-em-meio-a-tensoes-geopoliticas-e-expectativa-pelo-fed/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
       "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
-      "pubDate": null
-    },
-    {
-      "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
-      "link": "https://www.infomoney.com.br/mercados/google-diz-que-hacker-roubou-codigo-de-dois-modelos-de-ia-gemini-em-violacao-de-dados/",
       "pubDate": null
     }
   ]
