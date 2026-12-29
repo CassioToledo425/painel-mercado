@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T11:07:18.998Z",
+  "updatedAt": "2026-12-29T11:22:20.041Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Totvs, Axia, Raia Drogasil, Americanas e mais ações para acompanhar hoje",
+      "link": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
+      "pubDate": null
+    },
+    {
       "title": "Itaú (ITUB4) pode renovar máximas históricas em 2027? Veja análise",
       "link": "https://www.infomoney.com.br/mercados/itau-itub4-maximas-historicas-2027-analise-tecnica/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira",
       "link": "https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/",
-      "pubDate": null
-    },
-    {
-      "title": "Futuros do S&P 500 variam pouco após abrir semana em queda",
-      "link": "https://www.infomoney.com.br/mercados/futuros-do-sp-500-mostram-leve-recuperacao-apos-abrir-semana-em-queda/",
       "pubDate": null
     }
   ]
