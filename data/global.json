@@ -1,60 +1,60 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T18:52:18.233Z",
-  "lastAttemptAt": "2026-12-29T18:52:18.233Z",
+  "updatedAt": "2026-12-29T19:07:25.443Z",
+  "lastAttemptAt": "2026-12-29T19:07:25.443Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7383.25,
-      "changePercent": -0.48146845182013476,
-      "marketTime": 1798570335,
+      "price": 7386.86,
+      "changePercent": -0.4328094061574663,
+      "marketTime": 1798571243,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 24928.14,
-      "changePercent": -0.647612275977134,
-      "marketTime": 1798570335,
+      "price": 24921.361,
+      "changePercent": -0.6746303301272236,
+      "marketTime": 1798571241,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 106.774,
-      "changePercent": 0.3515037593984917,
-      "marketTime": 1798569726,
+      "price": 106.76,
+      "changePercent": 0.33834586466165356,
+      "marketTime": 1798570641,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^TNX",
       "name": "Treasury 10 anos",
-      "price": 5.06,
-      "changePercent": 0.47656271982349124,
-      "marketTime": 1798569433,
+      "price": 5.066,
+      "changePercent": 0.595704889056488,
+      "marketTime": 1798570333,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 87.11,
-      "changePercent": -1.000113649278322,
-      "marketTime": 1798569708,
+      "price": 87.18,
+      "changePercent": -0.9205591544493557,
+      "marketTime": 1798570630,
       "stale": false,
       "unit": "usd"
     },
     {
       "symbol": "HG=F",
       "name": "Cobre (libra-peso)",
-      "price": 5.43,
-      "changePercent": -0.430915925552403,
-      "marketTime": 1798569712,
+      "price": 5.429,
+      "changePercent": -0.44925277344823955,
+      "marketTime": 1798570641,
       "stale": false,
       "unit": "usd"
     }
