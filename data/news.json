@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T11:52:18.249Z",
+  "updatedAt": "2026-12-29T12:07:16.354Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,11 +24,6 @@
       "pubDate": null
     },
     {
-      "title": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
-      "link": "https://www.infomoney.com.br/mercados/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano/",
-      "pubDate": null
-    },
-    {
       "title": "Totvs, Axia, Raia Drogasil, Americanas e mais ações para acompanhar hoje",
       "link": "https://www.infomoney.com.br/mercados/totvs-axia-raia-drogasil-americanas-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
@@ -41,6 +36,11 @@
     {
       "title": "BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos",
       "link": "https://www.infomoney.com.br/mercados/bbas3-banco-do-brasil-analise-tecnica-fundamentos-2027/",
+      "pubDate": null
+    },
+    {
+      "title": "Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira",
+      "link": "https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/",
       "pubDate": null
     }
   ]
