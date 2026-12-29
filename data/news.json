@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T19:07:26.723Z",
+  "updatedAt": "2026-12-29T19:22:38.903Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Banco do Brasil (BBAS3) anuncia indicação de Rossano Maranhão como CEO",
+      "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
+      "pubDate": null
+    },
+    {
       "title": "Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures",
       "link": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-conclui-emissao-de-r-5-bilhoes-em-debentures/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Energia de Angra ficará mais barata para as distribuidoras em 2027",
       "link": "https://www.infomoney.com.br/mercados/energia-de-angra-ficara-mais-barata-para-as-distribuidoras-em-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas da Europa fecham mistas em meio a tensões geopolíticas e expectativa pelo Fed",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-mistas-em-meio-a-tensoes-geopoliticas-e-expectativa-pelo-fed/",
       "pubDate": null
     }
   ]
