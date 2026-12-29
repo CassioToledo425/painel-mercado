@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T21:37:18.215Z",
+  "updatedAt": "2026-12-29T21:47:05.097Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA",
+      "link": "https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Criptomoedas: bitcoin recua em meio à tensão entre EUA e Cuba e a saídas de ETFs",
       "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-recua-em-meio-a-tensao-entre-eua-e-cuba-e-a-saidas-de-etfs/",
-      "pubDate": null
-    },
-    {
-      "title": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
-      "link": "https://www.infomoney.com.br/mercados/precos-do-petroleo-caem-apesar-de-ataques-a-petroleiros-no-golfo/",
       "pubDate": null
     }
   ]
