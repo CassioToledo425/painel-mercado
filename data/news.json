@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T12:22:24.180Z",
+  "updatedAt": "2026-12-29T12:37:16.413Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-segue-em-queda-com-pressao-exterior-e-novas-projecoes-economicas/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Itaú (ITUB4) pode renovar máximas históricas em 2027? Veja análise",
       "link": "https://www.infomoney.com.br/mercados/itau-itub4-maximas-historicas-2027-analise-tecnica/",
-      "pubDate": null
-    },
-    {
-      "title": "BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos",
-      "link": "https://www.infomoney.com.br/mercados/bbas3-banco-do-brasil-analise-tecnica-fundamentos-2027/",
       "pubDate": null
     }
   ]
