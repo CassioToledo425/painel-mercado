@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T20:37:18.480Z",
+  "updatedAt": "2026-12-30T20:52:22.985Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,7 +24,12 @@
       "pubDate": null
     },
     {
-      "title": "Dólar hoje sobe a R$ 5,72 e encerra ano com alta acumulada de 4,34%",
+      "title": "ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel",
+      "link": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/",
+      "pubDate": null
+    },
+    {
+      "title": "Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
       "pubDate": null
     },
@@ -36,11 +41,6 @@
     {
       "title": "DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed",
       "link": "https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
-      "link": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata/",
       "pubDate": null
     }
   ]
