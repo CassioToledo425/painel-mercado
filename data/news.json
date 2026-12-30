@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T13:22:22.144Z",
+  "updatedAt": "2026-12-30T13:37:34.725Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Taxas dos DIs têm variações modestas na última sessão do ano",
+      "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-na-ultima-sessao-do-ano/",
+      "pubDate": null
+    },
+    {
       "title": "Chefe de IA da Meta pede desculpas após dizer que humanos são burros",
       "link": "https://www.infomoney.com.br/mercados/chefe-de-ia-da-meta-pede-desculpas-apos-dizer-que-humanos-sao-burros/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Ibovespa Futuro tem alta com dados de emprego no Brasil e ata do Fed no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-tem-alta-com-dados-de-emprego-no-brasil-e-ata-do-fed-no-radar/",
-      "pubDate": null
-    },
-    {
-      "title": "Ações da controladora da Gucci caem após CEO se referir aos clientes como “loucos”",
-      "link": "https://www.infomoney.com.br/mercados/acoes-da-controladora-da-gucci-caem-apos-ceo-se-referir-aos-clientes-como-loucos/",
       "pubDate": null
     }
   ]
