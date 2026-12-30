@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T14:52:26.223Z",
+  "updatedAt": "2026-12-30T15:07:23.532Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Garimpo: o que é, como funciona e quais são as regras para a atividade no Brasil",
+      "link": "https://www.infomoney.com.br/mercados/garimpo-o-que-e-como-funciona-e-quais-sao-as-regras-para-a-atividade-no-brasil/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs têm variações modestas na última sessão do ano",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-na-ultima-sessao-do-ano/",
       "pubDate": null
@@ -31,11 +36,6 @@
     {
       "title": "Chefe de IA da Meta pede desculpas após dizer que humanos são burros",
       "link": "https://www.infomoney.com.br/mercados/chefe-de-ia-da-meta-pede-desculpas-apos-dizer-que-humanos-sao-burros/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
       "pubDate": null
     }
   ]
