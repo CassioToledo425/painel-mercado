@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T17:52:21.717Z",
+  "updatedAt": "2026-12-30T18:07:23.549Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
+      "link": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed",
       "link": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar hoje recupera alta em dia de disputa pela Ptax",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
       "pubDate": null
     }
   ]
