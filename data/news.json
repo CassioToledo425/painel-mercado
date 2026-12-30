@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T15:37:17.065Z",
+  "updatedAt": "2026-12-30T15:52:24.622Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Simpar cai mais de 3% após corte de preço por JPMorgan",
+      "link": "https://www.infomoney.com.br/mercados/simpar-cai-mais-de-3-apos-corte-de-preco-por-jpmorgan/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed",
       "link": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "JPMorgan eleva preço-alvo de JBS e MBRF; ações sobem com aposta em margens nos EUA",
       "link": "https://www.infomoney.com.br/mercados/jpmorgan-eleva-preco-alvo-de-jbs-e-mbrf-acoes-sobem-com-aposta-em-margens-nos-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Garimpo: o que é, como funciona e quais são as regras para a atividade no Brasil",
-      "link": "https://www.infomoney.com.br/mercados/garimpo-o-que-e-como-funciona-e-quais-sao-as-regras-para-a-atividade-no-brasil/",
       "pubDate": null
     }
   ]
