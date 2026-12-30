@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T12:07:17.701Z",
+  "updatedAt": "2026-12-30T12:22:18.879Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa Futuro tem alta com dados de emprego no Brasil e ata do Fed no radar",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-tem-alta-com-dados-de-emprego-no-brasil-e-ata-do-fed-no-radar/",
+      "pubDate": null
+    },
+    {
       "title": "Ações da controladora da Gucci caem após CEO se referir aos clientes como “loucos”",
       "link": "https://www.infomoney.com.br/mercados/acoes-da-controladora-da-gucci-caem-apos-ceo-se-referir-aos-clientes-como-loucos/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai",
       "link": "https://www.infomoney.com.br/mercados/brco11-renova-contrato-mercado-livre-2031/",
-      "pubDate": null
-    },
-    {
-      "title": "Bradesco, Totvs, Minerva e mais ações para acompanhar hoje",
-      "link": "https://www.infomoney.com.br/mercados/bradesco-totvs-minerva-e-mais-acoes-para-acompanhar-hoje/",
       "pubDate": null
     }
   ]
