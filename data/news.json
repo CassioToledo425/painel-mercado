@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T20:11:11.336Z",
+  "updatedAt": "2026-12-30T20:22:22.266Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje sobe 4,34% em 2026 e encerra ano a R$ 5,72; alta do dia foi de 0,91%",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+      "pubDate": null
+    },
+    {
+      "title": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
+      "pubDate": null
+    },
+    {
       "title": "DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed",
       "link": "https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Maioria do Fed considerou que novas altas de juros seriam apropriadas, diz ata",
       "link": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata/",
-      "pubDate": null
-    },
-    {
-      "title": "Brasil registra saída de US$ 4,8 bi em dezembro até o dia 24, diz BC",
-      "link": "https://www.infomoney.com.br/mercados/brasil-registra-saida-de-us-48-bi-em-dezembro-ate-o-dia-24-diz-bc/",
-      "pubDate": null
-    },
-    {
-      "title": "Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027",
-      "link": "https://www.infomoney.com.br/mercados/cielo-adia-de-novo-pagamento-de-r-34-bi-em-dividendos-agora-para-2027/",
       "pubDate": null
     }
   ]
