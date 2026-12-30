@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T21:22:21.238Z",
+  "updatedAt": "2026-12-30T21:37:40.931Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Moody’s atribui nota B3 à Raízen Energia após reestruturação",
+      "link": "https://www.infomoney.com.br/mercados/moodys-atribui-nota-b3-a-raizen-energia-apos-reestruturacao/",
+      "pubDate": null
+    },
+    {
+      "title": "ANP autoriza Petrobras a vender gás fora da especificação em janeiro",
+      "link": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-gas-fora-da-especificacao-em-janeiro/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel",
       "link": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/",
-      "pubDate": null
-    },
-    {
-      "title": "Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
-      "pubDate": null
-    },
-    {
-      "title": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
       "pubDate": null
     }
   ]
