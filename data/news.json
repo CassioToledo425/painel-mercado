@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T18:24:30.991Z",
+  "updatedAt": "2026-12-30T18:37:15.683Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Brasil registra saída de US$ 4,8 bi em dezembro até o dia 24, diz BC",
+      "link": "https://www.infomoney.com.br/mercados/brasil-registra-saida-de-us-48-bi-em-dezembro-ate-o-dia-24-diz-bc/",
+      "pubDate": null
+    },
+    {
       "title": "Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027",
       "link": "https://www.infomoney.com.br/mercados/cielo-adia-de-novo-pagamento-de-r-34-bi-em-dividendos-agora-para-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
       "link": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
       "pubDate": null
     }
   ]
