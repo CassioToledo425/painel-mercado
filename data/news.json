@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T18:07:23.549Z",
+  "updatedAt": "2026-12-30T18:22:22.832Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,16 @@
       "pubDate": null
     },
     {
+      "title": "Cielo adia de novo pagamento de R$ 3,4 bi em dividendos, agora para 2027",
+      "link": "https://www.infomoney.com.br/mercados/cielo-adia-de-novo-pagamento-de-r-34-bi-em-dividendos-agora-para-2027/",
+      "pubDate": null
+    },
+    {
+      "title": "GPA fecha acordo e terá desconto de 75,9% em dívida tributária de R$ 10,3 bi",
+      "link": "https://www.infomoney.com.br/mercados/gpa-fecha-acordo-e-tera-desconto-de-759-em-divida-tributaria-de-r-103-bi/",
+      "pubDate": null
+    },
+    {
       "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
       "link": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
       "pubDate": null
@@ -31,16 +41,6 @@
     {
       "title": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
-      "pubDate": null
-    },
-    {
-      "title": "Simpar cai mais de 3% após corte de preço por JPMorgan",
-      "link": "https://www.infomoney.com.br/mercados/simpar-cai-mais-de-3-apos-corte-de-preco-por-jpmorgan/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas de Nova York operam perto da estabilidade à espera da ata do Fed",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-de-nova-york-operam-perto-da-estabilidade-a-espera-da-ata-do-fed/",
       "pubDate": null
     }
   ]
