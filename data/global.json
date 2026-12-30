@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T21:07:19.177Z",
-  "lastAttemptAt": "2026-12-30T21:07:19.177Z",
+  "updatedAt": "2026-12-30T21:12:31.868Z",
+  "lastAttemptAt": "2026-12-30T21:12:31.868Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -9,7 +9,7 @@
       "name": "S&P 500",
       "price": 7331.44,
       "changePercent": -0.8380447426082728,
-      "marketTime": 1798664835,
+      "marketTime": 1798665148,
       "stale": false,
       "unit": "pts"
     },
@@ -18,16 +18,16 @@
       "name": "Nasdaq",
       "price": 24729.818,
       "changePercent": -0.8281651046352737,
-      "marketTime": 1798664834,
+      "marketTime": 1798665146,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 106.987,
-      "changePercent": 0.16946613486133494,
-      "marketTime": 1798664235,
+      "price": 106.984,
+      "changePercent": 0.16665730389678227,
+      "marketTime": 1798664549,
       "stale": false,
       "unit": "pts"
     },
