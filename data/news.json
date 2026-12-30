@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T14:22:20.792Z",
+  "updatedAt": "2026-12-30T14:37:39.899Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Processos sobre fórmula para prematuros custam até US$ 425 mi a empresa britânica",
+      "link": "https://www.infomoney.com.br/mercados/processos-sobre-formula-para-prematuros-custam-ate-us-425-mi-a-empresa-britanica/",
+      "pubDate": null
+    },
+    {
       "title": "Taxas dos DIs têm variações modestas na última sessão do ano",
       "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-na-ultima-sessao-do-ano/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax",
       "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
-      "pubDate": null
-    },
-    {
-      "title": "Ibovespa Futuro tem alta com dados de emprego no Brasil e ata do Fed no radar",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-tem-alta-com-dados-de-emprego-no-brasil-e-ata-do-fed-no-radar/",
       "pubDate": null
     }
   ]
