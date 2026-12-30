@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T21:12:35.654Z",
+  "updatedAt": "2026-12-30T21:22:21.238Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
+      "pubDate": null
+    },
+    {
       "title": "ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel",
       "link": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
       "link": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed",
-      "link": "https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/",
       "pubDate": null
     }
   ]
