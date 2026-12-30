@@ -1,33 +1,33 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T16:22:17.098Z",
-  "lastAttemptAt": "2026-12-30T16:22:17.098Z",
+  "updatedAt": "2026-12-30T16:37:17.479Z",
+  "lastAttemptAt": "2026-12-30T16:37:17.479Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7354.69,
-      "changePercent": -0.5235750804771829,
-      "marketTime": 1798647724,
+      "price": 7349.48,
+      "changePercent": -0.5940433359482792,
+      "marketTime": 1798648629,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq",
-      "price": 24777.906,
-      "changePercent": -0.6353219872112686,
-      "marketTime": 1798647731,
+      "price": 24770.46,
+      "changePercent": -0.6651820323855144,
+      "marketTime": 1798648633,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 106.876,
-      "changePercent": 0.06553938917289982,
-      "marketTime": 1798647133,
+      "price": 106.91,
+      "changePercent": 0.09737280677115444,
+      "marketTime": 1798648035,
       "stale": false,
       "unit": "pts"
     },
@@ -36,7 +36,7 @@
       "name": "Treasury 10 anos",
       "price": 5.064,
       "changePercent": 0,
-      "marketTime": 1798646825,
+      "marketTime": 1798647734,
       "stale": false,
       "unit": "pct"
     },
