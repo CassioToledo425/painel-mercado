@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-30T12:37:24.177Z",
+  "updatedAt": "2026-12-30T12:52:17.963Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+      "pubDate": null
+    },
+    {
       "title": "Ibovespa Futuro tem alta com dados de emprego no Brasil e ata do Fed no radar",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-tem-alta-com-dados-de-emprego-no-brasil-e-ata-do-fed-no-radar/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "BRB diz não ter elementos para confirmar suposta redução de R$ 20 bi no patrimônio",
       "link": "https://www.infomoney.com.br/mercados/brb-diz-nao-ter-elementos-para-confirmar-suposta-reducao-de-r-20-bi-no-patrimonio/",
-      "pubDate": null
-    },
-    {
-      "title": "Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai",
-      "link": "https://www.infomoney.com.br/mercados/brco11-renova-contrato-mercado-livre-2031/",
       "pubDate": null
     }
   ]
