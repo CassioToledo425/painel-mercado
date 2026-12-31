@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T14:22:26.340Z",
+  "updatedAt": "2026-12-31T14:37:24.110Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
+      "link": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
+      "pubDate": null
+    },
+    {
       "title": "Mineradoras de cobre disparam no pré-mercado de NY com novas tarifas dos EUA",
       "link": "https://www.infomoney.com.br/mercados/mineradoras-de-cobre-disparam-no-pre-mercado-de-ny-com-novas-tarifas-dos-eua/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
       "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-e-do-pacifico-fecham-sem-direcao-unica-na-ultima-sessao-de-2026/",
-      "pubDate": null
-    },
-    {
-      "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
-      "link": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
       "pubDate": null
     }
   ]
