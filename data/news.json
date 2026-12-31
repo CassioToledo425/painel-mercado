@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T16:07:13.739Z",
+  "updatedAt": "2026-12-31T16:22:18.196Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
+      "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
+      "pubDate": null
+    },
+    {
       "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
       "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
       "link": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
-      "pubDate": null
-    },
-    {
-      "title": "Mineradoras de cobre disparam no pré-mercado de NY com novas tarifas dos EUA",
-      "link": "https://www.infomoney.com.br/mercados/mineradoras-de-cobre-disparam-no-pre-mercado-de-ny-com-novas-tarifas-dos-eua/",
       "pubDate": null
     }
   ]
