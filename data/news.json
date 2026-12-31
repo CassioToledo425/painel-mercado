@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T20:07:17.724Z",
+  "updatedAt": "2026-12-31T20:22:17.648Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+      "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
+      "pubDate": null
+    },
+    {
       "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
       "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
       "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
-      "pubDate": null
-    },
-    {
-      "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
-      "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
       "pubDate": null
     }
   ]
