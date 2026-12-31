@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T18:22:16.060Z",
+  "updatedAt": "2026-12-31T18:37:17.499Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+      "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+      "pubDate": null
+    },
+    {
       "title": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
       "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
       "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
-      "pubDate": null
-    },
-    {
-      "title": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
-      "link": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
       "pubDate": null
     }
   ]
