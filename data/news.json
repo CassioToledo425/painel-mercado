@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T15:22:13.752Z",
+  "updatedAt": "2026-12-31T15:37:14.760Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+      "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+      "pubDate": null
+    },
+    {
       "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
       "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Mineradoras de cobre disparam no pré-mercado de NY com novas tarifas dos EUA",
       "link": "https://www.infomoney.com.br/mercados/mineradoras-de-cobre-disparam-no-pre-mercado-de-ny-com-novas-tarifas-dos-eua/",
-      "pubDate": null
-    },
-    {
-      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
-      "link": "https://www.infomoney.com.br/mercados/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027/",
       "pubDate": null
     }
   ]
