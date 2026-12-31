@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T12:22:25.255Z",
+  "updatedAt": "2026-12-31T12:37:22.216Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Mineradoras de cobre disparam no pré-mercado de NY com novas tarifas dos EUA",
+      "link": "https://www.infomoney.com.br/mercados/mineradoras-de-cobre-disparam-no-pre-mercado-de-ny-com-novas-tarifas-dos-eua/",
+      "pubDate": null
+    },
+    {
       "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
       "link": "https://www.infomoney.com.br/mercados/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
       "link": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
-      "pubDate": null
-    },
-    {
-      "title": "As 10 ações que mais subiram no Ibovespa em 2026",
-      "link": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
       "pubDate": null
     }
   ]
