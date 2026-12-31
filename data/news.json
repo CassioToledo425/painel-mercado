@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T20:29:48.034Z",
+  "updatedAt": "2026-12-31T20:37:21.867Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
+      "link": "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/",
+      "pubDate": null
+    },
+    {
       "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
       "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
       "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
-      "pubDate": null
-    },
-    {
-      "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-      "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
       "pubDate": null
     }
   ]
