@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T11:22:34.119Z",
+  "updatedAt": "2026-12-31T11:52:22.313Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
+      "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-e-do-pacifico-fecham-sem-direcao-unica-na-ultima-sessao-de-2026/",
+      "pubDate": null
+    },
+    {
       "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
       "link": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano",
       "link": "https://www.infomoney.com.br/mercados/maiores-quedas-ibovespa-2026/",
-      "pubDate": null
-    },
-    {
-      "title": "Petrobras prorroga crédito de R$ 2,35 bi à Braskem até março de 2027",
-      "link": "https://www.infomoney.com.br/mercados/petrobras-prorroga-credito-de-r-235-bi-a-braskem-ate-marco-de-2027/",
       "pubDate": null
     }
   ]
