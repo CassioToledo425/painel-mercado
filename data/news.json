@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T14:52:14.528Z",
+  "updatedAt": "2026-12-31T15:07:19.283Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
+      "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
+      "pubDate": null
+    },
+    {
       "title": "Governo reduz desoneração sobre a gasolina para R$ 0,79 por litro",
       "link": "https://www.infomoney.com.br/mercados/governo-reduz-desoneracao-sobre-a-gasolina-para-r-079-por-litro/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
       "link": "https://www.infomoney.com.br/mercados/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027/",
-      "pubDate": null
-    },
-    {
-      "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-e-do-pacifico-fecham-sem-direcao-unica-na-ultima-sessao-de-2026/",
       "pubDate": null
     }
   ]
