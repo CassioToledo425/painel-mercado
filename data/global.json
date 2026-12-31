@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-31T14:07:23.929Z",
-  "lastAttemptAt": "2026-12-31T14:07:23.929Z",
+  "updatedAt": "2026-12-31T14:22:23.236Z",
+  "lastAttemptAt": "2026-12-31T14:22:23.236Z",
   "source": "Yahoo Finance chart",
   "stocks": [
     {
@@ -25,36 +25,36 @@
     {
       "symbol": "DX-Y.NYB",
       "name": "Índice Dólar (DXY)",
-      "price": 107.154,
-      "changePercent": 0.1439252336448564,
-      "marketTime": 1798725440,
+      "price": 107.084,
+      "changePercent": 0.07850467289719923,
+      "marketTime": 1798726340,
       "stale": false,
       "unit": "pts"
     },
     {
       "symbol": "^TNX",
       "name": "Treasury 10 anos",
-      "price": 5.138,
-      "changePercent": 1.6218354430379718,
-      "marketTime": 1798725134,
+      "price": 5.15,
+      "changePercent": 1.8591772151898796,
+      "marketTime": 1798726034,
       "stale": false,
       "unit": "pct"
     },
     {
       "symbol": "BZ=F",
       "name": "Petróleo Brent",
-      "price": 89.03,
-      "changePercent": 5.585863377609118,
-      "marketTime": 1798722279,
+      "price": 88.99,
+      "changePercent": 5.5384250474383325,
+      "marketTime": 1798725895,
       "stale": false,
       "unit": "usd"
     },
     {
       "symbol": "HG=F",
       "name": "Cobre (libra-peso)",
-      "price": 5.9255,
-      "changePercent": 8.139428779998187,
-      "marketTime": 1798722298,
+      "price": 6.0045,
+      "changePercent": 9.581166164796064,
+      "marketTime": 1798725898,
       "stale": false,
       "unit": "usd"
     }
