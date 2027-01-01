@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2027-01-01T12:37:11.329Z",
+  "updatedAt": "2027-01-01T12:52:12.639Z",
   "source": "Yahoo Finance FX via GitHub Actions",
   "schedule": "a cada execução do workflow (dias úteis, 08h–18h) · America/Sao_Paulo",
   "USDBRL": {
