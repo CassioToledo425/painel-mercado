@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2027-01-01T21:52:14.566Z",
+  "updatedAt": "2027-01-02T01:43:58.835Z",
   "source": "InfoMoney página Mercados",
   "items": [
     {
@@ -24,6 +24,11 @@
       "pubDate": null
     },
     {
+      "title": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/",
+      "pubDate": null
+    },
+    {
       "title": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
       "link": "https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/",
       "pubDate": null
@@ -36,11 +41,6 @@
     {
       "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
       "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
-      "pubDate": null
-    },
-    {
-      "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-      "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
       "pubDate": null
     }
   ]
